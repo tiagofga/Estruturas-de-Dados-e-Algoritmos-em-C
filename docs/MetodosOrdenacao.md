@@ -82,17 +82,29 @@ Este documento é a referência detalhada dos algoritmos de ordenação implemen
 
 ## 5. Quick Sort
 
-**Ideia:** escolhe pivô (mediana de três neste módulo), particiona em menores/maiores e ordena recursivamente.
+**Ideia:** escolhe a mediana dos valores do primeiro, do meio e do último elemento como pivô.
+A partição em três vias separa os valores menores, iguais e maiores que o pivô.
+
+Para o intervalo semiaberto `[esq, dir)`, o resultado é:
+
+- `[esq, lt)`: menores que o pivô;
+- `[lt, gt)`: iguais ao pivô (já na posição final relativa às demais regiões);
+- `[gt, dir)`: maiores que o pivô.
+
+Apenas o lado menor é ordenado recursivamente; o maior é processado por um laço.
+Como o lado recursivo tem no máximo metade dos elementos, a pilha tem O(log n)
+no pior caso, mesmo se o tempo for quadrático.
 
 | Caso | Tempo | Condição |
 |------|-------|----------|
-| Melhor | Ω(n log n) | partições equilibradas |
-| Médio | O(n log n) | |
-| Pior | O(n²) | pivôs extremos (mitigado pela mediana de três) |
+| Melhor | Θ(n) | todos os valores iguais: uma partição |
+| Médio | O(n log n) | distribuição usual de entradas |
+| Pior | O(n²) | sucessivas partições muito desequilibradas |
 
-- **Espaço extra:** O(log n) médio (pilha de recursão); O(n) pior caso
-- **Estável:** não (implementação in-place clássica)
-- **Custo em vetor:** in-place e cache-friendly; melhor desempenho prático médio.
+- **Espaço extra:** O(log n) no pior caso (pilha de recursão).
+- **Estável:** não.
+- **Mediana de três:** reduz situações de pivôs ruins, mas não elimina o pior caso.
+- **Exercício:** simule a partição de `[3, 1, 3, 2, 3, 4]` e identifique as três regiões.
 
 ---
 
@@ -120,7 +132,7 @@ Este documento é a referência detalhada dos algoritmos de ordenação implemen
 | Insertion | Ω(n) | O(n²) | O(n²) | O(1) | Sim |
 | Selection | Θ(n²) | Θ(n²) | Θ(n²) | O(1) | Não |
 | Merge | Θ(n log n) | Θ(n log n) | Θ(n log n) | O(n) | Sim |
-| Quick | Ω(n log n) | O(n log n) | O(n²) | O(log n) | Não |
+| Quick | Θ(n) | O(n log n) | O(n²) | O(log n) | Não |
 | Heap | Θ(n log n) | Θ(n log n) | Θ(n log n) | O(1) | Não |
 
 ---

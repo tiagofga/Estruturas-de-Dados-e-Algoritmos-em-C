@@ -32,11 +32,15 @@ $(APP_DIR)/$(TEST_TARGET): $(LIB_OBJECTS) $(TEST_OBJECTS)
 >@mkdir -p $(@D)
 >$(CC) $(CCFLAGS) $(INCLUDE) $(LDFLAGS) -o $@ $^
 
-.PHONY: all build clean debug release run test
+.PHONY: all build clean debug release run test sanitize
 
 build:
 >@mkdir -p $(APP_DIR)
 >@mkdir -p $(OBJ_DIR)
+
+sanitize: build
+>$(CC) $(CCFLAGS) -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer $(INCLUDE) -o $(APP_DIR)/test_sanitize src/ordenacao.c $(TEST_SRC) $(LDFLAGS)
+>$(APP_DIR)/test_sanitize
 
 debug: CCFLAGS += -DDEBUG -g
 debug: all

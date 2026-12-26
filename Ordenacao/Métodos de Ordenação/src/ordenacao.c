@@ -153,36 +153,57 @@ static void merge_sort(int *v, size_t n) {
 /* Quick Sort                                                          */
 /* ------------------------------------------------------------------ */
 
-static size_t particionar(int *v, size_t esq, size_t dir) {
-    const size_t meio = esq + (dir - esq - 1U) / 2U;
-    trocar(&v[meio], &v[dir - 1U]);
+/* Retorna a mediana dos três valores sem alterar o vetor. */
+static int mediana_de_tres(int a, int b, int c) {
+    if (a < b) {
+        return b < c ? b : (a < c ? c : a);
+    }
+    return a < c ? a : (b < c ? c : b);
+}
 
-    const int pivo = v[dir - 1U];
-    size_t i = esq;
+/* Intervalos semiabertos: [esq, dir).
+ * Ao terminar: [esq, lt) < pivô, [lt, gt) == pivô, [gt, dir) > pivô.
+ */
+static void particionar(int *v, size_t esq, size_t dir,
+                        size_t *inicio_iguais, size_t *fim_iguais) {
+    const size_t meio = esq + (dir - esq) / 2U;
+    const int pivo = mediana_de_tres(v[esq], v[meio], v[dir - 1U]);
+    size_t lt = esq, i = esq, gt = dir;
 
-    for (size_t j = esq; j < dir - 1U; ++j) {
-        if (v[j] <= pivo) {
-            trocar(&v[i], &v[j]);
+    /* [lt, i) contém iguais; [i, gt) ainda não foi examinado. */
+    while (i < gt) {
+        if (v[i] < pivo) {
+            trocar(&v[lt], &v[i]);
+            ++lt;
+            ++i;
+        } else if (v[i] > pivo) {
+            --gt;
+            trocar(&v[i], &v[gt]);
+        } else {
             ++i;
         }
     }
 
-    trocar(&v[i], &v[dir - 1U]);
-    return i;
+    *inicio_iguais = lt;
+    *fim_iguais = gt;
 }
 
 static void quick_sort_rec(int *v, size_t esq, size_t dir) {
-    if (dir - esq <= 1U) {
-        return;
+    while (dir - esq > 1U) {
+        size_t lt, gt;
+        particionar(v, esq, dir, &lt, &gt);
+
+        /* Recursão apenas no menor lado; o maior é tratado pelo laço.
+         * Assim, cada chamada reduz o tamanho pelo menos pela metade.
+         */
+        if (lt - esq < dir - gt) {
+            quick_sort_rec(v, esq, lt);
+            esq = gt;
+        } else {
+            quick_sort_rec(v, gt, dir);
+            dir = lt;
+        }
     }
-
-    const size_t p = particionar(v, esq, dir);
-
-    if (p > esq) {
-        quick_sort_rec(v, esq, p);
-    }
-
-    quick_sort_rec(v, p + 1U, dir);
 }
 
 static void quick_sort(int *v, size_t n) {
@@ -266,7 +287,7 @@ const char *ordenacao_complexidade(OrdenacaoMetodo metodo) {
         case ORDENACAO_MERGE:
             return "Merge: O(n log n) todos os casos, O(n) espaco extra, estavel.";
         case ORDENACAO_QUICK:
-            return "Quick: O(n log n) medio, O(n^2) pior, O(log n) espaco extra, nao estavel.";
+            return "Quick: O(n) melhor, O(n log n) medio, O(n^2) pior, O(log n) espaco extra no pior caso, nao estavel.";
         case ORDENACAO_HEAP:
             return "Heap: O(n log n) todos os casos, O(1) espaco extra, nao estavel.";
         default:

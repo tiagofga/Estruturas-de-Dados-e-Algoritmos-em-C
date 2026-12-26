@@ -1,9 +1,12 @@
 #include "algoritmos_grafos.h"
 #include "avl.h"
+#include "ordenacao.h"
 #include "tabela_hash.h"
 #include "comum/memoria_segura.h"
 
+#include <stdint.h>
 #include <stdio.h>
+#include <string.h>
 #include <stdlib.h>
 #include <time.h>
 
@@ -85,10 +88,69 @@ static void bench_kruskal(void) {
     free(mst);
 }
 
+static int comparar_int(const void *a, const void *b) {
+    const int x = *(const int *)a, y = *(const int *)b;
+    return (x > y) - (x < y);
+}
+
+static int bench_quick(size_t n, unsigned perfil) {
+    static const char *const nomes[] = {
+        "equal", "few_unique", "ascending", "descending", "pseudo_random"
+    };
+    int *v = memoria_alocar_vetor(n, sizeof(*v));
+    int *referencia = memoria_alocar_vetor(n, sizeof(*referencia));
+    if (v == NULL || referencia == NULL) {
+        free(v);
+        free(referencia);
+        fprintf(stderr, "failed to allocate Quick Sort benchmark\n");
+        return 0;
+    }
+
+    uint32_t estado = 42U;
+    for (size_t i = 0U; i < n; ++i) {
+        switch (perfil) {
+            case 0U: v[i] = 7; break;
+            case 1U: v[i] = (int)(i % 5U) - 2; break;
+            case 2U: v[i] = (int)i; break;
+            case 3U: v[i] = (int)(n - i); break;
+            default:
+                estado = estado * UINT32_C(1664525) + UINT32_C(1013904223);
+                v[i] = (int)(estado % UINT32_C(1000000));
+                break;
+        }
+    }
+    memcpy(referencia, v, n * sizeof(*v));
+    qsort(referencia, n, sizeof(*referencia), comparar_int);
+
+    const clock_t start = clock();
+    ordenacao_ordenar(v, n, ORDENACAO_QUICK);
+    const clock_t end = clock();
+
+    for (size_t i = 0U; i < n; ++i) {
+        if (v[i] != referencia[i]) {
+            fprintf(stderr, "Quick Sort benchmark: incorrect result\n");
+            free(v);
+            free(referencia);
+            return 0;
+        }
+    }
+    printf("QuickSort,%zu,%s,%.3f\n", n, nomes[perfil], elapsed_ms(start, end));
+    free(v);
+    free(referencia);
+    return 1;
+}
+
 int main(void) {
     puts("module,size,operation,time_ms");
     bench_avl();
     bench_tabela_hash();
     bench_kruskal();
-    return 0;
+    for (size_t n = 25000U; n <= 100000U; n *= 2U) {
+        for (unsigned perfil = 0U; perfil < 5U; ++perfil) {
+            if (!bench_quick(n, perfil)) {
+                return EXIT_FAILURE;
+            }
+        }
+    }
+    return EXIT_SUCCESS;
 }
