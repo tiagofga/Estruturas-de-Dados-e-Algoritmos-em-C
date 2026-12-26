@@ -28,7 +28,7 @@ Educational repository with implementations of data structures and algorithms in
 | [DoublyLinkedList](./Lineares/ListaDuplamenteEncadeada) | [docs/en/LinkedLists.md](./docs/en/LinkedLists.md) | Doubly linked list | O(1) front/back insertion, O(n) search/removal |
 | [Queue](./Lineares/Fila) | [docs/en/Queue.md](./docs/en/Queue.md) | Dynamic circular queue (FIFO) and static version, both with fixed capacity | O(1) enqueue/dequeue |
 | [Stack](./Lineares/Pilha) | [docs/en/Stack.md](./docs/en/Stack.md) | Dynamic sequential stack (LIFO) and static version, both with fixed capacity | O(1) push/pop |
-| [HashTable](./Hash/TabelaHash) | [docs/en/HashTable.md](./docs/en/HashTable.md) | Opaque hash table with separate chaining | O(1) average, O(n) worst case |
+| [HashTable](./Hash/TabelaHash) | [docs/en/HashTable.md](./docs/en/HashTable.md) | Opaque hash table with separate chaining and automatic rehash | O(1) expected (amortized insert), O(n) worst case |
 | [Heap](./Heaps/Heap) | [docs/en/Heap.md](./docs/en/Heap.md) | Dynamic max heap, priority queue, and heap sort | O(1) peek, O(log n) insert/remove |
 | [Tree](./Arvores/Árvore) / [Arvore](./Arvores/Arvore) | [docs/en/Tree.md](./docs/en/Tree.md) | Binary Search Tree (BST) + AVL/Red-Black concepts | O(log n) average, O(n) worst case |
 | [AVL](./Arvores/AVL) | [docs/en/AVL.md](./docs/en/AVL.md) | Opaque AVL tree with insertion, removal, rotations, and automatic balancing | O(log n) search/insert/remove |

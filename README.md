@@ -28,7 +28,7 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 | [ListaDuplamenteEncadeada](./Lineares/ListaDuplamenteEncadeada) | [docs/ListasEncadeadas.md](./docs/ListasEncadeadas.md) | Lista duplamente encadeada | O(1) início/fim, O(n) busca/remoção |
 | [Fila](./Lineares/Fila) | [docs/Fila.md](./docs/Fila.md) | Fila circular (FIFO) dinâmica e versão estática, ambas com capacidade fixa | O(1) enfileirar/desenfileirar |
 | [Pilha](./Lineares/Pilha) | [docs/Pilha.md](./docs/Pilha.md) | Pilha sequencial (LIFO) dinâmica e versão estática, ambas com capacidade fixa | O(1) empilhar/desempilhar |
-| [TabelaHash](./Hash/TabelaHash) | [docs/TabelaHash.md](./docs/TabelaHash.md) | Tabela hash opaca com encadeamento separado | O(1) médio, O(n) pior caso |
+| [TabelaHash](./Hash/TabelaHash) | [docs/TabelaHash.md](./docs/TabelaHash.md) | Tabela hash opaca com encadeamento separado e rehash automático | O(1) esperado (inserção amortizada), O(n) pior caso |
 | [Heap](./Heaps/Heap) | [docs/Heap.md](./docs/Heap.md) | Heap máximo dinâmico, fila de prioridade e Heap Sort | O(1) consultar raiz, O(log n) inserir/remover |
 | [Árvore](./Arvores/Árvore) / [Arvore](./Arvores/Arvore) | [docs/Arvore.md](./docs/Arvore.md) | Árvore Binária de Busca (BST) + conceitos AVL/Rubro-Negra | O(log n) médio, O(n) pior |
 | [AVL](./Arvores/AVL) | [docs/AVL.md](./docs/AVL.md) | Árvore AVL com inserção, remoção, rotações e balanceamento automático | O(log n) buscar/inserir/remover |

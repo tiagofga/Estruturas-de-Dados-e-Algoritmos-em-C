@@ -7,6 +7,8 @@ OBJ_DIR     := $(BUILD)/objects
 APP_DIR     := $(BUILD)
 TARGET      := app
 TEST_TARGET := test_runner
+FAIL_TARGET := test_alloc_failure
+FAIL_OBJECT := $(OBJ_DIR)/tests/alloc_failure/test_alloc_failure.o
 INCLUDE     := -Iinclude/ -I../../include
 SRC         := $(wildcard src/*.c)
 TEST_SRC    := $(wildcard tests/*.c)
@@ -25,8 +27,13 @@ $(APP_DIR)/$(TARGET): $(ALL_OBJECTS)
 >@mkdir -p $(@D)
 >$(CC) $(CCFLAGS) $(INCLUDE) -o $@ $^ $(LDFLAGS)
 
-test: build $(APP_DIR)/$(TEST_TARGET)
+test: build $(APP_DIR)/$(TEST_TARGET) $(APP_DIR)/$(FAIL_TARGET)
 >$(APP_DIR)/$(TEST_TARGET)
+>$(APP_DIR)/$(FAIL_TARGET)
+
+$(APP_DIR)/$(FAIL_TARGET): $(LIB_OBJECTS) $(FAIL_OBJECT)
+>@mkdir -p $(@D)
+>$(CC) $(CCFLAGS) $(INCLUDE) -o $@ $^ $(LDFLAGS) -Wl,--wrap=malloc -Wl,--wrap=calloc
 
 $(APP_DIR)/$(TEST_TARGET): $(LIB_OBJECTS) $(TEST_OBJECTS)
 >@mkdir -p $(@D)

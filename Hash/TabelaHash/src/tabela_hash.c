@@ -24,6 +24,43 @@ static size_t hash_int(int chave, size_t capacidade) {
     return (size_t)(x % capacidade);
 }
 
+/* floor(3 * capacidade / 4), sem multiplicar a capacidade inteira. */
+static size_t limite_carga(size_t capacidade) {
+    return (capacidade / 4U) * 3U + ((capacidade % 4U) * 3U) / 4U;
+}
+
+/* Aloca os novos baldes antes de modificar qualquer encadeamento.
+ * Reutiliza os nós existentes: não há alocações durante a redistribuição.
+ */
+static int tabela_hash_redimensionar(TabelaHash *tabela) {
+    size_t nova_capacidade = 0U;
+    if (!memoria_dobro_valido(tabela->capacidade, &nova_capacidade)) {
+        return 0;
+    }
+
+    TabelaHashItem **novos_baldes =
+        memoria_alocar_vetor_zero(nova_capacidade, sizeof(*novos_baldes));
+    if (novos_baldes == NULL) {
+        return 0;
+    }
+
+    for (size_t i = 0U; i < tabela->capacidade; ++i) {
+        TabelaHashItem *atual = tabela->baldes[i];
+        while (atual != NULL) {
+            TabelaHashItem *proximo = atual->proximo;
+            const size_t indice = hash_int(atual->chave, nova_capacidade);
+            atual->proximo = novos_baldes[indice];
+            novos_baldes[indice] = atual;
+            atual = proximo;
+        }
+    }
+
+    free(tabela->baldes);
+    tabela->baldes = novos_baldes;
+    tabela->capacidade = nova_capacidade;
+    return 1;
+}
+
 TabelaHash *tabela_hash_criar(size_t capacidade) {
     if (capacidade == 0U) {
         return NULL;
@@ -77,6 +114,18 @@ int tabela_hash_inserir(TabelaHash *tabela, int chave, int valor) {
     if (novo == NULL) {
         return 0;
     }
+    /* A atualização de uma chave existente já retornou acima. Como
+     * tamanho <= limite, testa-se sem somar 1 e arriscar overflow.
+     * Aloca o nó primeiro: se o rehash falhar, tudo permanece inalterado.
+     */
+    if (tabela->tamanho >= limite_carga(tabela->capacidade)) {
+        if (!tabela_hash_redimensionar(tabela)) {
+            free(novo);
+            return 0;
+        }
+        indice = hash_int(chave, tabela->capacidade);
+    }
+
     novo->chave = chave;
     novo->valor = valor;
     novo->proximo = tabela->baldes[indice];
@@ -132,6 +181,10 @@ size_t tabela_hash_tamanho(const TabelaHash *tabela) {
     return tabela != NULL ? tabela->tamanho : 0U;
 }
 
+size_t tabela_hash_capacidade(const TabelaHash *tabela) {
+    return tabela != NULL ? tabela->capacidade : 0U;
+}
+
 double tabela_hash_fator_carga(const TabelaHash *tabela) {
     if (tabela == NULL || tabela->capacidade == 0U) {
         return 0.0;
@@ -154,5 +207,5 @@ void tabela_hash_imprimir(const TabelaHash *tabela) {
 }
 
 const char *tabela_hash_complexidade(void) {
-    return "Tabela hash com encadeamento separado: inserir/buscar/remover O(1) medio, O(n) pior caso.";
+    return "Tabela hash com encadeamento separado: inserir O(1) esperado amortizado, buscar/remover O(1) esperado, O(n) pior caso.";
 }
