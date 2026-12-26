@@ -90,63 +90,56 @@ static void selection_sort(int *v, size_t n) {
 /* Merge Sort                                                          */
 /* ------------------------------------------------------------------ */
 
-static int merge(int *v, size_t esq, size_t meio, size_t dir) {
-    const size_t tam_esq = meio - esq;
-    const size_t tam_dir = dir - meio;
+/* Reutiliza a mesma área auxiliar em todas as intercalações.
+ * Os intervalos são semiabertos: [esq, meio) e [meio, dir).
+ */
+static void merge(int *v, int *aux, size_t esq, size_t meio, size_t dir) {
+    memcpy(aux + esq, v + esq, (dir - esq) * sizeof(*aux));
+    size_t i = esq, j = meio, k = esq;
 
-    int *esq_buf = memoria_alocar_vetor(tam_esq, sizeof(*esq_buf));
-    int *dir_buf = memoria_alocar_vetor(tam_dir, sizeof(*dir_buf));
-
-    if (esq_buf == NULL || dir_buf == NULL) {
-        free(esq_buf);
-        free(dir_buf);
-        return 0;
-    }
-
-    memcpy(esq_buf, v + esq, tam_esq * sizeof(int));
-    memcpy(dir_buf, v + meio, tam_dir * sizeof(int));
-
-    size_t i = 0U, j = 0U, k = esq;
-
-    while (i < tam_esq && j < tam_dir) {
-        if (esq_buf[i] <= dir_buf[j]) {
-            v[k++] = esq_buf[i++];
+    while (i < meio && j < dir) {
+        /* Em caso de empate, a metade esquerda vem primeiro: estabilidade. */
+        if (aux[i] <= aux[j]) {
+            v[k++] = aux[i++];
         } else {
-            v[k++] = dir_buf[j++];
+            v[k++] = aux[j++];
         }
     }
 
-    while (i < tam_esq) {
-        v[k++] = esq_buf[i++];
+    while (i < meio) {
+        v[k++] = aux[i++];
     }
 
-    while (j < tam_dir) {
-        v[k++] = dir_buf[j++];
+    while (j < dir) {
+        v[k++] = aux[j++];
     }
-
-    free(esq_buf);
-    free(dir_buf);
-    return 1;
 }
 
-static int merge_sort_rec(int *v, size_t esq, size_t dir) {
+static void merge_sort_rec(int *v, int *aux, size_t esq, size_t dir) {
     if (dir - esq <= 1U) {
-        return 1;
-    }
-
-    const size_t meio = esq + (dir - esq) / 2U;
-    if (!merge_sort_rec(v, esq, meio) || !merge_sort_rec(v, meio, dir)) {
-        return 0;
-    }
-    return merge(v, esq, meio, dir);
-}
-
-static void merge_sort(int *v, size_t n) {
-    if (n <= 1U) {
         return;
     }
 
-    (void)merge_sort_rec(v, 0U, n);
+    const size_t meio = esq + (dir - esq) / 2U;
+    merge_sort_rec(v, aux, esq, meio);
+    merge_sort_rec(v, aux, meio, dir);
+    merge(v, aux, esq, meio, dir);
+}
+
+static OrdenacaoStatus merge_sort(int *v, size_t n) {
+    if (n <= 1U) {
+        return ORDENACAO_SUCESSO;
+    }
+
+    /* A única alocação ocorre antes de qualquer escrita no vetor. */
+    int *aux = memoria_alocar_vetor(n, sizeof(*aux));
+    if (aux == NULL) {
+        return ORDENACAO_ERRO_MEMORIA;
+    }
+
+    merge_sort_rec(v, aux, 0U, n);
+    free(aux);
+    return ORDENACAO_SUCESSO;
 }
 
 /* ------------------------------------------------------------------ */
@@ -260,20 +253,27 @@ static void heap_sort(int *v, size_t n) {
 /* API pública                                                         */
 /* ------------------------------------------------------------------ */
 
-void ordenacao_ordenar(int *vetor, size_t n, OrdenacaoMetodo metodo) {
-    if (vetor == NULL || n == 0U) {
-        return;
+OrdenacaoStatus ordenacao_ordenar_seguro(int *vetor, size_t n, OrdenacaoMetodo metodo) {
+    if ((vetor == NULL && n != 0U) ||
+        !memoria_multiplicacao_valida(n, sizeof(*vetor))) {
+        return ORDENACAO_ERRO_ARGUMENTO;
     }
 
     switch (metodo) {
         case ORDENACAO_BUBBLE:    bubble_sort(vetor, n);    break;
         case ORDENACAO_INSERTION: insertion_sort(vetor, n); break;
         case ORDENACAO_SELECTION: selection_sort(vetor, n); break;
-        case ORDENACAO_MERGE:     merge_sort(vetor, n);     break;
+        case ORDENACAO_MERGE:     return merge_sort(vetor, n);
         case ORDENACAO_QUICK:     quick_sort(vetor, n);     break;
         case ORDENACAO_HEAP:      heap_sort(vetor, n);      break;
-        default:                                            break;
+        default:                 return ORDENACAO_ERRO_ARGUMENTO;
     }
+    return ORDENACAO_SUCESSO;
+}
+
+void ordenacao_ordenar(int *vetor, size_t n, OrdenacaoMetodo metodo) {
+    /* API legada: mantém a assinatura e descarta o status. */
+    (void)ordenacao_ordenar_seguro(vetor, n, metodo);
 }
 
 const char *ordenacao_complexidade(OrdenacaoMetodo metodo) {
