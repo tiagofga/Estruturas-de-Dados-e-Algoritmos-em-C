@@ -1,7 +1,7 @@
 .RECIPEPREFIX := >
 
 MODULES := Lineares/Lista Lineares/Fila Lineares/Pilha Arvores/Arvore Grafos/Grafo Heaps/Heap Hash/TabelaHash Lineares/ListaEncadeada Lineares/ListaDuplamenteEncadeada Grafos/GrafoListaAdjacencia Arvores/AVL Grafos/AlgoritmosGrafos Ordenacao/MetodosOrdenacao Busca/MetodosBusca
-SANITIZE_MODULES := Hash/TabelaHash Lineares/ListaEncadeada Lineares/ListaDuplamenteEncadeada Grafos/GrafoListaAdjacencia Arvores/AVL Heaps/Heap Grafos/AlgoritmosGrafos
+SANITIZE_MODULES := Ordenacao/MetodosOrdenacao Hash/TabelaHash Lineares/ListaEncadeada Lineares/ListaDuplamenteEncadeada Grafos/GrafoListaAdjacencia Arvores/AVL Heaps/Heap Grafos/AlgoritmosGrafos
 
 .PHONY: all test sanitize coverage benchmark clean \
         run-lista run-fila run-pilha run-arvore run-grafo run-heap \

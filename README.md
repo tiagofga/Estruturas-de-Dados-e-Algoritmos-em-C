@@ -35,7 +35,7 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 | [Grafo](./Grafos/Grafo) | [docs/Grafo.md](./docs/Grafo.md) | Grafo com matriz de adjacência, pesos positivos, BFS/DFS/Dijkstra e ordenação topológica | O(1) consulta de aresta |
 | [GrafoListaAdjacencia](./Grafos/GrafoListaAdjacencia) | [docs/GrafoListaAdjacencia.md](./docs/GrafoListaAdjacencia.md) | Grafo com lista de adjacência, pesos positivos, BFS/DFS e Dijkstra | O(V + E) BFS/DFS |
 | [AlgoritmosGrafos](./Grafos/AlgoritmosGrafos) | [docs/AlgoritmosGrafos.md](./docs/AlgoritmosGrafos.md) | Algoritmos clássicos: Union-Find, Kruskal, Prim, Bellman-Ford e Floyd-Warshall | O(E log E), O(VE), O(V³) |
-| [Métodos de Ordenação](./Ordenacao/Métodos%20de%20Ordenação) / [MetodosOrdenacao](./Ordenacao/MetodosOrdenacao) | [docs/MetodosOrdenacao.md](./docs/MetodosOrdenacao.md) | Bubble, Insertion, Selection, Merge, Quick e Heap Sort para vetores | O(n²) a O(n log n) |
+| [Métodos de Ordenação](./Ordenacao/Métodos%20de%20Ordenação) / [MetodosOrdenacao](./Ordenacao/MetodosOrdenacao) | [docs/MetodosOrdenacao.md](./docs/MetodosOrdenacao.md) | Bubble, Insertion, Selection, Merge, Quick e Heap Sort para vetores | O(n log n) médio para Merge/Quick/Heap; O(n²) pior para Quick e métodos simples |
 | [Métodos de Busca](./Busca/Métodos%20de%20Busca) / [MetodosBusca](./Busca/MetodosBusca) | [docs/MetodosBusca.md](./docs/MetodosBusca.md) | Busca Linear, Binária, por Salto, por Interpolação e Exponencial para vetores | O(n) a O(log n) |
 | [Custo Computacional e Complexidade](./Complexidade) | [docs/CustoComputacional.md](./docs/CustoComputacional.md) | Introdução ao custo de tempo/espaço, ordens de crescimento e análise assintótica | O(1) a O(2ⁿ) |
 
@@ -52,7 +52,7 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 | Árvore / AVL | CI | CI | AVL | AVL | AVL | Sim |
 | Grafo / GrafoListaAdjacencia | CI | CI | GrafoListaAdjacencia | GrafoListaAdjacencia | — | Sim |
 | AlgoritmosGrafos | CI | CI | CI | CI | CI | Sim |
-| Busca / Ordenação | CI | CI | — | — | — | Sim |
+| Busca / Ordenação | CI | CI | Ordenação | — | Ordenação | Sim |
 
 ---
 

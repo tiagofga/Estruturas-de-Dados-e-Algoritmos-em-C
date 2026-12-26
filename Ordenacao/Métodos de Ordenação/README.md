@@ -13,7 +13,7 @@ com análise de complexidade de tempo e espaço para cada método.
 | 2 | Insertion Sort | Ω(n) | O(n²) | O(n²) | O(1) | Sim |
 | 3 | Selection Sort | Θ(n²) | Θ(n²) | Θ(n²) | O(1) | Não |
 | 4 | Merge Sort | Θ(n log n) | Θ(n log n) | Θ(n log n) | O(n) | Sim |
-| 5 | Quick Sort | Ω(n log n) | O(n log n) | O(n²) | O(log n) | Não |
+| 5 | Quick Sort | Θ(n) | O(n log n) | O(n²) | O(log n) | Não |
 | 6 | Heap Sort | Θ(n log n) | Θ(n log n) | Θ(n log n) | O(1) | Não |
 
 ---
@@ -68,14 +68,15 @@ Divide o vetor ao meio recursivamente até subarranjos de tamanho 1, depois inte
 
 ### 5. Quick Sort
 
-Escolhe um pivô (mediana de três neste módulo), particiona o vetor em menores/maiores e ordena recursivamente cada partição.
+Escolhe a mediana dos valores inicial, central e final como pivô, particiona em menores,
+iguais e maiores e exclui os iguais do processamento seguinte. O lado menor é ordenado
+por recursão; o maior, por iteração.
 
 **Custo no vetor:**
-- Muito cache-friendly: opera in-place.
-- Melhor desempenho médio prático entre os O(n log n).
-- Pior caso O(n²) ocorre com pivôs ruins (e.g., vetor já ordenado com pivô no extremo).
-  A escolha da mediana de três mitiga esse risco.
-- Espaço extra O(log n) médio pela pilha de recursão.
+- Opera in-place, sem buffer auxiliar.
+- Todos iguais: Θ(n), uma única partição.
+- Tempo médio O(n log n); pior caso O(n²), mesmo com mediana de três.
+- Espaço de pilha O(log n) no pior caso.
 
 ---
 
@@ -114,6 +115,7 @@ cd "Métodos de Ordenação"
 make            # compila o exemplo
 make run        # executa o exemplo
 make test       # executa os testes
+make sanitize   # executa com ASan e UBSan
 make debug      # compila com -g -DDEBUG
 make release    # compila com -O3
 make clean      # remove artefatos

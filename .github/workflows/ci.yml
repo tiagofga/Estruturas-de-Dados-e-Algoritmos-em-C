@@ -60,6 +60,7 @@ jobs:
           - Grafos/GrafoListaAdjacencia
           - Arvores/AVL
           - Grafos/AlgoritmosGrafos
+          - Ordenacao/MetodosOrdenacao
 
     steps:
       - name: Checkout
