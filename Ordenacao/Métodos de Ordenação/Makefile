@@ -7,6 +7,9 @@ OBJ_DIR     := $(BUILD)/objects
 APP_DIR     := $(BUILD)
 TARGET      := app
 TEST_TARGET := test_runner
+FAIL_TARGET := test_alloc_failure
+FAIL_OBJECT := $(OBJ_DIR)/tests/alloc_failure/test_alloc_failure.o
+FAIL_SRC    := tests/alloc_failure/test_alloc_failure.c
 INCLUDE     := -Iinclude/ -I../../include
 SRC         := $(wildcard src/*.c)
 TEST_SRC    := $(wildcard tests/*.c)
@@ -25,8 +28,13 @@ $(APP_DIR)/$(TARGET): $(ALL_OBJECTS)
 >@mkdir -p $(@D)
 >$(CC) $(CCFLAGS) $(INCLUDE) $(LDFLAGS) -o $@ $^
 
-test: build $(APP_DIR)/$(TEST_TARGET)
+test: build $(APP_DIR)/$(TEST_TARGET) $(APP_DIR)/$(FAIL_TARGET)
 >$(APP_DIR)/$(TEST_TARGET)
+>$(APP_DIR)/$(FAIL_TARGET)
+
+$(APP_DIR)/$(FAIL_TARGET): $(LIB_OBJECTS) $(FAIL_OBJECT)
+>@mkdir -p $(@D)
+>$(CC) $(CCFLAGS) $(INCLUDE) -o $@ $^ $(LDFLAGS) -Wl,--wrap=malloc
 
 $(APP_DIR)/$(TEST_TARGET): $(LIB_OBJECTS) $(TEST_OBJECTS)
 >@mkdir -p $(@D)
@@ -41,6 +49,8 @@ build:
 sanitize: build
 >$(CC) $(CCFLAGS) -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer $(INCLUDE) -o $(APP_DIR)/test_sanitize src/ordenacao.c $(TEST_SRC) $(LDFLAGS)
 >$(APP_DIR)/test_sanitize
+>$(CC) $(CCFLAGS) -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer $(INCLUDE) -o $(APP_DIR)/test_alloc_failure_sanitize src/ordenacao.c $(FAIL_SRC) $(LDFLAGS) -Wl,--wrap=malloc
+>$(APP_DIR)/test_alloc_failure_sanitize
 
 debug: CCFLAGS += -DDEBUG -g
 debug: all

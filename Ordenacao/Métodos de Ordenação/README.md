@@ -59,7 +59,8 @@ Seleciona o menor elemento da parte não ordenada e troca com a posição atual.
 Divide o vetor ao meio recursivamente até subarranjos de tamanho 1, depois intercala (merge) as partes já ordenadas.
 
 **Custo no vetor:**
-- Requer O(n) de memória auxiliar para a etapa de intercalação.
+- Requer O(n) de memória auxiliar: um único buffer alocado antes da recursão e reutilizado.
+- Se a alocação falhar, retorna erro pela API segura e não modifica o vetor.
 - Garantia de O(n log n) em todos os casos.
 - Estável — preserva a ordem relativa de elementos iguais.
 - Preferido quando estabilidade é obrigatória ou os dados estão em memória externa.
@@ -102,7 +103,8 @@ Métodos de Ordenação/
 │   ├── ordenacao.c      # implementações dos seis algoritmos
 │   └── main.c           # exemplo executável
 ├── tests/
-│   └── test_ordenacao.c # testes automatizados
+│   ├── test_ordenacao.c # testes automatizados
+│   └── alloc_failure/   # injeção de falha via GNU ld --wrap=malloc
 └── Makefile
 ```
 
@@ -144,7 +146,17 @@ typedef enum {
     ORDENACAO_HEAP      = 5
 } OrdenacaoMetodo;
 
-/* Ordena `vetor` de `n` inteiros usando o método escolhido */
+/* Status da ordenação */
+typedef enum {
+    ORDENACAO_SUCESSO = 0,
+    ORDENACAO_ERRO_ARGUMENTO,
+    ORDENACAO_ERRO_MEMORIA
+} OrdenacaoStatus;
+
+/* API recomendada: informa sucesso ou erro */
+OrdenacaoStatus ordenacao_ordenar_seguro(int *vetor, size_t n, OrdenacaoMetodo metodo);
+
+/* API legada: preservada, mas descarta o status */
 void ordenacao_ordenar(int *vetor, size_t n, OrdenacaoMetodo metodo);
 
 /* Retorna string com notação de complexidade do método */
@@ -156,6 +168,31 @@ const char *ordenacao_nome(OrdenacaoMetodo metodo);
 /* Imprime o vetor no formato [ a, b, c ] */
 void ordenacao_imprimir(const int *vetor, size_t n);
 ```
+
+---
+
+### Tratamento de erros na API
+
+A função recomendada é `ordenacao_ordenar_seguro(vetor, n, metodo)`, com retorno do tipo `OrdenacaoStatus`:
+
+| Retorno | Significado |
+|---------|-------------|
+| `ORDENACAO_SUCESSO` | Vetor ordenado (ou operação vazia/trivial) |
+| `ORDENACAO_ERRO_ARGUMENTO` | Método inválido, ponteiro nulo para n > 0 ou tamanho em bytes não representável |
+| `ORDENACAO_ERRO_MEMORIA` | Falha de alocação do buffer auxiliar do Merge Sort |
+
+Em caso de erro, o vetor permanece inalterado. `NULL` é permitido com n = 0 e método válido; vetores com zero ou um elemento não exigem alocação. O chamador continua responsável por fornecer um vetor com pelo menos n inteiros acessíveis.
+
+```c
+int vetor[] = {5, 2, 4, 2, 1};
+OrdenacaoStatus status = ordenacao_ordenar_seguro(
+    vetor, sizeof(vetor) / sizeof(vetor[0]), ORDENACAO_MERGE);
+if (status != ORDENACAO_SUCESSO) {
+    /* tratar o erro; o vetor original permanece intacto */
+}
+```
+
+A função antiga `ordenacao_ordenar` (`void`) continua disponível por compatibilidade, mas descarta o status; use a nova API em código que precisa detectar falhas.
 
 ---
 

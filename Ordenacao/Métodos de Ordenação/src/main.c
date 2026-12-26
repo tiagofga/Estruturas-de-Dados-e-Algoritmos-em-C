@@ -24,7 +24,12 @@ int main(void) {
 
     for (size_t i = 0U; i < total; ++i) {
         memcpy(vetor, original, sizeof(original));
-        ordenacao_ordenar(vetor, N, metodos[i]);
+        const OrdenacaoStatus status = ordenacao_ordenar_seguro(vetor, N, metodos[i]);
+        if (status != ORDENACAO_SUCESSO) {
+            fprintf(stderr, "Falha em %s (status %d).\n",
+                    ordenacao_nome(metodos[i]), (int)status);
+            return 1;
+        }
         printf("%-16s ", ordenacao_nome(metodos[i]));
         ordenacao_imprimir(vetor, N);
         printf("  %s\n\n", ordenacao_complexidade(metodos[i]));

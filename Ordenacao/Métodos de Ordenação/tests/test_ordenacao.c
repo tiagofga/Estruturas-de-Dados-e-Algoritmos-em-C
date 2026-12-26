@@ -29,30 +29,30 @@ static int vetor_ordenado(const int *v, size_t n) {
 static void testar_metodo(OrdenacaoMetodo metodo) {
     int v1[] = {5, 3, 8, 1, 9, 2, 7, 4, 6};
     const size_t n1 = sizeof(v1) / sizeof(v1[0]);
-    ordenacao_ordenar(v1, n1, metodo);
+    assert(ordenacao_ordenar_seguro(v1, n1, metodo) == ORDENACAO_SUCESSO);
     assert(vetor_ordenado(v1, n1));
 
     int v2[] = {9, 8, 7, 6, 5, 4, 3, 2, 1};
     const size_t n2 = sizeof(v2) / sizeof(v2[0]);
-    ordenacao_ordenar(v2, n2, metodo);
+    assert(ordenacao_ordenar_seguro(v2, n2, metodo) == ORDENACAO_SUCESSO);
     assert(vetor_ordenado(v2, n2));
 
     int v3[] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
     const size_t n3 = sizeof(v3) / sizeof(v3[0]);
-    ordenacao_ordenar(v3, n3, metodo);
+    assert(ordenacao_ordenar_seguro(v3, n3, metodo) == ORDENACAO_SUCESSO);
     assert(vetor_ordenado(v3, n3));
 
     int v4[] = {42};
-    ordenacao_ordenar(v4, 1U, metodo);
+    assert(ordenacao_ordenar_seguro(v4, 1U, metodo) == ORDENACAO_SUCESSO);
     assert(v4[0] == 42);
 
     int v5[] = {7, 7, 3, 3, 1};
     const size_t n5 = sizeof(v5) / sizeof(v5[0]);
-    ordenacao_ordenar(v5, n5, metodo);
+    assert(ordenacao_ordenar_seguro(v5, n5, metodo) == ORDENACAO_SUCESSO);
     assert(vetor_ordenado(v5, n5));
 
     ordenacao_ordenar(NULL, 5U, metodo);
-    ordenacao_ordenar(v1, 0U, metodo);
+    assert(ordenacao_ordenar_seguro(v1, 0U, metodo) == ORDENACAO_SUCESSO);
 }
 
 static void test_bubble(void) {
@@ -86,23 +86,23 @@ static int comparar_int(const void *a, const void *b) {
 }
 
 /* Compara também o multiconjunto de valores, e não apenas a ordem. */
-static void conferir_quick(int *v, size_t n) {
+static void conferir_ordenacao(int *v, size_t n, OrdenacaoMetodo metodo) {
     int *referencia = malloc(n * sizeof(*referencia));
     assert(referencia != NULL);
     memcpy(referencia, v, n * sizeof(*v));
     qsort(referencia, n, sizeof(*referencia), comparar_int);
-    ordenacao_ordenar(v, n, ORDENACAO_QUICK);
+    assert(ordenacao_ordenar_seguro(v, n, metodo) == ORDENACAO_SUCESSO);
     for (size_t i = 0U; i < n; ++i) {
         assert(v[i] == referencia[i]);
     }
     free(referencia);
 }
 
-static void test_quick_regressao(void) {
+static void testar_regressao(OrdenacaoMetodo metodo) {
     int extremos[] = {INT_MAX, INT_MIN, 0, INT_MAX, -1, INT_MIN};
     int par[] = {2, 1};
-    conferir_quick(extremos, sizeof(extremos) / sizeof(extremos[0]));
-    conferir_quick(par, sizeof(par) / sizeof(par[0]));
+    conferir_ordenacao(extremos, sizeof(extremos) / sizeof(extremos[0]), metodo);
+    conferir_ordenacao(par, sizeof(par) / sizeof(par[0]), metodo);
 
     /* Exaustivo: vetores de 1 a 8 elementos com valores -1, 0 e 1. */
     for (size_t n = 1U, casos = 3U; n <= 8U; ++n, casos *= 3U) {
@@ -113,7 +113,7 @@ static void test_quick_regressao(void) {
                 v[i] = (int)(codigo % 3U) - 1;
                 codigo /= 3U;
             }
-            conferir_quick(v, n);
+            conferir_ordenacao(v, n, metodo);
         }
     }
 
@@ -134,10 +134,37 @@ static void test_quick_regressao(void) {
                     break;
             }
         }
-        conferir_quick(v, n);
+        conferir_ordenacao(v, n, metodo);
     }
     free(v);
+}
+
+static void test_quick_regressao(void) {
+    testar_regressao(ORDENACAO_QUICK);
     PASS("test_quick_regressao");
+}
+
+static void test_merge_regressao(void) {
+    testar_regressao(ORDENACAO_MERGE);
+    PASS("test_merge_regressao");
+}
+
+static void test_status_e_compatibilidade(void) {
+    int v[] = {3, 1, 2};
+    const int original[] = {3, 1, 2};
+    assert(ordenacao_ordenar_seguro(v, 3U, (OrdenacaoMetodo)99) == ORDENACAO_ERRO_ARGUMENTO);
+    assert(ordenacao_ordenar_seguro(NULL, 0U, (OrdenacaoMetodo)99) == ORDENACAO_ERRO_ARGUMENTO);
+    assert(ordenacao_ordenar_seguro(v, SIZE_MAX, ORDENACAO_MERGE) == ORDENACAO_ERRO_ARGUMENTO);
+    assert(memcmp(v, original, sizeof(v)) == 0);
+
+    /* Compatibilidade: ponteiro para função com a assinatura anterior. */
+    void (*legado)(int *, size_t, OrdenacaoMetodo) = ordenacao_ordenar;
+    legado(v, 3U, (OrdenacaoMetodo)99);
+    legado(NULL, 3U, ORDENACAO_MERGE);
+    assert(memcmp(v, original, sizeof(v)) == 0);
+    legado(v, 3U, ORDENACAO_MERGE);
+    assert(v[0] == 1 && v[1] == 2 && v[2] == 3);
+    PASS("test_status_e_compatibilidade");
 }
 
 static void test_heap(void) {
@@ -187,6 +214,8 @@ int main(void) {
     test_insertion();
     test_selection();
     test_merge();
+    test_merge_regressao();
+    test_status_e_compatibilidade();
     test_quick();
     test_quick_regressao();
     test_heap();

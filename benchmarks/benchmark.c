@@ -122,7 +122,7 @@ static int comparar_int(const void *a, const void *b) {
     return (x > y) - (x < y);
 }
 
-static int bench_quick(size_t n, unsigned perfil) {
+static int bench_ordenacao(size_t n, unsigned perfil, OrdenacaoMetodo metodo, const char *nome) {
     static const char *const nomes[] = {
         "equal", "few_unique", "ascending", "descending", "pseudo_random"
     };
@@ -131,7 +131,7 @@ static int bench_quick(size_t n, unsigned perfil) {
     if (v == NULL || referencia == NULL) {
         free(v);
         free(referencia);
-        fprintf(stderr, "failed to allocate Quick Sort benchmark\n");
+        fprintf(stderr, "failed to allocate %s benchmark\n", nome);
         return 0;
     }
 
@@ -152,18 +152,24 @@ static int bench_quick(size_t n, unsigned perfil) {
     qsort(referencia, n, sizeof(*referencia), comparar_int);
 
     const clock_t start = clock();
-    ordenacao_ordenar(v, n, ORDENACAO_QUICK);
+    const OrdenacaoStatus status = ordenacao_ordenar_seguro(v, n, metodo);
     const clock_t end = clock();
+    if (status != ORDENACAO_SUCESSO) {
+        fprintf(stderr, "%s benchmark failed (status %d)\n", nome, (int)status);
+        free(v);
+        free(referencia);
+        return 0;
+    }
 
     for (size_t i = 0U; i < n; ++i) {
         if (v[i] != referencia[i]) {
-            fprintf(stderr, "Quick Sort benchmark: incorrect result\n");
+            fprintf(stderr, "%s benchmark: incorrect result\n", nome);
             free(v);
             free(referencia);
             return 0;
         }
     }
-    printf("QuickSort,%zu,%s,%.3f\n", n, nomes[perfil], elapsed_ms(start, end));
+    printf("%s,%zu,%s,%.3f\n", nome, n, nomes[perfil], elapsed_ms(start, end));
     free(v);
     free(referencia);
     return 1;
@@ -179,7 +185,8 @@ int main(void) {
     bench_kruskal();
     for (size_t n = 25000U; n <= 100000U; n *= 2U) {
         for (unsigned perfil = 0U; perfil < 5U; ++perfil) {
-            if (!bench_quick(n, perfil)) {
+            if (!bench_ordenacao(n, perfil, ORDENACAO_QUICK, "QuickSort") ||
+                !bench_ordenacao(n, perfil, ORDENACAO_MERGE, "MergeSort")) {
                 return EXIT_FAILURE;
             }
         }

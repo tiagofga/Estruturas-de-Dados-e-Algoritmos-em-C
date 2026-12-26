@@ -74,9 +74,32 @@ Este documento é a referência detalhada dos algoritmos de ordenação implemen
 | Médio | Θ(n log n) | |
 | Pior | Θ(n log n) | |
 
-- **Espaço extra:** O(n) — buffers temporários para a etapa de intercalação
-- **Estável:** sim
-- **Custo em vetor:** requer alocação dinâmica; garantia de O(n log n) em todos os cenários.
+- **Espaço extra:** O(n) — um único buffer de n inteiros, alocado antes da recursão e reutilizado em todas as intercalações; pilha O(log n).
+- **Estável:** sim, pois em empate a metade esquerda é escolhida primeiro.
+- **Custo em vetor:** O(n log n) em toda ordenação concluída com sucesso. Para n > 1, há uma única alocação dinâmica, em vez de duas por intercalação. Se a alocação falhar, nenhuma escrita terá ocorrido no vetor.
+
+### Tratamento de erros na API
+
+A função recomendada é `ordenacao_ordenar_seguro(vetor, n, metodo)`, com retorno do tipo `OrdenacaoStatus`:
+
+| Retorno | Significado |
+|---------|-------------|
+| `ORDENACAO_SUCESSO` | Vetor ordenado (ou operação vazia/trivial) |
+| `ORDENACAO_ERRO_ARGUMENTO` | Método inválido, ponteiro nulo para n > 0 ou tamanho em bytes não representável |
+| `ORDENACAO_ERRO_MEMORIA` | Falha de alocação do buffer auxiliar do Merge Sort |
+
+Em caso de erro, o vetor permanece inalterado. `NULL` é permitido com n = 0 e método válido; vetores com zero ou um elemento não exigem alocação. O chamador continua responsável por fornecer um vetor com pelo menos n inteiros acessíveis.
+
+```c
+int vetor[] = {5, 2, 4, 2, 1};
+OrdenacaoStatus status = ordenacao_ordenar_seguro(
+    vetor, sizeof(vetor) / sizeof(vetor[0]), ORDENACAO_MERGE);
+if (status != ORDENACAO_SUCESSO) {
+    /* tratar o erro; o vetor original permanece intacto */
+}
+```
+
+A função antiga `ordenacao_ordenar` (`void`) continua disponível por compatibilidade, mas descarta o status; use a nova API em código que precisa detectar falhas.
 
 ---
 
