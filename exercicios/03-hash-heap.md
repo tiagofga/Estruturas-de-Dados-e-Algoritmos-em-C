@@ -2,7 +2,7 @@
 
 ## Tabela Hash
 
-1. Implemente redimensionamento automático quando o fator de carga passar de 0,75.
+1. Explique o rehash automático da implementação (limite 0,75). Crie uma variante com capacidade fixa e compare as duas usando o mesmo conjunto de chaves, medindo fator de carga, comprimento máximo de cadeia e tempo de inserção/busca.
 2. Implemente uma função que retorna o maior comprimento de cadeia nos baldes.
 3. Compare colisões usando diferentes capacidades: 5, 7, 10 e 101.
 4. Adapte a tabela para armazenar strings como chaves.

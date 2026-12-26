@@ -33,27 +33,56 @@ static void bench_avl(void) {
     avl_destruir(raiz);
 }
 
-static void bench_tabela_hash(void) {
-    TabelaHash *tabela = tabela_hash_criar(10007U);
+static int bench_tabela_hash(size_t capacidade_inicial, const char *operacao) {
+    TabelaHash *tabela = tabela_hash_criar(capacidade_inicial);
     if (tabela == NULL) {
         fprintf(stderr, "failed to create hash table\n");
-        return;
+        return 0;
     }
 
     clock_t start = clock();
     for (int i = 0; i < BENCH_SIZE; ++i) {
-        (void)tabela_hash_inserir(tabela, i, i * 2);
+        if (!tabela_hash_inserir(tabela, i, i * 2)) {
+            goto falha;
+        }
+    }
+    if (tabela_hash_tamanho(tabela) != (size_t)BENCH_SIZE ||
+        tabela_hash_fator_carga(tabela) > 0.75) {
+        goto falha;
     }
     for (int i = 0; i < BENCH_SIZE; ++i) {
         int valor = 0;
-        (void)tabela_hash_buscar(tabela, i, &valor);
+        if (!tabela_hash_buscar(tabela, i, &valor) || valor != i * 2) {
+            goto falha;
+        }
     }
     for (int i = 0; i < BENCH_SIZE; i += 2) {
-        (void)tabela_hash_remover(tabela, i);
+        if (!tabela_hash_remover(tabela, i)) {
+            goto falha;
+        }
     }
     clock_t end = clock();
-    printf("TabelaHash,%d,insert+search+remove_half,%.3f\n", BENCH_SIZE, elapsed_ms(start, end));
+
+    if (tabela_hash_tamanho(tabela) != (size_t)(BENCH_SIZE / 2) ||
+        (capacidade_inicial == 4U && tabela_hash_capacidade(tabela) == capacidade_inicial) ||
+        (capacidade_inicial == 10007U && tabela_hash_capacidade(tabela) != capacidade_inicial)) {
+        goto falha;
+    }
+    for (int i = 0; i < BENCH_SIZE; ++i) {
+        int valor = 0;
+        const int encontrado = tabela_hash_buscar(tabela, i, &valor);
+        if (encontrado != i % 2 || (encontrado && valor != i * 2)) {
+            goto falha;
+        }
+    }
+    printf("TabelaHash,%d,%s,%.3f\n", BENCH_SIZE, operacao, elapsed_ms(start, end));
     tabela_hash_destruir(tabela);
+    return 1;
+
+falha:
+    fprintf(stderr, "Hash table benchmark: incorrect result or allocation failure\n");
+    tabela_hash_destruir(tabela);
+    return 0;
 }
 
 static void bench_kruskal(void) {
@@ -143,7 +172,10 @@ static int bench_quick(size_t n, unsigned perfil) {
 int main(void) {
     puts("module,size,operation,time_ms");
     bench_avl();
-    bench_tabela_hash();
+    if (!bench_tabela_hash(10007U, "insert+search+remove_half") ||
+        !bench_tabela_hash(4U, "grow+insert+search+remove_half")) {
+        return EXIT_FAILURE;
+    }
     bench_kruskal();
     for (size_t n = 25000U; n <= 100000U; n *= 2U) {
         for (unsigned perfil = 0U; perfil < 5U; ++perfil) {

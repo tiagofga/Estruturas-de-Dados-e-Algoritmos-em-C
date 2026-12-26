@@ -23,6 +23,7 @@ A saída segue formato CSV:
 module,size,operation,time_ms
 AVL,5000,insert+search+remove_half,1.234
 TabelaHash,5000,insert+search+remove_half,0.456
+TabelaHash,5000,grow+insert+search+remove_half,0.789
 Kruskal,200,mst_edges_600_ok_1,0.789
 QuickSort,25000,equal,0.123
 ```
@@ -32,9 +33,11 @@ QuickSort,25000,equal,0.123
 | Módulo | Operação medida |
 |--------|-----------------|
 | AVL | Inserção, busca e remoção de metade dos elementos |
-| TabelaHash | Inserção, busca e remoção de metade dos elementos |
+| TabelaHash | Inserção, busca e remoção de metade dos elementos; capacidade inicial de 10007 (sem rehash) e 4 (com rehash) |
 | AlgoritmosGrafos | Kruskal em grafo ponderado sintético |
 | QuickSort | Ordenação de 25 mil, 50 mil e 100 mil inteiros: iguais, cinco valores distintos, crescente, decrescente e pseudoaleatório |
+
+A tabela hash executa as mesmas operações nos dois cenários (5 mil chaves distintas), verificando retornos, valores, tamanho e crescimento. O primeiro já possui capacidade suficiente; o segundo inclui o custo de redimensionamentos no tempo medido. A criação da tabela e a verificação final dos elementos restantes ficam fora da medição. Não se trata de uma comparação com uma implementação de capacidade fixa.
 
 O Quick Sort usa semente fixa no perfil pseudoaleatório e mede apenas a ordenação; preparação e conferência contra `qsort` ficam fora do intervalo cronometrado. Os valores CSV acima são ilustrativos. Compare os perfis e tamanhos no mesmo ambiente, sem impor limites de tempo dependentes da máquina.
 
