@@ -1,18 +1,78 @@
+<div class="aed-hero" markdown="1">
+
+<div class="aed-hero-main" markdown="1">
+
+<div class="aed-kicker">Material didático</div>
+
 # Estruturas de Dados e Algoritmos em C
 
-Material didático e repositório de referência sobre **estruturas de dados e algoritmos implementados em C**.
+Do conceito à implementação: estude estruturas de dados, resolva problemas e analise a complexidade com exemplos executáveis em C.
 
-**Português** | [English](./en/README.md)
+<div class="aed-actions" markdown="1">
 
-O projeto reúne explicações conceituais, implementações executáveis, testes automatizados, análise de complexidade, exercícios e benchmarks. Esta página organiza o conteúdo existente em um percurso de estudo progressivo.
+[Começar pelo roteiro](./RoteiroAulas.md) [Resolver exercícios](./exercicios/README.md)
 
-> **Repositório público:** [github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C)
+</div>
+
+</div>
+
+<div class="aed-hero-aside" markdown="1">
+
+**15** semanas de estudo
+
+**6** listas de exercícios
+
+**28** diagramas didáticos
+
+</div>
+
+</div>
+
+<div class="aed-resources" markdown="1">
+
+**Português** · [English](./en/README.md) · [GitHub](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C)
+
+</div>
 
 ## Destaques do material
 
-- [Exercícios](./exercicios/README.md): seis listas práticas integradas à navegação.
-- [Modelo de documentação](./ModeloDocumentacao.md): objetivos, representação, operações, invariantes, complexidade, exemplos em C e exercícios.
-- Diagramas Mermaid e exemplos em C em listas encadeadas, tabela hash, AVL, heap e grafos.
+<div class="aed-cards" markdown="1">
+
+<div class="aed-card" markdown="1">
+
+### [Fundamentos](./TAD.md)
+
+Entenda tipos abstratos de dados, memória, ponteiros e [complexidade](./Algoritmos.md).
+
+</div>
+
+<div class="aed-card" markdown="1">
+
+### [Estruturas lineares e hash](./ListasEncadeadas.md)
+
+Explore listas, pilhas, filas, heap e [tabelas hash](./TabelaHash.md) com exemplos em C.
+
+</div>
+
+<div class="aed-card" markdown="1">
+
+### [Árvores e grafos](./AVL.md)
+
+Visualize rotações AVL e [representações de grafos](./Grafo.md) com diagramas Mermaid.
+
+</div>
+
+<div class="aed-card" markdown="1">
+
+### [Busca e ordenação](./MetodosOrdenacao.md)
+
+Estude algoritmos de [busca](./MetodosBusca.md), ordenação e compare [benchmarks](./Benchmarks.md).
+
+</div>
+
+</div>
+
+- [Modelo de documentação](./ModeloDocumentacao.md): objetivos, invariantes, complexidade, operações e exercícios.
 - [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [histórico de mudanças](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md) e [versões](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
 ## Como usar este material

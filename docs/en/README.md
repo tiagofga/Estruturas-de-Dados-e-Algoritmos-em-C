@@ -1,14 +1,79 @@
+<div class="aed-hero" markdown="1">
+
+<div class="aed-hero-main" markdown="1">
+
+<div class="aed-kicker">Learning materials</div>
+
 # Documentation — Data Structures and Algorithms in C
 
-[Português](../README.md) | **English**
+From concepts to implementation: study data structures, solve problems, and analyze complexity with executable C examples.
 
-Reference for the repository's modules, with C examples, exercises, and complexity analysis.
+<div class="aed-actions" markdown="1">
+
+[Course plan](../RoteiroAulas.md) [Practice exercises](../exercicios/README.md)
+
+</div>
+
+</div>
+
+<div class="aed-hero-aside" markdown="1">
+
+**15** weeks of study
+
+**6** exercise lists
+
+**28** learning diagrams
+
+</div>
+
+</div>
+
+<div class="aed-resources" markdown="1">
+
+[Português](../README.md) · **English** · [GitHub](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C)
+
+</div>
 
 ## Learning resources
 
+<div class="aed-cards" markdown="1">
+
+<div class="aed-card" markdown="1">
+
+### [Fundamentals](./TAD.md)
+
+Explore abstract data types, memory, pointers, and [complexity](./Algorithms.md).
+
+</div>
+
+<div class="aed-card" markdown="1">
+
+### [Linear structures and hash](./LinkedLists.md)
+
+Study lists, stacks, queues, heaps, and [hash tables](./HashTable.md) with C examples.
+
+</div>
+
+<div class="aed-card" markdown="1">
+
+### [Trees and graphs](./AVL.md)
+
+See AVL rotations and [graph representations](./Graph.md) with Mermaid diagrams.
+
+</div>
+
+<div class="aed-card" markdown="1">
+
+### [Search and sorting](./SortingMethods.md)
+
+Study [search](./SearchMethods.md), sorting, and compare [benchmarks](../Benchmarks.md).
+
+</div>
+
+</div>
+
 - [Practice exercises](../exercicios/README.md) and [15-week course plan](../RoteiroAulas.md) (in Portuguese).
 - [Documentation template](./DocumentationTemplate.md) with objectives, representation, operations, invariants, complexity, C examples, and exercises.
-- Mermaid diagrams in linked lists, hash tables, AVL, heap, and graph modules.
 - [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [changelog](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
 Technical stabilization includes three-way Quick Sort, automatic hash table resizing, Merge Sort allocation failure handling, middle-node removal tests, and ADT contract review. The website uses strict MkDocs validation.
