@@ -16,6 +16,13 @@ validation:
     unrecognized_links: warn
     anchors: warn
 
+# As listas ficam em exercicios/; o hook expoe os originais no site.
+hooks:
+  - scripts/mkdocs_exercicios.py
+
+watch:
+  - exercicios
+
 theme:
   name: readthedocs
   navigation_depth: 2
@@ -53,6 +60,14 @@ nav:
   - Busca e ordenação:
       - Métodos de busca: MetodosBusca.md
       - Métodos de ordenação: MetodosOrdenacao.md
+  - Exercícios:
+      - Índice das listas: exercicios/README.md
+      - "01 — Listas": exercicios/01-listas.md
+      - "02 — Pilhas e filas": exercicios/02-pilhas-filas.md
+      - "03 — Hash e heap": exercicios/03-hash-heap.md
+      - "04 — Árvores": exercicios/04-arvores.md
+      - "05 — Grafos": exercicios/05-grafos.md
+      - "06 — Busca, ordenação e complexidade": exercicios/06-busca-ordenacao-complexidade.md
   - Projeto:
       - Organização do repositório: OrganizacaoRepositorio.md
       - Makefiles: Makefiles.md

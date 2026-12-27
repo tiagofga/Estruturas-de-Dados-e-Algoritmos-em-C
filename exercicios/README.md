@@ -13,6 +13,10 @@ Esta pasta reúne exercícios práticos por módulo. A proposta é usar os exerc
 | [05-grafos.md](./05-grafos.md) | Grafos com matriz e lista de adjacência |
 | [06-busca-ordenacao-complexidade.md](./06-busca-ordenacao-complexidade.md) | Busca, ordenação e análise assintótica |
 
+## Manutenção
+
+Os arquivos desta pasta são a fonte única das listas publicadas no site. O MkDocs inclui os arquivos originais diretamente por meio do hook `scripts/mkdocs_exercicios.py`, sem cópias em `docs/`. Para adicionar uma lista, crie o arquivo aqui, atualize este índice e a seção Exercícios do `mkdocs.yml`; execute `bash scripts/build-site.sh` a partir da raiz. O modo estrito detecta páginas sem navegação e links inválidos.
+
 ## Sugestão de uso
 
 1. Leia a documentação do módulo.

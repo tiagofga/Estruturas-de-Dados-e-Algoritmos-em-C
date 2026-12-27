@@ -17,7 +17,7 @@ Uma sequência recomendada de estudo é:
 3. analisar a interface pública e a implementação correspondente;
 4. compilar e executar os exemplos;
 5. executar os testes automatizados;
-6. resolver os exercícios propostos;
+6. resolver as [listas de exercícios propostas](./exercicios/README.md);
 7. comparar custos de tempo e espaço;
 8. consultar benchmarks quando disponíveis.
 
@@ -67,6 +67,7 @@ Consulte o [Roteiro de aulas](RoteiroAulas.md) para uma distribuição sugerida 
 | [Segurança de memória](./SegurancaMemoria.md) | Contratos de alocação, destruição, overflow de tamanho e arquivos |
 | [Política de nomes](./PadraoNomes.md) | Convenção para novos módulos sem acentos e sem espaços |
 | [Roteiro de aulas](./RoteiroAulas.md) | Sequência semanal sugerida para disciplina |
+| [Exercícios](./exercicios/README.md) | Seis listas práticas e questões de análise por tema |
 
 
 ## Implementações

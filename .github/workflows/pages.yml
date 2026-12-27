@@ -5,6 +5,8 @@ on:
     branches: [master]
     paths:
       - 'docs/**'
+      - 'exercicios/**'
+      - 'scripts/mkdocs_exercicios.py'
       - 'scripts/build-site.sh'
       - 'mkdocs.yml'
       - 'requirements.txt'

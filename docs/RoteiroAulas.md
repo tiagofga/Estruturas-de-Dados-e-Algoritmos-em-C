@@ -22,6 +22,10 @@ Este roteiro organiza o repositório como apoio a uma disciplina de Estruturas d
 | 14 | Grafos básicos | `Grafos/Grafo`, `Grafos/GrafoListaAdjacencia` | Comparar matriz e lista de adjacência em grafos esparsos e densos |
 | 15 | Algoritmos avançados de grafos | `Grafos/AlgoritmosGrafos` | Resolver MST com Kruskal/Prim e caminhos mínimos com Bellman-Ford/Floyd-Warshall |
 
+## Listas de exercícios
+
+As [seis listas temáticas](./exercicios/README.md) complementam o roteiro: [listas](./exercicios/01-listas.md), [pilhas e filas](./exercicios/02-pilhas-filas.md), [hash e heap](./exercicios/03-hash-heap.md), [árvores](./exercicios/04-arvores.md), [grafos](./exercicios/05-grafos.md) e [busca, ordenação e complexidade](./exercicios/06-busca-ordenacao-complexidade.md). Os enunciados podem ser usados como prática ou estudo autônomo.
+
 ## Avaliações sugeridas
 
 1. **Lista prática 1:** TAD, lista, pilha e fila.

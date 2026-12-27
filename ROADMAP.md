@@ -24,7 +24,7 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 ### v0.7.0 — Site e documentação
 
 - [x] [#16 — Normalizar links do MkDocs e restaurar validação estrita](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/16)
-- [ ] [#18 — Publicar exercícios no menu do site](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/18)
+- [x] [#18 — Publicar exercícios no menu do site](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/18)
 - [ ] [#19 — Padronizar e ampliar documentação com diagramas Mermaid](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/19)
 
 ### v0.8.0 — Organização pedagógica
