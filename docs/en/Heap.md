@@ -2,6 +2,12 @@
 
 [Português](../Heap.md) | **English**
 
+## Learning objectives
+
+- Map array indices to a complete binary tree.
+- Trace sift-up and sift-down and validate the heap property.
+- Distinguish heap order from sorted order and search-tree order.
+
 ## Overview
 
 Implementation of a **max heap** in C using a dynamic array. The largest element is always stored at the root, allowing O(1) access to the maximum value and O(log n) insertion/removal.
@@ -13,6 +19,17 @@ A heap is a complete binary tree represented implicitly in an array:
 - right child of `i`: `2 * i + 2`
 
 ---
+
+Array [90, 70, 40, 10, 30] corresponds to the following tree; the labels show index and value. The parent formula applies only for i > 0.
+
+```mermaid
+flowchart TD
+    accTitle: Max heap represented by array indices
+    A["0: 90"] --> B["1: 70"]
+    A --> C["2: 40"]
+    B --> D["3: 10"]
+    B --> E["4: 30"]
+```
 
 ## Data structure
 
@@ -61,8 +78,17 @@ const char *heap_complexidade(void);
 
 Inserts a value at the end of the array and applies sift-up until the max-heap property is restored.
 
-- **Complexity**: O(log n)
+- **Complexity**: O(log n) for sift-up; a resize may cost O(n), so insertion is O(log n) amortized.
 - Automatically resizes when the capacity is reached.
+
+Example: append 80 at index 5, swap with its parent 40 at index 2, then stop because the root 90 is larger.
+
+```mermaid
+flowchart LR
+    accTitle: Sift-up after insertion of 80
+    A["[90, 70, 40, 10, 30, 80]"] -->|swap indices 5 and 2| B["[90, 70, 80, 10, 30, 40]"]
+    B --> C["Stop: 90 >= 80"]
+```
 
 ### `heap_consultar_raiz`
 
@@ -92,12 +118,19 @@ Sorts an array in ascending order using a max heap.
 
 ---
 
+## Invariants
+
+- The occupied portion of the array is contiguous, with 0 ≤ size ≤ capacity.
+- Each parent is greater than or equal to each existing child; siblings need not be sorted.
+- Empty heaps have no maximum; check the operation status.
+- Insert restores heap order by sifting up; removal replaces the root with the last element and sifts down.
+
 ## Complexity summary
 
 | Operation | Complexity |
 |-----------|------------|
 | Peek maximum | O(1) |
-| Insert | O(log n) |
+| Insert | O(log n) amortized; O(n) if resizing |
 | Remove maximum | O(log n) |
 | Build heap | O(n) |
 | Heap sort | O(n log n) |
@@ -150,5 +183,9 @@ make clean
 ```
 
 ---
+
+## Exercises and tests
+
+Trace the removal of the root after inserting 80, then compare the resulting heap with a sorted array. Check heap_valido after each operation and solve the [hash and heap exercises](../exercicios/03-hash-heap.md) (Portuguese).
 
 Back to the [documentation index](./README.md).

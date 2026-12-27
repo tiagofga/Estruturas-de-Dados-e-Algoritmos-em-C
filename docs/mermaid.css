@@ -1,0 +1,24 @@
+/* Diagramas mantêm o tamanho legível; em telas estreitas, rolagem local. */
+.mermaid-diagram {
+    margin: 1.25rem 0;
+    padding: 0.75rem;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid #d9dee5;
+    border-radius: 0.25rem;
+    background: #fff;
+}
+.mermaid-diagram svg {
+    display: block;
+    max-width: none;
+    height: auto;
+    margin-inline: auto;
+}
+.mermaid-diagram:focus-visible {
+    outline: 2px solid #2980b9;
+    outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+    .mermaid-diagram svg { max-width: 100%; }
+}
