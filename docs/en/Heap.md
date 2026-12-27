@@ -33,6 +33,10 @@ typedef struct {
 
 ---
 
+## Ownership and encapsulation
+
+`Heap` remains a complete public type for compatibility and to demonstrate its array representation. Initialize a new or previously destroyed object with `heap_criar` or `heap_construir`, check the return status, and release the internal array with `heap_destruir`. Avoid direct field mutation and shallow copies. See the [ADT design policy](./TAD.md).
+
 ## Public interface
 
 ```c
@@ -111,10 +115,15 @@ int main(void) {
     Heap heap;
     int maior = 0;
 
-    heap_criar(&heap, 4U);
-    heap_inserir(&heap, 40);
-    heap_inserir(&heap, 10);
-    heap_inserir(&heap, 70);
+    if (!heap_criar(&heap, 4U)) {
+        return 1;
+    }
+    if (!heap_inserir(&heap, 40) ||
+        !heap_inserir(&heap, 10) ||
+        !heap_inserir(&heap, 70)) {
+        heap_destruir(&heap);
+        return 1;
+    }
 
     heap_consultar_raiz(&heap, &maior);
     printf("Maximum: %d\n", maior);

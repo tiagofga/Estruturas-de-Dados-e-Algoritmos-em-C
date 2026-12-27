@@ -38,7 +38,9 @@ The worst case occurs when the tree becomes highly unbalanced, similar to a link
 
 ## Notes
 
-This module focuses on the basic BST implementation. Balanced trees such as AVL and Red-Black trees are discussed conceptually and can be added as future implementations.
+The BST node (`No`) is public to teach recursive representation and preserve compatibility. Prefer public operations over editing child pointers. Start with a null root, store the returned root after insertion, and free the nodes with `arvore_destruir`. Existing insertion returns the original root on allocation failure in a nonempty tree, without a separate status. See the [ADT design policy](./TAD.md).
+
+The repository also implements [AVL trees](./AVL.md) using an opaque node type. Red-Black trees are discussed conceptually.
 
 ---
 

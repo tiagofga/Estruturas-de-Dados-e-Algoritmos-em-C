@@ -23,13 +23,13 @@ Exemplos: a lista de elementos de uma fila, o nó raiz de uma árvore, o saldo d
 São as funções que operam sobre os dados, formando a interface pública do TAD.  
 Exemplos: `inserir`, `remover`, `buscar`, `esta_vazia`, `destruir`.
 
-O usuário do TAD **só enxerga as ações**; os dados internos ficam encapsulados.
+Em um TAD opaco, o cliente só acessa as operações. Em C, structs públicas também podem implementar TADs, mas o encapsulamento depende da disciplina de uso.
 
 ---
 
 ## Exemplo básico em C
 
-Abaixo um TAD simples de **Ponto 2D**, mostrando as duas formas de acesso em C:
+Abaixo um registro de valor **Ponto 2D**, propositalmente exposto para demonstrar as duas formas de acesso em C. Não é um exemplo de tipo opaco.
 
 ```c
 /* ── ponto.h ── interface pública (TAD) ── */
@@ -121,7 +121,7 @@ int main(void) {
 - Os arquivos em `include/` definem a **interface pública** (TAD)
 - Os arquivos em `src/` contêm a **implementação interna**
 
-Essa separação facilita manutenção, testes e reutilização.
+Essa separação facilita manutenção, testes e reutilização, mas não torna automaticamente uma struct opaca. O [inventário de interfaces e contratos de propriedade](../../docs/TAD.md#inventario-e-criterios-de-encapsulamento) apresenta as decisões por módulo e um exemplo realmente opaco.
 
 ## Documentação
 
