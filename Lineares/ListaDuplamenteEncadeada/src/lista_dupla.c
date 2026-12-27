@@ -124,6 +124,22 @@ size_t lista_dupla_tamanho(const ListaDupla *lista) {
     return lista != NULL ? lista->tamanho : 0U;
 }
 
+int lista_dupla_primeiro(const ListaDupla *lista, int *valor) {
+    if (lista == NULL || lista->inicio == NULL || valor == NULL) {
+        return 0;
+    }
+    *valor = lista->inicio->valor;
+    return 1;
+}
+
+int lista_dupla_ultimo(const ListaDupla *lista, int *valor) {
+    if (lista == NULL || lista->fim == NULL || valor == NULL) {
+        return 0;
+    }
+    *valor = lista->fim->valor;
+    return 1;
+}
+
 void lista_dupla_imprimir_inicio_fim(const ListaDupla *lista) {
     if (lista == NULL) {
         printf("Lista invalida.\n");

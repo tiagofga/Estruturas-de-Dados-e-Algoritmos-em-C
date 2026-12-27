@@ -28,7 +28,7 @@ size_t lista_encadeada_tamanho(const ListaEncadeada *lista);
 
 ## Doubly linked list
 
-The double linked list module keeps the original educational interface.
+The doubly linked list keeps its complete caller-owned type for compatibility and to teach bidirectional links. Use public operations instead of modifying nodes or shallow-copying the owning struct. See the [encapsulation policy](./TAD.md).
 
 ### Main operations
 
@@ -39,7 +39,12 @@ int lista_dupla_inserir_inicio(ListaDupla *lista, int valor);
 int lista_dupla_inserir_fim(ListaDupla *lista, int valor);
 int lista_dupla_remover(ListaDupla *lista, int valor);
 int lista_dupla_buscar(const ListaDupla *lista, int valor);
+size_t lista_dupla_tamanho(const ListaDupla *lista);
+int lista_dupla_primeiro(const ListaDupla *lista, int *valor);
+int lista_dupla_ultimo(const ListaDupla *lista, int *valor);
 ```
+
+The first/last queries return `1` on success and `0` for an empty or null list or null output pointer. On failure the output remains unchanged. They do not remove elements.
 
 ### Complexity
 
@@ -47,6 +52,7 @@ int lista_dupla_buscar(const ListaDupla *lista, int valor);
 |----------|------------|
 | Insert at front | O(1) |
 | Insert at back | O(1) |
+| Query first/last | O(1) |
 | Search | O(n) |
 | Remove by value | O(n) |
 | Space | O(n) |

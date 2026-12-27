@@ -31,6 +31,8 @@ typedef struct No {
 A árvore inteira é representada por um **ponteiro para o nó raiz** (`No *raiz`).
 Uma árvore vazia é representada por `raiz == NULL`.
 
+O nó é público para ensinar a representação recursiva e preservar a compatibilidade dos exemplos. O código cliente deve preferir as operações públicas e não alterar os ponteiros dos filhos diretamente. A árvore possui os nós, que devem ser liberados por `arvore_destruir`. Veja os [critérios de TAD](./TAD.md).
+
 ---
 
 ## Interface pública
@@ -52,6 +54,7 @@ Insere `valor` na BST mantendo a propriedade de ordenação.
 
 - Se `raiz == NULL`, cria e retorna um novo nó com `valor`.
 - Duplicatas são ignoradas.
+- Uma falha de alocação em árvore não vazia retorna a raiz original; a API não informa um status separado. Se houver necessidade de confirmar a presença do valor, use `arvore_buscar`.
 - **Complexidade**: O(log n) médio, O(n) pior caso.
 
 ### `arvore_buscar`

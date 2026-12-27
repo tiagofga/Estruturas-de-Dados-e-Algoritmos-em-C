@@ -15,11 +15,11 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 ### v0.6.0 — Estabilização técnica
 
-- [ ] [#15 — Corrigir Quick Sort com partição em três vias](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/15)
-- [ ] [#22 — Redimensionar tabela hash e documentar fator de carga](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/22)
-- [ ] [#21 — Propagar falhas de alocação do Merge Sort](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/21)
-- [ ] [#23 — Cobrir remoção intermediária da lista simplesmente encadeada](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/23)
-- [ ] [#13 — Revisar encapsulamento e contratos dos TADs](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/13)
+- [x] [#15 — Corrigir Quick Sort com partição em três vias](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/15)
+- [x] [#22 — Redimensionar tabela hash e documentar fator de carga](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/22)
+- [x] [#21 — Propagar falhas de alocação do Merge Sort](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/21)
+- [x] [#23 — Cobrir remoção intermediária da lista simplesmente encadeada](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/23)
+- [x] [#13 — Revisar encapsulamento e contratos dos TADs](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/13)
 
 ### v0.7.0 — Site e documentação
 

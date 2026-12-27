@@ -31,6 +31,10 @@ typedef struct {
 
 ---
 
+## Propriedade e encapsulamento
+
+`Heap` permanece um tipo completo para preservar a compatibilidade e demonstrar a representação por vetor. Inicialize um objeto novo ou previamente destruído com `heap_criar` ou `heap_construir`, verifique o retorno e libere o vetor interno com `heap_destruir`. Evite modificar campos diretamente ou copiar a struct por valor. Consulte os [critérios de TAD](./TAD.md).
+
 ## Interface pública
 
 ```c
@@ -109,10 +113,15 @@ int main(void) {
     Heap heap;
     int maior = 0;
 
-    heap_criar(&heap, 4U);
-    heap_inserir(&heap, 40);
-    heap_inserir(&heap, 10);
-    heap_inserir(&heap, 70);
+    if (!heap_criar(&heap, 4U)) {
+        return 1;
+    }
+    if (!heap_inserir(&heap, 40) ||
+        !heap_inserir(&heap, 10) ||
+        !heap_inserir(&heap, 70)) {
+        heap_destruir(&heap);
+        return 1;
+    }
 
     heap_consultar_raiz(&heap, &maior);
     printf("Maior: %d\n", maior);
