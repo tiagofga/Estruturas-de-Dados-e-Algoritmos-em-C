@@ -3,7 +3,7 @@
 [Português](./README.md) | **English**
 
 [![CI](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/actions/workflows/ci.yml/badge.svg)](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/actions/workflows/ci.yml)
-![release](https://img.shields.io/badge/release-v0.5.0-orange)
+[![release](https://img.shields.io/github/v/release/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C)](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 ![C](https://img.shields.io/badge/C-language-brightgreen)
 ![gcc](https://img.shields.io/badge/GCC-7%2B-informational)
@@ -18,6 +18,20 @@ Educational repository with implementations of data structures and algorithms in
 
 ---
 
+## Learning materials and online documentation
+
+- [Course website](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/) — PT/EN documentation, C examples, and Mermaid diagrams.
+- [15-week course plan](./docs/RoteiroAulas.md) and [six exercise lists](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/exercicios/) (in Portuguese).
+- [Documentation template](./docs/en/DocumentationTemplate.md) for new pages.
+- [Roadmap](./ROADMAP.md), [changelog](./CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
+
+## Version highlights
+
+- **v0.6.0 — Technical stabilization:** three-way Quick Sort with median-of-three and smaller-side recursion; automatic rehash; Merge Sort allocation failure handling; middle-node removal tests; ADT contract review.
+- **v0.7.0 — Website and documentation:** strict MkDocs validation; exercises in the menu; six expanded PT/EN modules, with 28 Mermaid diagrams and C examples.
+
+---
+
 ## Implemented structures and algorithms
 
 | Module | Documentation | Description | Main complexity |
@@ -29,7 +43,7 @@ Educational repository with implementations of data structures and algorithms in
 | [Queue](./Lineares/Fila) | [docs/en/Queue.md](./docs/en/Queue.md) | Dynamic circular queue (FIFO) and static version, both with fixed capacity | O(1) enqueue/dequeue |
 | [Stack](./Lineares/Pilha) | [docs/en/Stack.md](./docs/en/Stack.md) | Dynamic sequential stack (LIFO) and static version, both with fixed capacity | O(1) push/pop |
 | [HashTable](./Hash/TabelaHash) | [docs/en/HashTable.md](./docs/en/HashTable.md) | Opaque hash table with separate chaining and automatic rehash | O(1) expected (amortized insert), O(n) worst case |
-| [Heap](./Heaps/Heap) | [docs/en/Heap.md](./docs/en/Heap.md) | Dynamic max heap, priority queue, and heap sort | O(1) peek, O(log n) insert/remove |
+| [Heap](./Heaps/Heap) | [docs/en/Heap.md](./docs/en/Heap.md) | Dynamic max heap, priority queue, and heap sort | O(1) peek, O(log n) amortized insertion, O(log n) removal |
 | [Tree](./Arvores/Árvore) / [Arvore](./Arvores/Arvore) | [docs/en/Tree.md](./docs/en/Tree.md) | Binary Search Tree (BST) + AVL/Red-Black concepts | O(log n) average, O(n) worst case |
 | [AVL](./Arvores/AVL) | [docs/en/AVL.md](./docs/en/AVL.md) | Opaque AVL tree with insertion, removal, rotations, and automatic balancing | O(log n) search/insert/remove |
 | [Graph](./Grafos/Grafo) | [docs/en/Graph.md](./docs/en/Graph.md) | Graph using an adjacency matrix, positive weights, BFS/DFS/Dijkstra, and topological sort | O(1) edge lookup |
@@ -52,7 +66,7 @@ Educational repository with implementations of data structures and algorithms in
 | Tree / AVL | CI | CI | AVL | AVL | AVL | Yes |
 | Graph / AdjacencyListGraph | CI | CI | AdjacencyListGraph | AdjacencyListGraph | — | Yes |
 | GraphAlgorithms | CI | CI | CI | CI | CI | Yes |
-| Search / Sorting | CI | CI | — | — | — | Yes |
+| Search / Sorting | CI | CI | Sorting | — | Sorting | Yes |
 
 ---
 
@@ -104,7 +118,9 @@ gcov --version
 | `docs/en/` | English documentation |
 | `exercicios/` | Practice exercises by topic |
 | `benchmarks/` | Consolidated CSV benchmark |
-| `scripts/` | Helper scripts for coverage |
+| `scripts/` | Helper scripts for coverage and site generation |
+| `mkdocs.yml` | Site configuration and PT/EN navigation |
+| `ROADMAP.md` / `CHANGELOG.md` | Planning and change history |
 
 ---
 
@@ -168,6 +184,18 @@ The [`docs/`](./docs) folder contains the main Portuguese documentation. The Eng
 - [Memory safety and allocation](./docs/en/MemorySafety.md)
 - [Module naming policy](./docs/PadraoNomes.md)
 
+### Run the documentation locally
+
+With Python and an active virtual environment:
+
+```bash
+python -m pip install -r requirements.txt
+bash scripts/build-site.sh
+python -m mkdocs serve
+```
+
+The strict build validates navigation, links, and anchors. Mermaid diagrams load on demand; if the CDN is unavailable, their source remains visible.
+
 ## Exercises and course plan
 
 - [Exercises by module](./exercicios/README.md)
@@ -189,7 +217,7 @@ Automated tests are organized in each module's `tests/` directory. The CI builds
 4. Use ASCII names, without accents and without spaces, for new modules.
 5. Add tests in `tests/`.
 6. Ensure `make`, `make test`, `make sanitize`, `make coverage`, and `make benchmark` pass when applicable.
-7. Open a pull request describing the changes.
+7. Open a pull request describing the changes; wait for CI and review before merging into protected `master`.
 
 Found a bug or have a suggestion? [Open an issue.](../../issues/new/choose)
 
