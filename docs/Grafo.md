@@ -1,169 +1,119 @@
 # Grafo — Grafo direcionado e não-direcionado com Matriz de Adjacência
 
-## Visão geral
+**Português** | [English](./en/Graph.md)
 
-Implementação de um grafo em C usando **matriz de adjacência**, com suporte a:
+## Objetivos de aprendizagem
 
-- modo **não-direcionado**
-- modo **direcionado**
-- arestas **não ponderadas** e **ponderadas com pesos positivos**
-- algoritmos principais: BFS, DFS, Dijkstra e ordenação topológica
+- Interpretar um grafo direcionado ou não-direcionado ponderado e sua representação.
+- Rastrear BFS, DFS e Dijkstra, distinguindo quantidade de arestas de peso.
+- Comparar matriz e lista de adjacência em grafos densos e esparsos.
 
-Cada vértice é identificado por um índice inteiro de `0` a `vertices - 1`.
+## Representação
 
----
-
-## Estrutura de dados
+A matriz possui V linhas e V colunas. Cada vértice é um índice de 0 a V-1. M[u][v] vale zero quando não há aresta e um peso positivo caso contrário; arestas não ponderadas usam peso 1.
 
 ```c
-/* include/grafo.h */
 typedef struct {
-    size_t  vertices;
-    int     direcionado;
-    int   **matriz;
+    size_t vertices;
+    int direcionado;
+    int **matriz;
 } Grafo;
 ```
 
-| Campo | Tipo | Descrição |
-|-------|------|-----------|
-| `vertices` | `size_t` | Número de vértices |
-| `direcionado` | `int` | `0` para não-direcionado, `1` para direcionado |
-| `matriz` | `int **` | Matriz `V x V`; `0` indica ausência de aresta; valor positivo indica peso |
 
----
+```mermaid
+flowchart LR
+    accTitle: Grafo direcionado ponderado com três vértices
+    A["0"] -->|2| B["1"]
+    A -->|5| C["2"]
+    B -->|1| C
+```
 
-## Interface pública
+
+Linhas são origens; colunas, destinos. O mesmo grafo possui a seguinte matriz.
+
+| Origem / destino | 0 | 1 | 2 |
+|---|---:|---:|---:|
+| 0 | 0 | 2 | 5 |
+| 1 | 0 | 0 | 1 |
+| 2 | 0 | 0 | 0 |
+
+## Operações principais
 
 ```c
-int  grafo_criar(Grafo *grafo, size_t vertices);
-int  grafo_criar_direcionado(Grafo *grafo, size_t vertices, int direcionado);
+int grafo_criar(Grafo *grafo, size_t vertices);
+int grafo_criar_direcionado(Grafo *grafo, size_t vertices, int direcionado);
 void grafo_destruir(Grafo *grafo);
-int  grafo_adicionar_aresta(Grafo *grafo, size_t origem, size_t destino);
-int  grafo_adicionar_aresta_ponderada(Grafo *grafo, size_t origem, size_t destino, int peso);
-int  grafo_remover_aresta(Grafo *grafo, size_t origem, size_t destino);
-int  grafo_tem_aresta(const Grafo *grafo, size_t origem, size_t destino);
-int  grafo_bfs(const Grafo *grafo, size_t inicio, size_t *ordem, size_t capacidade, size_t *visitados);
-int  grafo_dfs(const Grafo *grafo, size_t inicio, size_t *ordem, size_t capacidade, size_t *visitados);
-int  grafo_dijkstra(const Grafo *grafo, size_t origem, int *distancias, size_t capacidade);
-int  grafo_ordenacao_topologica(const Grafo *grafo, size_t *ordem, size_t capacidade, size_t *tamanho_ordem);
+int grafo_adicionar_aresta(Grafo *grafo, size_t origem, size_t destino);
+int grafo_adicionar_aresta_ponderada(Grafo *grafo, size_t origem, size_t destino, int peso);
+int grafo_remover_aresta(Grafo *grafo, size_t origem, size_t destino);
+int grafo_tem_aresta(const Grafo *grafo, size_t origem, size_t destino);
+int grafo_bfs(const Grafo *grafo, size_t inicio, size_t *ordem, size_t capacidade, size_t *visitados);
+int grafo_dfs(const Grafo *grafo, size_t inicio, size_t *ordem, size_t capacidade, size_t *visitados);
+int grafo_dijkstra(const Grafo *grafo, size_t origem, int *distancias, size_t capacidade);
+int grafo_ordenacao_topologica(const Grafo *grafo, size_t *ordem, size_t capacidade, size_t *tamanho_ordem);
 void grafo_imprimir(const Grafo *grafo);
 ```
 
----
+- Verifique o retorno da criação e das operações de aresta (1 sucesso, 0 falha). Índices inválidos e pesos não positivos são rejeitados.
+- No modo não-direcionado, a aresta é armazenada nos dois sentidos (laço próprio necessita de uma entrada); no direcionado, apenas de origem para destino.
+- Consultar aresta retorna seu peso ou zero se inexistente/inválida. Inserir aresta existente atualiza o peso.
+- BFS e DFS escrevem ordem de visita e quantidade em vetores fornecidos pelo chamador; visitam apenas vértices alcançáveis. Dijkstra recebe vetor de distâncias de capacidade pelo menos V; pesos negativos não são suportados.
 
-## Operações básicas
+## Algoritmos
 
-### `grafo_adicionar_aresta`
+BFS usa fila e visita por número de arestas a partir da origem, encontrando caminhos mínimos em grafos não ponderados. DFS explora um ramo antes de retornar; a ordem depende da iteração dos vizinhos. Dijkstra seleciona um vértice não visitado de menor distância provisória e relaxa suas arestas de saída. No diagrama, a distância 0→2 é 3 pelo caminho 0→1→2, não 5 pela aresta direta.
 
-Adiciona uma aresta com peso `1`. É um atalho para `grafo_adicionar_aresta_ponderada(..., 1)`.
+O módulo de matriz também implementa ordenação topológica de Kahn para grafos direcionados acíclicos; retorna falha para ciclos ou grafos não-direcionados. Uma ordem válida no exemplo é 0, 1, 2.
 
-### `grafo_adicionar_aresta_ponderada`
+## Invariantes
 
-Adiciona uma aresta com peso positivo.
+- Toda aresta armazenada possui extremos válidos e peso positivo; não há duplicatas paralelas do mesmo par ordenado.
+- Representações não-direcionadas são simétricas; arestas direcionadas não exigem uma aresta reversa.
+- O chamador é proprietário do objeto grafo e deve liberar o armazenamento interno pelo destrutor. Não copie superficialmente nem manipule campos diretamente.
 
-- Retorna `0` se os vértices forem inválidos ou se `peso <= 0`.
-- Em grafos não-direcionados, a matriz é preenchida nos dois sentidos.
-- Em grafos direcionados, apenas `origem -> destino` é preenchido.
+## Complexidade
 
----
+| Operação | Custo |
+|---|---|
+| Espaço / criar | O(V²) |
+| Destruir (liberar linhas) | O(V) |
+| Inserir / remover / consultar aresta | O(1) |
+| Listar vizinhos | O(V) |
+| BFS / DFS / Dijkstra / ordenação topológica | O(V²) |
 
-## Complexidade resumida (matriz de adjacência)
+A matriz é adequada quando a consulta de arestas deve ser constante, mas aloca todas as V² células mesmo em grafos esparsos.
 
-| Operação | Complexidade |
-|----------|-------------|
-| Criar | O(V²) |
-| Destruir | O(V) |
-| Adicionar aresta | O(1) |
-| Remover aresta | O(1) |
-| Verificar aresta | O(1) |
-| Listar vizinhos de um vértice | O(V) |
+Veja também: [Lista de adjacência](./GrafoListaAdjacencia.md).
 
----
+## Exemplo C
 
-## Algoritmos implementados
-
-### BFS (Busca em Largura)
-
-- Percorre vértices por nível (usa fila).
-- Menor caminho em número de arestas para grafos não ponderados.
-- Complexidade:
-  - O(V + E) com lista de adjacência
-  - O(V²) com matriz de adjacência
-
-### DFS (Busca em Profundidade)
-
-- Percorre aprofundando caminho (recursiva ou pilha).
-- Usada para componentes conexas, detecção de ciclos e ordenação topológica (DAG).
-- Complexidade:
-  - O(V + E) com lista
-  - O(V²) com matriz
-
-### Dijkstra
-
-- Calcula menor caminho a partir de uma origem.
-- Requer pesos **não negativos**; nesta implementação, apenas pesos positivos são aceitos nas arestas.
-- Complexidade desta implementação com matriz: **O(V²)**.
-
-### Ordenação Topológica
-
-- Implementada com algoritmo de **Kahn** (graus de entrada).
-- Requer grafo direcionado acíclico (DAG).
-- Retorna falha para grafos com ciclo.
-- Complexidade com matriz: **O(V²)**.
-
----
-
-## Matriz vs. Lista de adjacência
-
-| Aspecto | Matriz | Lista |
-|---------|--------|-------|
-| Espaço | O(V²) | O(V + E) |
-| Verificar aresta | O(1) | O(grau) |
-| Listar vizinhos | O(V) | O(grau) |
-| Melhor cenário | Grafos densos | Grafos esparsos |
-
----
-
-## Exemplo de uso
 
 ```c
 #include "grafo.h"
 #include <stdio.h>
 
 int main(void) {
-    Grafo grafo;
-    int distancias[5];
-
-    grafo_criar_direcionado(&grafo, 5U, 1);
-    grafo_adicionar_aresta_ponderada(&grafo, 0U, 1U, 10);
-    grafo_adicionar_aresta_ponderada(&grafo, 0U, 2U, 3);
-    grafo_adicionar_aresta_ponderada(&grafo, 2U, 1U, 4);
-    grafo_adicionar_aresta_ponderada(&grafo, 1U, 3U, 2);
-    grafo_adicionar_aresta_ponderada(&grafo, 3U, 4U, 7);
-
-    grafo_dijkstra(&grafo, 0U, distancias, 5U);
-
-    for (size_t i = 0U; i < 5U; ++i) {
-        printf("Distância até %zu: %d\n", i, distancias[i]);
+    Grafo g;
+    int dist[3];
+    if (!grafo_criar_direcionado(&g, 3U, 1)) {
+        return 1;
     }
-
-    grafo_destruir(&grafo);
-    return 0;
+    int ok = grafo_adicionar_aresta_ponderada(&g, 0U, 1U, 2) &&
+             grafo_adicionar_aresta_ponderada(&g, 0U, 2U, 5) &&
+             grafo_adicionar_aresta_ponderada(&g, 1U, 2U, 1) &&
+             grafo_dijkstra(&g, 0U, dist, 3U);
+    if (ok) {
+        printf("%d %d %d\n", dist[0], dist[1], dist[2]);
+    }
+    grafo_destruir(&g);
+    return ok ? 0 : 1;
 }
 ```
 
----
 
-## Compilar e executar
+Saída esperada: `0 2 3`.
 
-```bash
-cd Grafo
-make
-make run
-make test
-make clean
-```
+## Exercícios e testes
 
----
-
-Voltar para o [índice da documentação](./README.md).
+Monte a matriz e as listas do exemplo, altere o peso de 1→2 e recalcule as distâncias de Dijkstra. Compare as ordens de BFS e DFS (a ordem dos vizinhos pode diferir). Teste extremos inválidos, vértices desconexos e atualização de arestas existentes. Resolva os [exercícios de grafos](./exercicios/05-grafos.md).

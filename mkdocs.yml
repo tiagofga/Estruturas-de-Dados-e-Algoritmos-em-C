@@ -29,7 +29,11 @@ theme:
   titles_only: true
   collapse_navigation: true
 
+extra_css:
+  - mermaid.css
+
 extra_javascript:
+  - mermaid-init.js
   - vercel-analytics.js
   - https://va.vercel-scripts.com/v1/script.js
 
@@ -74,6 +78,7 @@ nav:
       - Aliases ASCII: AliasesASCII.md
       - Padrão de nomes: PadraoNomes.md
       - Benchmarks: Benchmarks.md
+      - Modelo de documentação: ModeloDocumentacao.md
   - English:
       - Overview: en/README.md
       - Fundamentals:
@@ -103,4 +108,5 @@ nav:
       - Project:
           - Repository organization: en/RepositoryOrganization.md
           - Makefiles: en/Makefiles.md
+          - Documentation template: en/DocumentationTemplate.md
   - Repositório no GitHub: https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C

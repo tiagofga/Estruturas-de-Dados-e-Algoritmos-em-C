@@ -1,5 +1,13 @@
 # Heap — Heap Máximo e Fila de Prioridade
 
+**Português** | [English](./en/Heap.md)
+
+## Objetivos de aprendizagem
+
+- Relacionar índices do vetor a uma árvore binária completa.
+- Rastrear subida e descida e validar a propriedade de heap.
+- Distinguir ordem de heap de ordenação total e de árvore de busca.
+
 ## Visão geral
 
 Implementação de um **heap máximo** em C usando vetor dinâmico. O maior elemento fica sempre na raiz, permitindo consulta em O(1) e remoção/inserção em O(log n).
@@ -11,6 +19,17 @@ O heap é uma árvore binária completa representada implicitamente em um array:
 - filho direito de `i`: `2 * i + 2`
 
 ---
+
+O vetor [90, 70, 40, 10, 30] corresponde à árvore abaixo; cada rótulo mostra índice e valor. A fórmula do pai só se aplica para i > 0.
+
+```mermaid
+flowchart TD
+    accTitle: Heap máximo representado por índices do vetor
+    A["0: 90"] --> B["1: 70"]
+    A --> C["2: 40"]
+    B --> D["3: 10"]
+    B --> E["4: 30"]
+```
 
 ## Estrutura de dados
 
@@ -59,8 +78,17 @@ const char *heap_complexidade(void);
 
 Insere um valor no fim do vetor e aplica subida (*sift-up*) até restaurar a propriedade de heap máximo.
 
-- **Complexidade**: O(log n)
+- **Complexidade**: O(log n) para a subida; redimensionar pode custar O(n), portanto a inserção custa O(log n) amortizado.
 - Redimensiona automaticamente quando a capacidade é atingida.
+
+Exemplo: acrescente 80 no índice 5, troque com seu pai 40 no índice 2 e pare porque a raiz 90 é maior.
+
+```mermaid
+flowchart LR
+    accTitle: Subida após inserção de 80
+    A["[90, 70, 40, 10, 30, 80]"] -->|trocar índices 5 e 2| B["[90, 70, 80, 10, 30, 40]"]
+    B --> C["Parar: 90 >= 80"]
+```
 
 ### `heap_consultar_raiz`
 
@@ -90,12 +118,19 @@ Ordena um vetor em ordem crescente usando heap máximo.
 
 ---
 
+## Invariantes
+
+- A parte ocupada do vetor é contígua, com 0 ≤ tamanho ≤ capacidade.
+- Cada pai é maior ou igual a cada filho existente; irmãos não precisam estar ordenados.
+- Heap vazio não possui máximo; verifique o retorno das operações.
+- Inserção restaura a ordem subindo; remoção substitui a raiz pelo último elemento e desce.
+
 ## Complexidade resumida
 
 | Operação | Complexidade |
 |----------|-------------|
 | Consultar maior elemento | O(1) |
-| Inserir | O(log n) |
+| Inserir | O(log n) amortizado; O(n) se redimensionar |
 | Remover maior elemento | O(log n) |
 | Construir heap | O(n) |
 | Heapsort | O(n log n) |
@@ -148,5 +183,9 @@ make clean
 ```
 
 ---
+
+## Exercícios e testes
+
+Rastreie a remoção da raiz após inserir 80 e compare o heap resultante com um vetor ordenado. Confira heap_valido após cada operação e resolva os [exercícios de hash e heap](./exercicios/03-hash-heap.md).
 
 Voltar para o [índice da documentação](./README.md).
