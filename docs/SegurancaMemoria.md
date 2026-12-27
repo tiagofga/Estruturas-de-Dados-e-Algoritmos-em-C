@@ -13,7 +13,7 @@ Este projeto usa C com alocação manual, portanto as implementações seguem um
 
 ## Helper compartilhado
 
-O arquivo [`include/comum/memoria_segura.h`](../include/comum/memoria_segura.h) concentra as checagens de tamanho usadas pelos módulos:
+O arquivo [`include/comum/memoria_segura.h`](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/include/comum/memoria_segura.h) concentra as checagens de tamanho usadas pelos módulos:
 
 ```c
 memoria_multiplicacao_valida(quantidade, sizeof(Tipo))

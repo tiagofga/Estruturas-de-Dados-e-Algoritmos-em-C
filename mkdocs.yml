@@ -4,6 +4,18 @@ site_url: https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/
 repo_url: https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C
 repo_name: tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C
 
+strict: true
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+    absolute_links: warn
+  links:
+    not_found: warn
+    absolute_links: warn
+    unrecognized_links: warn
+    anchors: warn
+
 theme:
   name: readthedocs
   navigation_depth: 2
@@ -15,7 +27,7 @@ extra_javascript:
   - https://va.vercel-scripts.com/v1/script.js
 
 nav:
-  - Início: index.md
+  - Início: README.md
   - Roteiro de aulas: RoteiroAulas.md
   - Fundamentos:
       - Tipos Abstratos de Dados: TAD.md
@@ -47,5 +59,33 @@ nav:
       - Aliases ASCII: AliasesASCII.md
       - Padrão de nomes: PadraoNomes.md
       - Benchmarks: Benchmarks.md
-  - English: en/README.md
+  - English:
+      - Overview: en/README.md
+      - Fundamentals:
+          - Abstract data types: en/TAD.md
+          - Algorithms and complexity: en/Algorithms.md
+          - Computational cost: en/ComputationalCost.md
+          - Static vs. dynamic: en/StaticVsDynamic.md
+          - Memory safety: en/MemorySafety.md
+      - Linear structures:
+          - List: en/List.md
+          - Linked lists: en/LinkedLists.md
+          - Stack: en/Stack.md
+          - Queue: en/Queue.md
+      - Heap and hash:
+          - Heap: en/Heap.md
+          - Hash table: en/HashTable.md
+      - Trees:
+          - Binary search tree: en/Tree.md
+          - AVL: en/AVL.md
+      - Graphs:
+          - Adjacency matrix: en/Graph.md
+          - Adjacency list: en/AdjacencyListGraph.md
+          - Advanced graph algorithms: en/AdvancedGraphAlgorithms.md
+      - Search and sorting:
+          - Search methods: en/SearchMethods.md
+          - Sorting methods: en/SortingMethods.md
+      - Project:
+          - Repository organization: en/RepositoryOrganization.md
+          - Makefiles: en/Makefiles.md
   - Repositório no GitHub: https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C

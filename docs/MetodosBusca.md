@@ -1,7 +1,7 @@
 # Métodos de Busca — Referência de Complexidade
 
 Este documento é a referência detalhada dos algoritmos de busca implementados no módulo
-[Métodos de Busca](../Busca/Métodos%20de%20Busca).
+[Métodos de Busca](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/tree/master/Busca/M%C3%A9todos%20de%20Busca).
 
 ---
 
