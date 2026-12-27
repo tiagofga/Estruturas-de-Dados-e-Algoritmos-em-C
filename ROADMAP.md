@@ -9,7 +9,7 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 - Documentação PT/EN, seis listas de exercícios e roteiro de aulas existentes.
 - MkDocs, GitHub Pages e integração de analytics já incorporados (PRs #9–#12).
 - Contribuições via PR (PR #8); preservar proteção da branch e aguardar CI antes de integrar.
-- A validação estrita do MkDocs foi temporariamente relaxada no PR #10; restaurá-la após normalização.
+- A validação estrita do MkDocs foi temporariamente relaxada no PR #10 e restaurada na v0.7.0 pela issue #16.
 
 ## Milestones planejados
 
@@ -23,7 +23,7 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 ### v0.7.0 — Site e documentação
 
-- [ ] [#16 — Normalizar links do MkDocs e restaurar validação estrita](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/16)
+- [x] [#16 — Normalizar links do MkDocs e restaurar validação estrita](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/16)
 - [ ] [#18 — Publicar exercícios no menu do site](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/18)
 - [ ] [#19 — Padronizar e ampliar documentação com diagramas Mermaid](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/19)
 

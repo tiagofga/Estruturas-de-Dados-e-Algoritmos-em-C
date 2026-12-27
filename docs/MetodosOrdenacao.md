@@ -1,7 +1,7 @@
 # Métodos de Ordenação — Referência de Complexidade
 
 Este documento é a referência detalhada dos algoritmos de ordenação implementados no módulo
-[Métodos de Ordenação](../Ordenacao/Métodos%20de%20Ordenação).
+[Métodos de Ordenação](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/tree/master/Ordenacao/M%C3%A9todos%20de%20Ordena%C3%A7%C3%A3o).
 
 ---
 

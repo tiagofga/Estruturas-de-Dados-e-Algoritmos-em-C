@@ -13,7 +13,7 @@ This project uses C with manual allocation, so implementations follow a small co
 
 ## Shared Helper
 
-[`include/comum/memoria_segura.h`](../../include/comum/memoria_segura.h) centralizes the size checks used by the modules:
+[`include/comum/memoria_segura.h`](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/include/comum/memoria_segura.h) centralizes the size checks used by the modules:
 
 ```c
 memoria_multiplicacao_valida(quantidade, sizeof(Tipo))

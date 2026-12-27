@@ -106,6 +106,6 @@ pastas `tests/` dos módulos implementados:
 
 ## Leitura complementar
 
-- [Resumo introdutório na pasta temática](../Complexidade/README.md)
+- [Resumo introdutório na pasta temática](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/Complexidade/README.md)
 - [Big-O, métodos de busca e ordenação](./Algoritmos.md)
 - [Índice da documentação](./README.md)
