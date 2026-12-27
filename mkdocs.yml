@@ -2,7 +2,7 @@ site_name: Estruturas de Dados e Algoritmos em C
 site_description: Material didático e implementações de estruturas de dados e algoritmos em C
 site_url: https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/
 repo_url: https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C
-repo_name: tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C
+repo_name: GitHub
 
 strict: true
 validation:
@@ -28,9 +28,14 @@ theme:
   navigation_depth: 2
   titles_only: true
   collapse_navigation: true
+  sticky_navigation: false
+
+markdown_extensions:
+  - md_in_html
 
 extra_css:
   - mermaid.css
+  - site.css
 
 extra_javascript:
   - mermaid-init.js
