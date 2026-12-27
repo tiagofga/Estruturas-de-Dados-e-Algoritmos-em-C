@@ -3,7 +3,7 @@
 **Português** | [English](./README.en.md)
 
 [![CI](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/actions/workflows/ci.yml/badge.svg)](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/actions/workflows/ci.yml)
-![release](https://img.shields.io/badge/release-v0.5.0-orange)
+[![release](https://img.shields.io/github/v/release/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C)](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 ![C](https://img.shields.io/badge/C-language-brightgreen)
 ![gcc](https://img.shields.io/badge/GCC-7%2B-informational)
@@ -18,6 +18,20 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 
 ---
 
+## Material didático e documentação online
+
+- [Site da disciplina](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/) — documentação PT/EN, exemplos em C e diagramas Mermaid.
+- [Roteiro de 15 semanas](./docs/RoteiroAulas.md) e [seis listas de exercícios](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/exercicios/).
+- [Modelo de documentação](./docs/ModeloDocumentacao.md) para novas páginas.
+- [Roadmap](./ROADMAP.md), [changelog](./CHANGELOG.md) e [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
+
+## Novidades das versões
+
+- **v0.6.0 — Estabilização técnica:** Quick Sort em três vias com mediana de três e recursão no lado menor; rehash automático; tratamento de falhas de alocação do Merge Sort; testes de remoção intermediária; revisão dos contratos dos TADs.
+- **v0.7.0 — Site e documentação:** validação estrita do MkDocs; exercícios no menu; seis módulos ampliados em PT/EN, com 28 diagramas Mermaid e exemplos em C.
+
+---
+
 ## Estruturas e algoritmos implementados
 
 | Módulo | Documentação | Descrição | Complexidade principal |
@@ -29,7 +43,7 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 | [Fila](./Lineares/Fila) | [docs/Fila.md](./docs/Fila.md) | Fila circular (FIFO) dinâmica e versão estática, ambas com capacidade fixa | O(1) enfileirar/desenfileirar |
 | [Pilha](./Lineares/Pilha) | [docs/Pilha.md](./docs/Pilha.md) | Pilha sequencial (LIFO) dinâmica e versão estática, ambas com capacidade fixa | O(1) empilhar/desempilhar |
 | [TabelaHash](./Hash/TabelaHash) | [docs/TabelaHash.md](./docs/TabelaHash.md) | Tabela hash opaca com encadeamento separado e rehash automático | O(1) esperado (inserção amortizada), O(n) pior caso |
-| [Heap](./Heaps/Heap) | [docs/Heap.md](./docs/Heap.md) | Heap máximo dinâmico, fila de prioridade e Heap Sort | O(1) consultar raiz, O(log n) inserir/remover |
+| [Heap](./Heaps/Heap) | [docs/Heap.md](./docs/Heap.md) | Heap máximo dinâmico, fila de prioridade e Heap Sort | O(1) consultar raiz, O(log n) inserção amortizada, O(log n) remoção |
 | [Árvore](./Arvores/Árvore) / [Arvore](./Arvores/Arvore) | [docs/Arvore.md](./docs/Arvore.md) | Árvore Binária de Busca (BST) + conceitos AVL/Rubro-Negra | O(log n) médio, O(n) pior |
 | [AVL](./Arvores/AVL) | [docs/AVL.md](./docs/AVL.md) | Árvore AVL com inserção, remoção, rotações e balanceamento automático | O(log n) buscar/inserir/remover |
 | [Grafo](./Grafos/Grafo) | [docs/Grafo.md](./docs/Grafo.md) | Grafo com matriz de adjacência, pesos positivos, BFS/DFS/Dijkstra e ordenação topológica | O(1) consulta de aresta |
@@ -104,7 +118,9 @@ gcov --version
 | `docs/en/` | Páginas de referência em inglês |
 | `exercicios/` | Listas práticas por tema |
 | `benchmarks/` | Benchmark consolidado em CSV |
-| `scripts/` | Scripts auxiliares de cobertura |
+| `scripts/` | Scripts auxiliares de cobertura e geração do site |
+| `mkdocs.yml` | Configuração do site e navegação PT/EN |
+| `ROADMAP.md` / `CHANGELOG.md` | Planejamento e histórico de mudanças |
 
 ---
 
@@ -160,13 +176,25 @@ A pasta [`docs/`](./docs) contém a documentação principal em português. A ve
 - [Organização do repositório](./docs/OrganizacaoRepositorio.md)
 - [Makefiles e padrão de build](./docs/Makefiles.md)
 - [Aliases ASCII](./docs/AliasesASCII.md)
-- [Complexidade (Big-O)](./docs/Algoritmos.md#notação-de-complexidade-big-o)
+- [Complexidade (Big-O)](./docs/Algoritmos.md#notacao-de-complexidade-big-o)
 - [Custo computacional e complexidade](./docs/CustoComputacional.md)
 - [Métodos de busca para vetores](./docs/MetodosBusca.md)
 - [Métodos de ordenação para vetores](./docs/MetodosOrdenacao.md)
 - [Lista/Fila/Pilha estática vs dinâmica](./docs/EstaticoVsDinamico.md)
 - [Segurança de memória e alocação](./docs/SegurancaMemoria.md)
 - [Política de nomes de módulos](./docs/PadraoNomes.md)
+
+### Executar a documentação localmente
+
+Com Python e um ambiente virtual ativo:
+
+```bash
+python -m pip install -r requirements.txt
+bash scripts/build-site.sh
+python -m mkdocs serve
+```
+
+O build estrito valida a navegação, os links e as âncoras. Os diagramas Mermaid são carregados sob demanda; sem acesso ao CDN, o código-fonte do diagrama permanece visível.
 
 ## Exercícios e roteiro de aulas
 
@@ -187,7 +215,7 @@ Os testes do projeto estão organizados nas pastas `tests/` de cada módulo impl
 4. Use nomes ASCII, sem acentos e sem espaços, para novos módulos.
 5. Adicione testes em `tests/`.
 6. Garanta que `make`, `make test`, `make sanitize`, `make coverage` e `make benchmark` passam sem erros, quando aplicável.
-7. Abra um pull request descrevendo as mudanças.
+7. Abra um pull request descrevendo as mudanças; aguarde a CI e a revisão antes do merge na branch protegida `master`.
 
 Encontrou um bug ou tem uma sugestão? [Abra uma issue!](../../issues/new/choose)
 

@@ -8,6 +8,13 @@ O projeto reúne explicações conceituais, implementações executáveis, teste
 
 > **Repositório público:** [github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C)
 
+## Destaques do material
+
+- [Exercícios](./exercicios/README.md): seis listas práticas integradas à navegação.
+- [Modelo de documentação](./ModeloDocumentacao.md): objetivos, representação, operações, invariantes, complexidade, exemplos em C e exercícios.
+- Diagramas Mermaid e exemplos em C em listas encadeadas, tabela hash, AVL, heap e grafos.
+- [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [histórico de mudanças](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md) e [versões](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
+
 ## Como usar este material
 
 Uma sequência recomendada de estudo é:
@@ -48,7 +55,7 @@ Consulte o [Roteiro de aulas](RoteiroAulas.md) para uma distribuição sugerida 
 | [Listas encadeadas](./ListasEncadeadas.md) | Lista simplesmente encadeada e lista duplamente encadeada |
 | [Fila](./Fila.md) | Fila circular (FIFO) dinâmica e versão estática com capacidade fixa |
 | [Pilha](./Pilha.md) | Pilha sequencial (LIFO) dinâmica e versão estática com capacidade fixa |
-| [Tabela Hash](./TabelaHash.md) | Tabela hash opaca com encadeamento separado |
+| [Tabela Hash](./TabelaHash.md) | Tabela hash opaca com encadeamento separado e rehash automático |
 | [Heap](./Heap.md) | Heap máximo dinâmico, fila de prioridade e Heap Sort |
 | [Árvore](./Arvore.md) | Árvore Binária de Busca (BST) + conceitos AVL/Rubro-Negra |
 | [AVL](./AVL.md) | Árvore AVL opaca com inserção, remoção, rotações e balanceamento automático |
@@ -86,9 +93,11 @@ As implementações permanecem organizadas no repositório principal:
 | Grafos | `Grafos/` |
 | Complexidade | `Complexidade/` |
 
-A criação deste site não altera a organização nem o comportamento das implementações em C. Ele funciona inicialmente como uma camada de navegação sobre a documentação existente.
+A criação deste site não altera a organização nem o comportamento das implementações em C. O site integra a documentação de referência, exercícios e diagramas conceituais.
 
 ## Qualidade técnica
+
+A estabilização técnica incluiu Quick Sort com partição em três vias, rehash automático, tratamento de falhas de alocação do Merge Sort, testes de remoção intermediária e revisão dos contratos dos TADs.
 
 O repositório possui infraestrutura para:
 
@@ -97,11 +106,12 @@ O repositório possui infraestrutura para:
 - sanitizers em módulos selecionados;
 - cobertura de testes;
 - benchmarks;
-- integração contínua com GitHub Actions.
+- integração contínua com GitHub Actions;
+- build estrito do MkDocs, com validação de links e âncoras.
 
 ## Próximas etapas
 
-A infraestrutura inicial do site será expandida progressivamente com organização por aulas, notas visuais, estudos guiados, atividades e visualizações interativas.
+A próxima etapa é organizar os materiais públicos por semana de aula, com estudos guiados, laboratórios e atividades. Visualizações interativas estão previstas no roadmap.
 
 ---
 

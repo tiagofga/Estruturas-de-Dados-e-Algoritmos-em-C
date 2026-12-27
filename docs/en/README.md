@@ -2,7 +2,16 @@
 
 [Português](../README.md) | **English**
 
-Complete reference for each module in the repository.
+Reference for the repository's modules, with C examples, exercises, and complexity analysis.
+
+## Learning resources
+
+- [Practice exercises](../exercicios/README.md) and [15-week course plan](../RoteiroAulas.md) (in Portuguese).
+- [Documentation template](./DocumentationTemplate.md) with objectives, representation, operations, invariants, complexity, C examples, and exercises.
+- Mermaid diagrams in linked lists, hash tables, AVL, heap, and graph modules.
+- [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [changelog](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
+
+Technical stabilization includes three-way Quick Sort, automatic hash table resizing, Merge Sort allocation failure handling, middle-node removal tests, and ADT contract review. The website uses strict MkDocs validation.
 
 | Module | Description |
 |--------|-------------|
@@ -11,7 +20,7 @@ Complete reference for each module in the repository.
 | [Linked lists](./LinkedLists.md) | Singly and doubly linked lists |
 | [Queue](./Queue.md) | Dynamic circular queue (FIFO) and static version with fixed capacity |
 | [Stack](./Stack.md) | Dynamic sequential stack (LIFO) and static version with fixed capacity |
-| [Hash table](./HashTable.md) | Opaque hash table with separate chaining |
+| [Hash table](./HashTable.md) | Opaque hash table with separate chaining and automatic rehash |
 | [Heap](./Heap.md) | Dynamic max heap, priority queue, and heap sort |
 | [Tree](./Tree.md) | Binary Search Tree (BST) + AVL/Red-Black concepts |
 | [AVL](./AVL.md) | Opaque AVL tree with insertion, removal, rotations, and automatic balancing |

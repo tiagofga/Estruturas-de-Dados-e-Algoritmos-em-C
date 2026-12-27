@@ -1,19 +1,19 @@
 # Roadmap — Estruturas de Dados e Algoritmos em C
 
-O objetivo é evoluir o repositório como material de ensino de AED, preservando as implementações executáveis em C, a estrutura modular e o roteiro de 15 semanas. As versões abaixo são alvos de planejamento, não releases publicados nem compromissos de data.
+O objetivo é evoluir o repositório como material de ensino de AED, preservando as implementações executáveis em C, a estrutura modular e o roteiro de 15 semanas. As versões abaixo organizam os ciclos de trabalho, sem compromissos de data. Consulte o [changelog](./CHANGELOG.md) e as [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases) para o histórico.
 
 ## Estado de partida
 
-- README identifica v0.5.0; a branch principal é `master`.
+- No início do planejamento, o README identificava v0.5.0; a branch principal é `master`.
 - 14 módulos compilados/testados na CI; infraestrutura de cobertura, sanitizers e benchmarks existente.
 - Documentação PT/EN, seis listas de exercícios e roteiro de aulas existentes.
 - MkDocs, GitHub Pages e integração de analytics já incorporados (PRs #9–#12).
 - Contribuições via PR (PR #8); preservar proteção da branch e aguardar CI antes de integrar.
 - A validação estrita do MkDocs foi temporariamente relaxada no PR #10 e restaurada na v0.7.0 pela issue #16.
 
-## Milestones planejados
+## Milestones
 
-### v0.6.0 — Estabilização técnica
+### v0.6.0 — Estabilização técnica (implementação concluída)
 
 - [x] [#15 — Corrigir Quick Sort com partição em três vias](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/15)
 - [x] [#22 — Redimensionar tabela hash e documentar fator de carga](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/22)
@@ -21,7 +21,7 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 - [x] [#23 — Cobrir remoção intermediária da lista simplesmente encadeada](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/23)
 - [x] [#13 — Revisar encapsulamento e contratos dos TADs](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/13)
 
-### v0.7.0 — Site e documentação
+### v0.7.0 — Site e documentação (implementação concluída)
 
 - [x] [#16 — Normalizar links do MkDocs e restaurar validação estrita](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/16)
 - [x] [#18 — Publicar exercícios no menu do site](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/18)
