@@ -24,7 +24,7 @@ O repositório segue uma organização modular: cada estrutura ou família de al
 | `*/tests/` | Testes automatizados do módulo |
 | `docs/` | Documentação em português |
 | `docs/en/` | Documentação em inglês |
-| `exercicios/` | Exercícios práticos separados por tema |
+| `exercicios/` | Exercícios práticos separados por tema (fonte única do [menu de exercícios](./exercicios/README.md)) |
 | `benchmarks/` | Benchmark consolidado e saída CSV |
 | `scripts/` | Scripts auxiliares, como geração de cobertura |
 

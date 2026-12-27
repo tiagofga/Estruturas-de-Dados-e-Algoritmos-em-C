@@ -30,6 +30,7 @@ Complete reference for each module in the repository.
 | [Memory safety](./MemorySafety.md) | Allocation, destruction, size overflow, and file-handling contracts |
 | [Module naming policy](../PadraoNomes.md) | Naming convention for new modules without accents or spaces |
 | [Weekly course plan](../RoteiroAulas.md) | Suggested weekly sequence for a course |
+| [Practice exercises](../exercicios/README.md) | Six topic-based exercise lists (in Portuguese) |
 
 ---
 

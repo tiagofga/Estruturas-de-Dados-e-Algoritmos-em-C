@@ -24,7 +24,7 @@ The repository uses a modular layout: each data structure or algorithm family ha
 | `*/tests/` | Automated tests for the module |
 | `docs/` | Portuguese documentation |
 | `docs/en/` | English documentation |
-| `exercicios/` | Practical exercises by topic |
+| `exercicios/` | Practical exercises by topic (single source for the [exercise pages](../exercicios/README.md)) |
 | `benchmarks/` | Consolidated benchmark and CSV output |
 | `scripts/` | Helper scripts, such as coverage generation |
 
