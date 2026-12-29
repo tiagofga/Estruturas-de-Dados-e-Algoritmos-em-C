@@ -8,6 +8,7 @@ on:
       - 'exercicios/**'
       - 'scripts/mkdocs_exercicios.py'
       - 'scripts/build-site.sh'
+      - 'scripts/validate-diagrams.py'
       - 'mkdocs.yml'
       - 'requirements.txt'
       - '.github/workflows/validate-site.yml'
@@ -30,6 +31,9 @@ jobs:
 
       - name: Install site dependencies
         run: python -m pip install -r requirements.txt
+
+      - name: Validate teaching diagrams
+        run: python scripts/validate-diagrams.py
 
       - name: Validate MkDocs build
         run: bash scripts/build-site.sh
