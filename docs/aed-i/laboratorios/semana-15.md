@@ -1,4 +1,4 @@
-# Laboratório 15 — Integração e revisão
+# Laboratório 15 - Integração e revisão
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-15.md) · [Notas de aula](../notas-de-aula/semana-15.md) · [Estudo guiado](../estudos-guiados/semana-15.md) · [Laboratório](../laboratorios/semana-15.md) · [Atividades](../atividades/semana-15.md)
 
@@ -73,3 +73,13 @@ Código, testes e análise de complexidade; preserve módulos originais.
 ## Contrato adicional
 
 O cadastro deve estar inicializado e manter IDs únicos em ordem crescente.
+
+## Roteiro de integração (100 minutos)
+
+- 15 min: definir interface e invariantes do cadastro.
+- 25 min: executar o exemplo original e verificar contratos.
+- 30 min: comparar vetor ordenado e lista simples com a mesma sequência de operações.
+- 20 min: testar duplicatas, ausência, remoção e falhas com sanitizers.
+- 10 min: registrar resultados, limitações e decisão de engenharia.
+
+Entregue código, instruções de compilação, casos de teste e tabela de contagens. Preserve os critérios de avaliação do roteiro curricular.

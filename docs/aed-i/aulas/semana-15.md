@@ -1,4 +1,4 @@
-# Aula 15 — Integração e revisão
+# Aula 15 - Integração e revisão
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-15.md) · [Notas de aula](../notas-de-aula/semana-15.md) · [Estudo guiado](../estudos-guiados/semana-15.md) · [Laboratório](../laboratorios/semana-15.md) · [Atividades](../atividades/semana-15.md)
 
@@ -29,3 +29,17 @@ flowchart TD
 ## Ilustração
 
 ![Integração e revisão: sequência de estados](../../assets/images/fundamentos/integracao.svg)
+
+## Encontros teóricos de integração
+
+| Tempo | Encontro 1: projeto e decisões de engenharia | Encontro 2: revisão integrada |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Recuperação de conceitos |
+| 30 min | Contratos e representações | Invariantes e complexidade |
+| 25 min | Projeto de cadastro | Resolução comentada |
+| 25 min | Comparação experimental | Simulado e discussão |
+| 10 min | Revisão de requisitos | Síntese do semestre |
+
+## Critérios de escolha
+
+Compare o custo de consultas, atualizações, memória e requisitos de estabilidade antes de escolher uma estrutura. Justifique as decisões com contratos e evidências experimentais.
