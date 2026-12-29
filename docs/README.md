@@ -18,7 +18,7 @@ Do conceito à implementação: estude estruturas de dados, resolva problemas e 
 
 <div class="aed-hero-aside" markdown="1">
 
-**15** semanas de estudo
+**30** semanas de estudo
 
 **6** listas de exercícios
 
@@ -90,6 +90,8 @@ Uma sequência recomendada de estudo é:
 
 ## Percurso sugerido
 
+[AED I — Fundamentos e estruturas lineares](aed-i/README.md) · [AED II — Estruturas avançadas e algoritmos](aed-ii/README.md)
+
 O conteúdo pode ser acompanhado aproximadamente nesta ordem:
 
 1. fundamentos de C, memória e TAD;
@@ -104,7 +106,7 @@ O conteúdo pode ser acompanhado aproximadamente nesta ordem:
 10. grafos e suas representações;
 11. algoritmos clássicos de grafos.
 
-Consulte o [Roteiro de aulas](RoteiroAulas.md) para uma distribuição sugerida ao longo de 15 semanas.
+Consulte o [Roteiro de aulas](RoteiroAulas.md) para uma distribuição sugerida em dois semestres de 15 semanas.
 
 ## Referência por módulo
 

@@ -44,7 +44,10 @@ extra_javascript:
 
 nav:
   - Início: README.md
-  - Roteiro de aulas: RoteiroAulas.md
+  - Roteiro de aulas:
+      - Visão geral: RoteiroAulas.md
+      - AED I: aed-i/README.md
+      - AED II: aed-ii/README.md
   - Fundamentos:
       - Tipos Abstratos de Dados: TAD.md
       - Algoritmos e complexidade: Algoritmos.md

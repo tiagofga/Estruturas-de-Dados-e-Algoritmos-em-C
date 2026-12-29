@@ -21,7 +21,7 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 ## Material didático e documentação online
 
 - [Site da disciplina](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/) — documentação PT/EN, exemplos em C e diagramas Mermaid.
-- [Roteiro de 15 semanas](./docs/RoteiroAulas.md) e [seis listas de exercícios](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/exercicios/).
+- [Roteiro de AED I e AED II (30 semanas)](./docs/RoteiroAulas.md) e [seis listas de exercícios](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/exercicios/).
 - [Modelo de documentação](./docs/ModeloDocumentacao.md) para novas páginas.
 - [Roadmap](./ROADMAP.md), [changelog](./CHANGELOG.md) e [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
