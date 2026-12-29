@@ -8,6 +8,10 @@ Referência: [TAD](../../TAD.md).
 
 O TAD define operações e semântica independentemente da representação. Em C, um tipo incompleto no header permite ocultar campos. O módulo controla criação e destruição; o cliente não acessa a representação.
 
+## Ilustração
+
+![Interface e implementação de um TAD](../../assets/images/fundamentos/tad.svg)
+
 ## Pseudocódigo
 
 ```text

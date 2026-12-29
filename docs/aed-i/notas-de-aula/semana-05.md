@@ -8,6 +8,10 @@ Referência: [CustoComputacional](../../CustoComputacional.md).
 
 O fornece limite superior assintótico, Ω inferior e Θ limite justo. Melhor, médio e pior caso são propriedades distintas da notação. Contagem de operações é independente de tempo de relógio; benchmarks complementam a análise.
 
+## Ilustração
+
+![Contagem de pares](../../assets/images/fundamentos/complexidade.svg)
+
 ## Pseudocódigo
 
 ```text

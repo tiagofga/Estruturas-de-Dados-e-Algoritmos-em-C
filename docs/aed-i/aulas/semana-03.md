@@ -25,3 +25,7 @@ flowchart TD
  C --> D[Testes]
  D --> E[Análise]
 ```
+
+## Ilustração
+
+![Redução do intervalo recursivo](../../assets/images/fundamentos/recursao.svg)

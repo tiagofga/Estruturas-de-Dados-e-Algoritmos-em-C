@@ -25,3 +25,7 @@ flowchart TD
  C --> D[Testes]
  D --> E[Análise]
 ```
+
+## Ilustração
+
+![Interface e implementação de um TAD](../../assets/images/fundamentos/tad.svg)
