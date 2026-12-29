@@ -20,9 +20,9 @@ Explicar contratos, rastrear operações e justificar complexidade.
 
 ```mermaid
 flowchart TD
- A[Origem] -->|2| B[Intermediário]
- B -->|1| C[Destino]
- A -->|5| C
+ A[Origem] ---|2| B[Intermediário]
+ B ---|1| C[Destino]
+ A ---|5| C
 ```
 
 ## Ilustração

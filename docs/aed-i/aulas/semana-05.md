@@ -20,10 +20,14 @@ Contar operações, distinguir O, Ω e Θ e comparar crescimento.
 
 ```mermaid
 flowchart TD
- A[Problema] --> B[Contrato]
- B --> C[Implementação]
- C --> D[Testes]
- D --> E[Análise]
+ A["Inicializar contador e i"] --> B{"i menor que n?"}
+ B -->|Não| F["Retornar contador"]
+ B -->|Sim| C["j recebe i + 1"]
+ C --> D{"j menor que n?"}
+ D -->|Sim| E["Contar par e incrementar j"]
+ E --> D
+ D -->|Não| G["Incrementar i"]
+ G --> B
 ```
 
 ## Ilustração

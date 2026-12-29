@@ -20,10 +20,12 @@ Distinguir compilação, ligação e execução; utilizar funções, vetores e t
 
 ```mermaid
 flowchart TD
- A[Problema] --> B[Contrato]
- B --> C[Implementação]
- C --> D[Testes]
- D --> E[Análise]
+ A["Fonte C"] --> B["Compilar unidade"]
+ B --> C{"Compilação bem-sucedida?"}
+ C -->|Não| D["Corrigir diagnóstico"]
+ D --> B
+ C -->|Sim| E["Ligar objetos"]
+ E --> F["Executar testes"]
 ```
 
 ## Ilustração
