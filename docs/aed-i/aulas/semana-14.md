@@ -1,4 +1,4 @@
-# Aula 14 — Quick Sort
+# Aula 14 - Quick Sort
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-14.md) · [Notas de aula](../notas-de-aula/semana-14.md) · [Estudo guiado](../estudos-guiados/semana-14.md) · [Laboratório](../laboratorios/semana-14.md) · [Atividades](../atividades/semana-14.md)
 
@@ -31,3 +31,19 @@ flowchart TD
 ## Ilustração
 
 ![Quick Sort: sequência de estados](../../assets/images/ordenacao/quick.svg)
+
+## Organização dos encontros teóricos
+
+| Tempo | Encontro 1: Particionamento e escolha de pivô | Encontro 2: Três regiões, recorrências e profundidade |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Decomposição e operações | Provas e análise |
+| 25 min | Rastreamento manual | Demonstração em C |
+| 25 min | Exercícios | Simulação e casos-limite |
+| 10 min | Síntese | Avaliação formativa |
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="quick"></div>
+
+Observe os intervalos ativos, as comparações e as escritas no vetor. A representação usa pivô central no Quick Sort e buffer auxiliar no Merge Sort.

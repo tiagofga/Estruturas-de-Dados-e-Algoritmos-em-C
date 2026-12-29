@@ -69,11 +69,12 @@
   }
   function mountAlgorithms(root) {
     const search = root.dataset.simulator === "search";
+    const advanced = root.dataset.simulator === "merge" || root.dataset.simulator === "quick";
     const make = (tag, text) => { const e=document.createElement(tag); if(text!==undefined)e.textContent=text; return e; };
     const label=make("label","Vetor (até 12 inteiros separados por vírgula): ");
     const input=make("input"); input.type="text"; input.value=search?"1,3,5,7,9,11,13,15":"5,2,4,1"; input.style.width="100%"; label.append(input);
     const choice=make("select"); choice.setAttribute("aria-label","Algoritmo");
-    for(const name of search?["Linear","Binária"]:["Bubble","Selection","Insertion"]){const o=make("option",name);o.value=name;choice.append(o);}
+    for(const name of search?["Linear","Binária"]:advanced?[root.dataset.simulator==="merge"?"Merge":"Quick"]:["Bubble","Selection","Insertion"]){const o=make("option",name);o.value=name;choice.append(o);}
     const keyLabel=make("label","Chave: "), key=make("input");key.type="number";key.value="15";keyLabel.append(key);
     const visual=make("div");visual.className="aed-sim-cells";
     const status=make("p");status.setAttribute("aria-live","polite");
@@ -96,6 +97,31 @@
         let lo=0,hi=a.length,found=-1;
         while(lo<hi){const m=choice.value==="Linear"?lo:lo+Math.floor((hi-lo)/2);comparisons++;snap("Inspecionar índice "+m+"; intervalo ["+lo+","+hi+").",[m]);if(a[m]===x){found=m;break;}if(choice.value==="Linear"||a[m]<x)lo=m+1;else hi=m;}
         snap(found<0?"Chave ausente.":"Encontrado no índice "+found+".",found<0?[]:[found]);
+      }else if(choice.value==="Merge"){
+        function merge(lo,hi){
+          if(hi-lo<2)return;
+          const m=lo+Math.floor((hi-lo)/2);
+          snap("Dividir ["+lo+","+hi+") em "+m+".",Array.from({length:hi-lo},(_,i)=>lo+i));
+          merge(lo,m);merge(m,hi);
+          let i=lo,j=m;const tmp=[];
+          while(i<m&&j<hi){comparisons++;snap("Comparar cabeças; buffer: ["+tmp.join(", ")+"]",[i,j]);tmp.push(a[i]<=a[j]?a[i++]:a[j++]);}
+          while(i<m)tmp.push(a[i++]);while(j<hi)tmp.push(a[j++]);
+          snap("Buffer ordenado: ["+tmp.join(", ")+"]");
+          tmp.forEach((v,k)=>{a[lo+k]=v;writes++;snap("Copiar buffer para vetor.",[lo+k]);});
+        }
+        merge(0,a.length);
+      }else if(choice.value==="Quick"){
+        function quick(lo,hi){
+          while(hi-lo>1){
+            const p=a[lo+Math.floor((hi-lo)/2)];let lt=lo,i=lo,gt=hi;
+            const state=()=> "Pivô "+p+" | lt="+lt+" i="+i+" gt="+gt;
+            const swap=(x,y)=>{if(x!==y){[a[x],a[y]]=[a[y],a[x]];writes+=2;}};
+            while(i<gt){comparisons++;snap("Classificar elemento. "+state(),[i]);if(a[i]<p){swap(lt,i);lt++;i++;}else{comparisons++;if(a[i]>p){gt--;swap(i,gt);}else i++;}snap("Regiões atualizadas. "+state());}
+            snap("Partição concluída. "+state(),Array.from({length:gt-lt},(_,k)=>lt+k));
+            if(lt-lo<hi-gt){quick(lo,lt);lo=gt;}else{quick(gt,hi);hi=lt;}
+          }
+        }
+        quick(0,a.length);
       }else if(choice.value==="Bubble"){
         for(let end=a.length;end>1;end--){let changed=false;for(let j=1;j<end;j++){comparisons++;snap("Comparar vizinhos.",[j-1,j]);if(a[j-1]>a[j]){[a[j-1],a[j]]=[a[j],a[j-1]];writes+=2;changed=true;snap("Trocar vizinhos.",[j-1,j]);}}if(!changed)break;}
       }else if(choice.value==="Selection"){
@@ -108,5 +134,5 @@
     function render(){visual.replaceChildren();prev.disabled=index===0;next.disabled=index>=frames.length-1;if(!frames.length)return;const f=frames[index];f.a.forEach((v,i)=>{const e=make("span","["+i+"] "+v);if(f.active.includes(i)){e.style.fontWeight="bold";e.style.outline="2px solid currentColor";}visual.append(e);});status.textContent="Etapa "+(index+1)+"/"+frames.length+": "+f.msg+" | "+(search?"Inspeções: ":"Comparações: ")+f.comparisons+(search?"":" | Escritas no vetor: "+f.writes)+(f.held===null?"":" | Chave temporária: "+f.held);}
     prev.addEventListener("click",()=>{if(index>0)index--;render();});next.addEventListener("click",()=>{if(index<frames.length-1)index++;render();});reset.addEventListener("click",build);input.addEventListener("input",build);choice.addEventListener("change",build);key.addEventListener("input",build);build();
   }
-  document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".aed-simulator").forEach(root => ["search", "sort"].includes(root.dataset.simulator) ? mountAlgorithms(root) : ["stack", "queue"].includes(root.dataset.simulator) ? mountLinear(root) : mount(root)));
+  document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".aed-simulator").forEach(root => ["search", "sort", "merge", "quick"].includes(root.dataset.simulator) ? mountAlgorithms(root) : ["stack", "queue"].includes(root.dataset.simulator) ? mountLinear(root) : mount(root)));
 })();
