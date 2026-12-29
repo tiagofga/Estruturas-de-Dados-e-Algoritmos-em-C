@@ -28,7 +28,7 @@ Educational repository with implementations of data structures and algorithms in
 ## Learning paths
 
 - [AED I](./docs/aed-i/README.md): introductory materials for all 15 weeks, integrative project and public practice exam (Portuguese).
-- [AED II](./docs/aed-ii/README.md): materials for weeks 1–6; weeks 7–15 to be developed (Portuguese).
+- [AED II](./docs/aed-ii/README.md): materials for weeks 1–10; weeks 11–15 to be developed (Portuguese).
 
 ## Security and governance
 
