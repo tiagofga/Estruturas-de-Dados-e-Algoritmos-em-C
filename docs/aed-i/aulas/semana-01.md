@@ -4,17 +4,27 @@
 
 Referência: [Makefiles](../../Makefiles.md).
 
-## Objetivos
 
-Distinguir compilação, ligação e execução; utilizar funções, vetores e testes.
+## Objetivos de aprendizagem
+
+1. Distinguir pré-processamento, compilação, montagem, ligação e execução.
+2. Separar declaração e definição de funções.
+3. Especificar limites e pré-condições de vetores.
+4. Rastrear e justificar a soma por invariante.
+5. Comparar custo temporal e espaço auxiliar.
+6. Executar testes e interpretar diagnósticos.
 
 ## Sequência sugerida
 
-1. Diagnóstico: Qual a diferença entre erro de compilação e erro de ligação?
-2. Exposição: Um arquivo fonte é traduzido em código objeto; o linker resolve símbolos entre objetos. O compilador pode detectar incompatibilidades de tipos, mas não garante correção funcional. Um vetor de n elementos possui índices de 0 a n-1.
-3. Demonstração: Para [2,3,4], o acumulador assume 0, 2, 5 e 9.
-4. Prática: Separar a função em arquivo .c e declaração em .h.
-5. Síntese: Tempo Θ(n), espaço auxiliar Θ(1).
+| Bloco | Tempo sugerido | Estratégia |
+|---|---:|---|
+| Diagnóstico | 10 min | Classificar erros de tradução, ligação e lógica |
+| Exposição | 25 min | Cadeia de ferramentas, interfaces e contratos |
+| Demonstração | 25 min | Compilar objetos, ligar e rastrear soma |
+| Prática | 30 min | Laboratório em duplas, casos-limite |
+| Síntese | 10 min | Invariante, custo e questão de saída |
+
+Os tempos são ajustáveis à carga horária real. Use as notas como fundamentação e não como roteiro de leitura integral em sala.
 
 ## Fluxo de aprendizagem
 
@@ -31,3 +41,8 @@ flowchart TD
 ## Ilustração
 
 ![Fluxo de compilação e ligação](../../assets/images/fundamentos/compilacao.svg)
+
+
+## Avaliação formativa
+
+Peça que o estudante explique por que a ausência de soma.o não impede necessariamente a compilação de main.c, e que justifique o limite i < n. Na saída, solicite o invariante do acumulador e a distinção entre espaço de entrada e auxiliar.

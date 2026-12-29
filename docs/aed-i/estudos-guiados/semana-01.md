@@ -4,20 +4,25 @@
 
 Referência: [Makefiles](../../Makefiles.md).
 
+
 ## Preparação
 
-Leia a referência e as notas de aula. Distinguir compilação, ligação e execução; utilizar funções, vetores e testes.
+Leia as notas, identifique as cinco etapas da cadeia de ferramentas e anote dúvidas sobre ponteiros e limites.
 
-## Questões orientadoras
+## Previsão e investigação
 
-1. Qual a diferença entre erro de compilação e erro de ligação?
-2. Por que o limite do laço é i < n?
-3. Qual o contrato para um vetor vazio?
+1. Preveja o resultado de compilar main.c sem ligar soma.o.
+2. Explique o que muda quando o protótipo não corresponde à definição.
+3. Rastreie [3,-1,0,5] antes de executar.
+4. Determine se soma(NULL,0) é válida e justifique.
+5. Compare sizeof de um vetor local e de um parâmetro ponteiro.
+6. Conte adições e testes da condição para n=0,1,8.
+7. Formule o invariante e explique inicialização, manutenção e término.
 
-## Verificação
+## Verificação orientada
 
-Registre suas respostas antes de consultar esta síntese: Compilação verifica/traduz a unidade; ligação resolve símbolos. O índice n está fora do vetor. Para n=0, não há acesso ao ponteiro.
+A referência indefinida surge na ligação quando falta a definição necessária. O vetor proposto soma 7. O caso vazio não acessa o ponteiro. A contagem de adições é n e a de testes é n+1. Compare suas justificativas com as notas; não apenas os resultados.
 
-## Aplicação
+## Reflexão
 
-Reproduza manualmente: Para [2,3,4], o acumulador assume 0, 2, 5 e 9. Justifique Tempo Θ(n), espaço auxiliar Θ(1).
+Registre um erro encontrado, a etapa em que apareceu, a hipótese formulada e a evidência que permitiu corrigi-lo. Explique por que a aprovação de testes não demonstra corretude universal.

@@ -4,7 +4,7 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 ## Estado de partida
 
-- No início do planejamento, o README identificava v0.5.0; a branch principal é `master`.
+- No início do planejamento, o README identificava v0.5.0; a branch principal é `main`.
 - 14 módulos compilados/testados na CI; infraestrutura de cobertura, sanitizers e benchmarks existente.
 - Documentação PT/EN, seis listas de exercícios e roteiro de aulas existentes.
 - MkDocs, GitHub Pages e integração de analytics já incorporados (PRs #9–#12).
@@ -31,11 +31,20 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 - [ ] [#20 — Estruturar materiais didáticos de AED I e AED II](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/20)
 
-### v0.9.0 — Visualizações interativas
+### v0.9.0 — Aprofundamento acadêmico de AED I
+
+- [ ] Validar padrão editorial e piloto da semana 01.
+- [ ] Expandir as 15 semanas com fundamentação, corretude, exemplos resolvidos, práticas e referências.
+
+### v0.10.0 — Aprofundamento acadêmico de AED II
+
+- [ ] Expandir as 15 semanas com invariantes, demonstrações, análise de algoritmos e aplicações.
+
+### v0.11.0 — Visualizações interativas
 
 - [ ] [#17 — Adicionar visualizações interativas de estruturas e algoritmos](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/17)
 
-### v0.10.0 — Segurança e governança (planejado)
+### v0.12.0 — Segurança e governança (planejado)
 
 - [ ] Dependabot para Python e GitHub Actions; revisar dependências e atualizações.
 - [ ] CodeQL para C/C++ com cobertura dos módulos compilados.
@@ -56,9 +65,10 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 - **v0.6.0:** regressões e contratos técnicos resolvidos, testes e benchmarks pertinentes, documentação consistente.
 - **v0.7.0:** navegação de exercícios, build estrito sem warnings, material de referência com diagramas e links válidos.
 - **v0.8.0:** roteiros de AED I e AED II (30 semanas), materiais públicos mapeados, objetivos, laboratórios e exercícios alinhados; lacunas curriculares identificadas sem apresentar conteúdo pendente como disponível.
-- **v0.9.0:** visualizações integradas e validadas por módulo de ambos os semestres, preservando acessibilidade e execução em C.
-- **v0.10.0:** checks de segurança executados e revisados, achados tratados ou documentados, política de reporte publicada e proteção de branch validada; recursos indisponíveis registrados explicitamente.
-- **v1.0.0:** revisão técnica e pedagógica dos dois semestres, CI estável, documentação consistente, changelog e release revisados.
+- **v0.9.0 e v0.10.0:** revisão individual das 15 semanas de cada semestre, alinhamento entre teoria, laboratório e avaliação, exemplos verificados e referências bibliográficas.
+- **v0.11.0:** visualizações integradas e validadas por módulo de ambos os semestres, preservando acessibilidade e execução em C.
+- **v0.12.0:** checks de segurança executados e revisados, achados tratados ou documentados, política de reporte publicada e proteção de branch validada; recursos indisponíveis registrados explicitamente.
+- **v1.0.0:** revisão técnica e pedagógica dos dois semestres, CI estável, documentação consistente, changelog e release revisados; edição digital consolidada e PDF revisado.
 
 ## Organização curricular
 
@@ -72,5 +82,5 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 Priorizar P0/P1 antes das expansões; cada issue deve ter critérios verificáveis e PRs pequenos.
 Conferir `make`, `make test`, `make sanitize`, `make coverage`, `make benchmark` e a validação do site conforme o escopo.
-Manter código, exemplos, testes e documentação sincronizados. Não fazer push direto em `master`.
+Manter código, exemplos, testes e documentação sincronizados. Não fazer push direto em `main`.
 As issues são a fonte de acompanhamento; marcar as caixas após a conclusão correspondente.
