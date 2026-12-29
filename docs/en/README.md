@@ -18,7 +18,7 @@ From concepts to implementation: study data structures, solve problems, and anal
 
 <div class="aed-hero-aside" markdown="1">
 
-**15** weeks of study
+**30** weeks of study
 
 **6** exercise lists
 
@@ -72,7 +72,7 @@ Study [search](./SearchMethods.md), sorting, and compare [benchmarks](../Benchma
 
 </div>
 
-- [Practice exercises](../exercicios/README.md) and [15-week course plan](../RoteiroAulas.md) (in Portuguese).
+- [Practice exercises](../exercicios/README.md) and [two-semester course plan (30 weeks)](../RoteiroAulas.md) (in Portuguese).
 - [Documentation template](./DocumentationTemplate.md) with objectives, representation, operations, invariants, complexity, C examples, and exercises.
 - [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [changelog](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
@@ -103,7 +103,7 @@ Technical stabilization includes three-way Quick Sort, automatic hash table resi
 | [Static vs. Dynamic](./StaticVsDynamic.md) | Differences between static and dynamic list/queue/stack implementations |
 | [Memory safety](./MemorySafety.md) | Allocation, destruction, size overflow, and file-handling contracts |
 | [Module naming policy](../PadraoNomes.md) | Naming convention for new modules without accents or spaces |
-| [Weekly course plan](../RoteiroAulas.md) | Suggested weekly sequence for a course |
+| [Weekly course plan](../RoteiroAulas.md) | Suggested sequence for two semesters |
 | [Practice exercises](../exercicios/README.md) | Six topic-based exercise lists (in Portuguese) |
 
 ---

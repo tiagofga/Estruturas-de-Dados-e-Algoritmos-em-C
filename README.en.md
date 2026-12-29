@@ -21,7 +21,7 @@ Educational repository with implementations of data structures and algorithms in
 ## Learning materials and online documentation
 
 - [Course website](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/) — PT/EN documentation, C examples, and Mermaid diagrams.
-- [15-week course plan](./docs/RoteiroAulas.md) and [six exercise lists](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/exercicios/) (in Portuguese).
+- [Two-semester course plan (30 weeks)](./docs/RoteiroAulas.md) and [six exercise lists](https://tiagofga.github.io/Estruturas-de-Dados-e-Algoritmos-em-C/exercicios/) (in Portuguese).
 - [Documentation template](./docs/en/DocumentationTemplate.md) for new pages.
 - [Roadmap](./ROADMAP.md), [changelog](./CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 

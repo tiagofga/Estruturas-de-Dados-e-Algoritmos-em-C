@@ -1,26 +1,11 @@
-# Roteiro semanal sugerido
+# Roteiro de aulas
 
-Este roteiro organiza o repositório como apoio a uma disciplina de Estruturas de Dados e Algoritmos em C. A distribuição pode ser ajustada conforme a carga horária da turma.
+Percurso sugerido de dois semestres, com 15 semanas cada, adaptável à carga horária e ao PPC.
 
-## Plano de 15 semanas
+- [AED I — Fundamentos e estruturas lineares](aed-i/README.md)
+- [AED II — Estruturas avançadas e algoritmos](aed-ii/README.md)
 
-| Semana | Tema | Módulos sugeridos | Atividade prática |
-|--------|------|-------------------|-------------------|
-| 1 | Revisão de C, ponteiros, alocação dinâmica e Makefile | `Fundamentos/TAD`, `docs/Algoritmos.md` | Compilar módulos e executar primeiros testes |
-| 2 | Tipo Abstrato de Dados e encapsulamento | `Fundamentos/TAD` | Separar interface `.h` e implementação `.c` em um pequeno TAD |
-| 3 | Lista sequencial dinâmica | `Lineares/Lista` | Implementar remoção por posição e testes |
-| 4 | Listas encadeadas | `Lineares/ListaEncadeada`, `Lineares/ListaDuplamenteEncadeada` | Comparar inserção, busca e remoção em listas sequenciais e encadeadas |
-| 5 | Pilhas | `Lineares/Pilha` | Verificar parênteses balanceados com pilha |
-| 6 | Filas | `Lineares/Fila` | Simular fila de atendimento e fila circular |
-| 7 | Busca e análise de complexidade | `Busca/Métodos de Busca`, `Complexidade` | Comparar busca linear e binária |
-| 8 | Ordenação quadrática | `Ordenacao/Métodos de Ordenação` | Instrumentar comparações em Bubble, Insertion e Selection Sort |
-| 9 | Ordenação eficiente | `Ordenacao/Métodos de Ordenação`, `Heaps/Heap` | Comparar Merge Sort, Quick Sort e Heap Sort |
-| 10 | Heap e fila de prioridade | `Heaps/Heap` | Implementar min heap ou fila de prioridade com pares `(prioridade, valor)` |
-| 11 | Tabela hash | `Hash/TabelaHash` | Medir colisões e fator de carga com diferentes capacidades |
-| 12 | Árvores binárias de busca | `Arvores/Árvore` | Implementar remoção em BST e comparar casos de árvore degenerada |
-| 13 | AVL | `Arvores/AVL` | Testar rotações, inserções e remoções balanceadas |
-| 14 | Grafos básicos | `Grafos/Grafo`, `Grafos/GrafoListaAdjacencia` | Comparar matriz e lista de adjacência em grafos esparsos e densos |
-| 15 | Algoritmos avançados de grafos | `Grafos/AlgoritmosGrafos` | Resolver MST com Kruskal/Prim e caminhos mínimos com Bellman-Ford/Floyd-Warshall |
+Os módulos em C são compartilhados. As atividades dos roteiros são propostas de prática, não materiais completos já publicados. Consulte as referências e as lacunas indicadas em cada semestre.
 
 ## Listas de exercícios
 
