@@ -1,20 +1,44 @@
-# Aula 02 — Ponteiros e alocação dinâmica
+# Aula 02 - Ponteiros e alocação dinâmica
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-02.md) · [Notas de aula](../notas-de-aula/semana-02.md) · [Estudo guiado](../estudos-guiados/semana-02.md) · [Laboratório](../laboratorios/semana-02.md) · [Atividades](../atividades/semana-02.md)
 
 Referência: [SegurancaMemoria](../../SegurancaMemoria.md).
 
+
 ## Objetivos
 
-Distinguir endereço, valor, propriedade e tempo de vida; validar alocação.
+- Interpretar endereços e aliases.
+- Aplicar aritmética de ponteiros dentro dos limites.
+- Distinguir escopo, duração e propriedade.
+- Validar tamanhos e retornos de alocação.
+- Redimensionar sem perder o proprietário.
+- Analisar custos e erros de memória.
 
-## Sequência sugerida
+## Encontro 1 - Ponteiros e memória
 
-1. Diagnóstico: Por que testar overflow antes de multiplicar?
-2. Exposição: Um ponteiro armazena um endereço. Objetos alocados por malloc permanecem vivos até free. Copiar um ponteiro não duplica o objeto. A multiplicação do tamanho deve ser validada antes de alocar; falha de realloc não libera o bloco original.
-3. Demonstração: O chamador recebe um bloco, escreve no índice 2 e libera o bloco uma única vez.
-4. Prática: Implementar redimensionamento com ponteiro temporário.
-5. Síntese: Inicialização de n elementos: Θ(n) no modelo usual; armazenamento Θ(n).
+| Tempo | Atividade |
+| --- | --- |
+| 10 min | Diagnóstico de conhecimentos prévios |
+| 30 min | Endereços, tipos, aliases e vetores |
+| 30 min | Rastreamento de troca por endereço |
+| 20 min | Exercícios de previsão de estados |
+| 10 min | Síntese e avaliação formativa |
+
+## Encontro 2 - Alocação dinâmica e segurança
+
+| Tempo | Atividade |
+| --- | --- |
+| 10 min | Retomada |
+| 30 min | Propriedade, malloc, calloc, realloc e free |
+| 25 min | Demonstração em C |
+| 25 min | Simulação e análise de casos-limite |
+| 10 min | Avaliação formativa |
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="memory"></div>
+
+A representação é conceitual; não reproduz endereços reais nem a organização física da pilha. Use os controles para prever e conferir cada estado.
 
 ## Fluxo de aprendizagem
 

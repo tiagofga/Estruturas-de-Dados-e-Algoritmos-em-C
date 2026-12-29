@@ -1,20 +1,44 @@
-# Aula 03 — Recursividade
+# Aula 03 - Recursividade
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-03.md) · [Notas de aula](../notas-de-aula/semana-03.md) · [Estudo guiado](../estudos-guiados/semana-03.md) · [Laboratório](../laboratorios/semana-03.md) · [Atividades](../atividades/semana-03.md)
 
 Referência: [Algoritmos](../../Algoritmos.md).
 
+
 ## Objetivos
 
-Definir caso base, redução do problema e custo da pilha.
+- Identificar base e medida de redução.
+- Rastrear registros de ativação.
+- Distinguir profundidade e número de chamadas.
+- Demonstrar corretude por indução.
+- Resolver recorrências simples.
+- Comparar versões iterativas e recursivas.
 
-## Sequência sugerida
+## Encontro 1 - Fundamentos da recursividade
 
-1. Diagnóstico: Qual o caso base?
-2. Exposição: Uma função recursiva deve progredir para um caso base. Cada chamada pode consumir um frame de pilha. A busca binária reduz o intervalo pela metade e exige vetor ordenado. Usar intervalo semiaberto evita subtração abaixo de zero.
-3. Demonstração: Buscar 2 em [1,3,5,7]: intervalos [0,4), [0,2), [0,1), [1,1).
-4. Prática: Implementar fatorial com limite explícito para evitar overflow.
-5. Síntese: Pior caso Θ(log n) para n≥2, espaço auxiliar O(log n) sem otimização de cauda.
+| Tempo | Atividade |
+| --- | --- |
+| 10 min | Diagnóstico de conhecimentos prévios |
+| 30 min | Caso base, redução e registros de ativação |
+| 30 min | Rastreamento de fatorial e Fibonacci |
+| 20 min | Exercícios de previsão de estados |
+| 10 min | Síntese e avaliação formativa |
+
+## Encontro 2 - Recorrências e busca binária
+
+| Tempo | Atividade |
+| --- | --- |
+| 10 min | Retomada |
+| 30 min | Indução, recorrências e intervalos semiabertos |
+| 25 min | Demonstração em C |
+| 25 min | Simulação e análise de casos-limite |
+| 10 min | Avaliação formativa |
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="recursion"></div>
+
+A representação é conceitual; não reproduz endereços reais nem a organização física da pilha. Use os controles para prever e conferir cada estado.
 
 ## Fluxo de aprendizagem
 
