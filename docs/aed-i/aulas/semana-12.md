@@ -20,10 +20,10 @@ Comparar trocas, deslocamentos, estabilidade e adaptatividade.
 
 ```mermaid
 flowchart TD
- A[Entrada] --> B[Prefixo ordenado]
- B --> C[Inserir próxima chave]
+ A["Prefixo inicial"] --> B{"Há próxima chave?"}
+ B -->|Não| D["Ordenado"]
+ B -->|Sim| C["Inserir chave no prefixo"]
  C --> B
- C --> D[Ordenado]
 ```
 
 ## Ilustração

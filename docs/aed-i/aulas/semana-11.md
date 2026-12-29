@@ -20,10 +20,13 @@ Comparar busca linear e binária por contagem de comparações.
 
 ```mermaid
 flowchart TD
- A[Intervalo inteiro] --> B[Comparar meio]
- B --> C[Descartar metade]
- C --> B
- B --> D[Encontrado ou vazio]
+ A["Intervalo ordenado"] --> B{"Vazio?"}
+ B -->|Sim| C["Ausente"]
+ B -->|Não| D["Comparar meio"]
+ D --> E{"Igual?"}
+ E -->|Sim| F["Encontrado"]
+ E -->|Não| G["Reduzir intervalo conforme comparação"]
+ G --> B
 ```
 
 ## Ilustração

@@ -20,10 +20,13 @@ Distinguir endereço, valor, propriedade e tempo de vida; validar alocação.
 
 ```mermaid
 flowchart TD
- A[Problema] --> B[Contrato]
- B --> C[Implementação]
- C --> D[Testes]
- D --> E[Análise]
+ A["Solicitar n elementos"] --> B{"Tamanho válido?"}
+ B -->|Não| F["Retornar falha"]
+ B -->|Sim| C["calloc"]
+ C --> D{"Ponteiro não nulo?"}
+ D -->|Não| F
+ D -->|Sim| E["Usar bloco dentro dos limites"]
+ E --> G["free"]
 ```
 
 ## Ilustração

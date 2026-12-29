@@ -20,10 +20,16 @@ Definir caso base, redução do problema e custo da pilha.
 
 ```mermaid
 flowchart TD
- A[Problema] --> B[Contrato]
- B --> C[Implementação]
- C --> D[Testes]
- D --> E[Análise]
+ A["Intervalo semiaberto"] --> B{"Intervalo vazio?"}
+ B -->|Sim| C["Ausente"]
+ B -->|Não| D["Calcular meio"]
+ D --> E{"Chave igual?"}
+ E -->|Sim| F["Encontrado"]
+ E -->|Não| G{"Chave menor?"}
+ G -->|Sim| H["Recorrer à esquerda"]
+ G -->|Não| I["Recorrer à direita"]
+ H --> B
+ I --> B
 ```
 
 ## Ilustração

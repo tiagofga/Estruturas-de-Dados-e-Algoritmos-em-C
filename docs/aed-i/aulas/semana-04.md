@@ -19,11 +19,11 @@ Especificar contratos e invariantes; separar representação de interface.
 ## Fluxo de aprendizagem
 
 ```mermaid
-flowchart TD
- A[Problema] --> B[Contrato]
- B --> C[Implementação]
- C --> D[Testes]
- D --> E[Análise]
+flowchart LR
+ A["Cliente"] --> B["Interface pública .h"]
+ B --> C["Operações em .c"]
+ C --> D["Estado privado"]
+ C --> E["Status ou resultado"]
 ```
 
 ## Ilustração

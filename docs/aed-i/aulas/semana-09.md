@@ -19,11 +19,22 @@ Aplicar LIFO e detectar expressões com delimitadores inválidos.
 ## Diagrama
 
 ```mermaid
-flowchart LR
- A[Entrada] --> B[Empilhar abertura]
- A --> C[Conferir topo no fechamento]
- C --> D[Desempilhar]
- D --> E[Verificar pilha vazia]
+flowchart TD
+ A["Ler próximo caractere"] --> B{"Fim da entrada?"}
+ B -->|Sim| C{"Pilha vazia?"}
+ C -->|Sim| D["Válido"]
+ C -->|Não| X["Inválido"]
+ B -->|Não| E{"Abertura?"}
+ E -->|Sim| F{"Há capacidade?"}
+ F -->|Não| X
+ F -->|Sim| G["Empilhar"]
+ G --> A
+ E -->|Não| H{"Fechamento?"}
+ H -->|Não| A
+ H -->|Sim| I{"Topo corresponde?"}
+ I -->|Não| X
+ I -->|Sim| J["Desempilhar"]
+ J --> A
 ```
 
 ## Ilustração
