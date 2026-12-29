@@ -141,6 +141,43 @@ nav:
           - Atividades: aed-i/atividades/semana-15.md
       - Projeto integrador: aed-i/projeto-integrador.md
       - Simulado público: aed-i/simulados/revisao.md
+  - AED II — Materiais:
+      - "01 — Revisão de complexidade e recursão":
+          - Aula: aed-ii/aulas/semana-01.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-01.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-01.md
+          - Laboratório: aed-ii/laboratorios/semana-01.md
+          - Atividades: aed-ii/atividades/semana-01.md
+      - "02 — Árvores binárias e percursos":
+          - Aula: aed-ii/aulas/semana-02.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-02.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-02.md
+          - Laboratório: aed-ii/laboratorios/semana-02.md
+          - Atividades: aed-ii/atividades/semana-02.md
+      - "03 — Árvore binária de busca (BST)":
+          - Aula: aed-ii/aulas/semana-03.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-03.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-03.md
+          - Laboratório: aed-ii/laboratorios/semana-03.md
+          - Atividades: aed-ii/atividades/semana-03.md
+      - "04 — Árvores AVL":
+          - Aula: aed-ii/aulas/semana-04.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-04.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-04.md
+          - Laboratório: aed-ii/laboratorios/semana-04.md
+          - Atividades: aed-ii/atividades/semana-04.md
+      - "05 — Árvores rubro-negras":
+          - Aula: aed-ii/aulas/semana-05.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-05.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-05.md
+          - Laboratório: aed-ii/laboratorios/semana-05.md
+          - Atividades: aed-ii/atividades/semana-05.md
+      - "06 — Árvores B e B+":
+          - Aula: aed-ii/aulas/semana-06.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-06.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-06.md
+          - Laboratório: aed-ii/laboratorios/semana-06.md
+          - Atividades: aed-ii/atividades/semana-06.md
   - Fundamentos:
       - Tipos Abstratos de Dados: TAD.md
       - Algoritmos e complexidade: Algoritmos.md
