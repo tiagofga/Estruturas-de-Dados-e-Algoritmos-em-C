@@ -1,4 +1,4 @@
-# Aula 01 — C e ambiente de desenvolvimento
+# Aula 01 - C e ambiente de desenvolvimento
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-01.md) · [Notas de aula](../notas-de-aula/semana-01.md) · [Estudo guiado](../estudos-guiados/semana-01.md) · [Laboratório](../laboratorios/semana-01.md) · [Atividades](../atividades/semana-01.md)
 
@@ -14,7 +14,7 @@ Referência: [Makefiles](../../Makefiles.md).
 5. Comparar custo temporal e espaço auxiliar.
 6. Executar testes e interpretar diagnósticos.
 
-## Encontro teórico 1 — Ambiente C e tradução
+## Encontro teórico 1 - Ambiente C e tradução
 
 | Bloco | Minutos sugeridos | Estratégia |
 |---|---:|---|
@@ -24,7 +24,7 @@ Referência: [Makefiles](../../Makefiles.md).
 | Exercícios | 20 | Classificar diagnósticos e interpretar comandos |
 | Síntese | 10 | Explicar produtos de cada etapa |
 
-## Encontro teórico 2 — Interfaces, contratos e análise
+## Encontro teórico 2 - Interfaces, contratos e análise
 
 | Bloco | Minutos sugeridos | Estratégia |
 |---|---:|---|

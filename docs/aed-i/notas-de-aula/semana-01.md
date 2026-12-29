@@ -1,11 +1,11 @@
-# Notas de aula 01 — C e ambiente de desenvolvimento
+# Notas de aula 01 - C e ambiente de desenvolvimento
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-01.md) · [Notas de aula](../notas-de-aula/semana-01.md) · [Estudo guiado](../estudos-guiados/semana-01.md) · [Laboratório](../laboratorios/semana-01.md) · [Atividades](../atividades/semana-01.md)
 
 Referência: [Makefiles](../../Makefiles.md).
 
 
-**Encontro 1:** seções 1–2 (motivação e cadeia de tradução). **Encontro 2:** seções 3–9 (interfaces, contratos, corretude, complexidade e testes). O laboratório é realizado separadamente.
+**Encontro 1:** seções 1-2 (motivação e cadeia de tradução). **Encontro 2:** seções 3-9 (interfaces, contratos, corretude, complexidade e testes). O laboratório é realizado separadamente.
 
 ## 1. Motivação e pré-requisitos
 
@@ -28,7 +28,7 @@ Em uma cadeia GCC típica, o pré-processador expande diretivas como include e d
 
 A opção -c encerra o processo antes da ligação. Assim, uma chamada a uma função declarada, mas não definida nos objetos fornecidos, pode compilar corretamente e falhar no linker. Um erro de tipo detectável durante a tradução é diferente de uma referência indefinida. Um programa que produz uma soma errada pode atravessar todas essas etapas sem diagnóstico.
 
-### Exemplo resolvido 1 — Diagnóstico
+### Exemplo resolvido 1 - Diagnóstico
 
 Considere main.c que inclui soma.h e chama soma. Se gcc -c main.c funciona, mas gcc main.o -o programa falha com undefined reference to soma, a hipótese inicial é ausência do objeto que contém a definição. Compile soma.c separadamente e ligue ambos. Se o protótipo estiver incorreto, corrija a interface antes de tentar resolver a ligação. Não trate todos os erros como falhas de compilação.
 
@@ -82,7 +82,7 @@ int soma(const int *v, size_t n) {
 
 A implementação é intencionalmente simples e depende do contrato anterior. Não é uma API que detecta overflow ou valida a extensão de um objeto apontado. Uma interface de produção pode retornar um estado de erro e usar um parâmetro de saída; a detecção de overflow deve ocorrer antes da adição.
 
-### Exemplo resolvido 2 — Rastreamento
+### Exemplo resolvido 2 - Rastreamento
 
 | Iteração | Elemento | Acumulador antes | Acumulador depois |
 |---|---:|---:|---:|
@@ -110,7 +110,7 @@ No modelo de custo unitário para operações sobre int e size_t, o laço execut
 
 O espaço auxiliar é Θ(1): acumulador e índice ocupam quantidade fixa de memória, independentemente de n. O vetor de entrada ocupa Θ(n), mas não integra o espaço auxiliar. A distinção evita confundir memória total com memória adicional utilizada pelo algoritmo.
 
-### Exemplo resolvido 3 — Comparação
+### Exemplo resolvido 3 - Comparação
 
 Para n = 4, há quatro adições e cinco testes da condição. Para n = 8, oito adições e nove testes. A duplicação da entrada duplica o número de adições, mas não implica exatamente duplicar o tempo medido: custos fixos, cache, otimização e ruído do sistema interferem.
 
@@ -132,6 +132,6 @@ O estudante deve conseguir explicar por que um programa compilável pode estar i
 
 - King, K. N. C Programming: A Modern Approach. 2. ed. W. W. Norton, 2008. Vetores, funções, ponteiros e programas com múltiplos arquivos.
 - Cormen, T. H. et al. Introduction to Algorithms. 4. ed. MIT Press, 2022. Invariantes e análise de algoritmos.
-- ISO/IEC 9899:2011. Programming Languages — C. Semântica de expressões, vetores e tradução.
-- [GCC — Overall Options](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html).
+- ISO/IEC 9899:2011. Programming Languages - C. Semântica de expressões, vetores e tradução.
+- [GCC - Overall Options](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html).
 - [GNU Make Manual](https://www.gnu.org/software/make/manual/).

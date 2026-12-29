@@ -26,7 +26,11 @@ Planejamento de 150 horas-aula no conjunto, considerando um encontro semanal de 
 
 ## Metas editoriais
 
-A extensão das notas depende da complexidade e dos objetivos dos dois encontros: introdutória, 1.000–2.000 palavras; intermediária, 2.000–3.500; avançada, 3.500–5.000; elevada, 4.000–6.000. Faixas orientativas, não critérios eliminatórios. Como referência, 4–6 objetivos, 3–5 exemplos resolvidos, 2–4 diagramas quando úteis, 5–10 questões conceituais, 3–5 exercícios de implementação e 2–3 problemas avançados. Não preencher cotas artificialmente. Diferenciar modelo teórico, exemplo didático e implementação de produção.
+A extensão das notas depende da complexidade e dos objetivos dos dois encontros: introdutória, 1.000-2.000 palavras; intermediária, 2.000-3.500; avançada, 3.500-5.000; elevada, 4.000-6.000. Faixas orientativas, não critérios eliminatórios. Como referência, 4-6 objetivos, 3-5 exemplos resolvidos, 2-4 diagramas quando úteis, 5-10 questões conceituais, 3-5 exercícios de implementação e 2-3 problemas avançados. Não preencher cotas artificialmente. Diferenciar modelo teórico, exemplo didático e implementação de produção.
+
+## Pontuação e estilo
+
+Utilizar exclusivamente o hífen simples (`-`) como separador textual, em português e inglês. Preservar sintaxe técnica, operadores matemáticos, código, comandos, tabelas Markdown e diagramas.
 
 ## Aceitação
 
@@ -36,5 +40,5 @@ Conferir contratos, casos-limite, hipóteses de complexidade, terminologia e cor
 
 - Cormen et al. Introduction to Algorithms. 4. ed. MIT Press, 2022.
 - King, K. N. C Programming: A Modern Approach. 2. ed. W. W. Norton, 2008.
-- Sedgewick, R. Algorithms in C, Parts 1–4. 3. ed. Addison-Wesley, 1998.
+- Sedgewick, R. Algorithms in C, Parts 1-4. 3. ed. Addison-Wesley, 1998.
 - Weiss, M. A. Data Structures and Algorithm Analysis in C. 2. ed. Addison-Wesley, 1997.
