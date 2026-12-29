@@ -43,6 +43,11 @@ int main(void) {
     for (size_t i = 0; i < 65; ++i) longa[i] = '(';
     longa[65] = '\0';
     assert(!balanceada(longa));
+    char limite[129];
+    for (size_t i=0; i<64; ++i) { limite[i]='('; limite[64+i]=')'; }
+    limite[128]='\0';
+    assert(balanceada(limite));
+    assert(!balanceada(NULL));
     return 0;
 }
 ```
@@ -63,3 +68,7 @@ Resultado esperado: saída vazia e código zero, com memória suficiente.
 ## Entrega
 
 Código, testes, comandos e análise de complexidade. Não altere os módulos originais.
+
+## Contrato adicional
+
+A entrada deve ser uma string terminada em NUL; profundidade superior a 64 é rejeitada.

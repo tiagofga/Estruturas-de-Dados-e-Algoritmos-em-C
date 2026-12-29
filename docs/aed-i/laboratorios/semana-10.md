@@ -43,6 +43,10 @@ int main(void) {
     assert(sair(&f, &x) && x == 30);
     assert(sair(&f, &x) && x == 40);
     assert(!sair(&f, &x));
+    assert(f.n == 0 && f.ini == f.fim);
+    assert(entrar(&f, 99));
+    assert(!sair(&f, NULL) && f.n == 1);
+    assert(sair(&f, &x) && x == 99);
     return 0;
 }
 ```
@@ -63,3 +67,7 @@ Resultado esperado: saída vazia e código zero, com memória suficiente.
 ## Entrega
 
 Código, testes, comandos e análise de complexidade. Não altere os módulos originais.
+
+## Contrato adicional
+
+A fila deve estar inicializada, com n <= CAP e índices válidos.

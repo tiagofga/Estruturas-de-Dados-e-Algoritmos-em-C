@@ -49,12 +49,24 @@ size_t insertion(int *v,size_t n) {
     return c;
 }
 
+int comparar(const void *a,const void *b) {
+    int x=*(const int *)a,y=*(const int *)b;
+    return (x>y)-(x<y);
+}
+
 int main(void) {
     int a[]={3,1,2,1}, b[]={3,1,2,1}, c[]={3,1,2,1};
     bubble(a,4); assert(selection(b,4)==6); insertion(c,4);
     int esperado[]={1,1,2,3};
     for(size_t i=0;i<4;++i) assert(a[i]==esperado[i] && b[i]==esperado[i] && c[i]==esperado[i]);
     assert(bubble(a,4)==3 && insertion(c,4)==3);
+    for(unsigned mask=0;mask<81;++mask){
+        int u[4],w[4],z[4],ref[4]; unsigned t=mask;
+        for(size_t j=0;j<4;++j){u[j]=w[j]=z[j]=ref[j]=(int)(t%3)-1;t/=3;}
+        qsort(ref,4,sizeof ref[0],comparar);
+        bubble(u,4);selection(w,4);insertion(z,4);
+        for(size_t j=0;j<4;++j) assert(u[j]==ref[j]&&w[j]==ref[j]&&z[j]==ref[j]);
+    }
     return 0;
 }
 ```
@@ -75,3 +87,7 @@ Resultado esperado: saída vazia e código zero.
 ## Entrega
 
 Código, testes e análise de complexidade; preserve módulos originais.
+
+## Contrato adicional
+
+Vetores devem conter n elementos válidos e contagens caber em size_t.

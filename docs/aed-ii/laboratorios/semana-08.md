@@ -20,6 +20,7 @@ enum { MAX=16 };
 typedef struct { unsigned chave; int valor,prox; } No;
 typedef struct { No nos[MAX]; int balde[MAX]; size_t n,m; } Hash;
 void rehash(Hash *h,size_t m){
+    if(m!=4&&m!=8&&m!=16)return;
     h->m=m;
     for(size_t i=0;i<m;++i)h->balde[i]=-1;
     for(size_t i=0;i<h->n;++i){size_t b=h->nos[i].chave%m;
@@ -51,6 +52,10 @@ int main(void){
     assert(h.n==4&&h.nos[buscar(&h,5)].valor==50);
     assert(inserir(&h,5,55)&&h.n==4);
     assert(h.nos[buscar(&h,5)].valor==55&&buscar(&h,99)==-1);
+    for(unsigned k=100;k<108;++k)assert(inserir(&h,k,(int)k));
+    assert(h.m==MAX&&h.n==12);assert(!inserir(&h,200,1));
+    for(unsigned k=100;k<108;++k)assert(h.nos[buscar(&h,k)].valor==(int)k);
+    rehash(&h,0);assert(h.m==MAX);
     return 0;
 }
 ```
@@ -69,3 +74,7 @@ Medir comprimentos de cadeias; testar atualização e limite de capacidade; comp
 ## Entrega
 
 Código, testes e análise de complexidade.
+
+## Contrato adicional
+
+Inicializar com rehash(&h,4); capacidades admitidas são 4, 8 e 16. O limite de carga restringe a 12 chaves. Capacidade inválida não altera a tabela.

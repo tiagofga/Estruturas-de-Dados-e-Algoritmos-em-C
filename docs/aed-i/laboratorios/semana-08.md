@@ -38,6 +38,8 @@ int main(void) {
     assert(contar_ciclo(&a) == 2);
     assert(c.ant == &a && c.prox == &a);
     assert(contar_ciclo(NULL) == 0);
+    ligar(&a, &a);
+    assert(contar_ciclo(&a) == 1 && a.ant == &a);
     return 0;
 }
 ```
@@ -58,3 +60,7 @@ Resultado esperado: saída vazia e código zero, com memória suficiente.
 ## Entrega
 
 Código, testes, comandos e análise de complexidade. Não altere os módulos originais.
+
+## Contrato adicional
+
+Os nós devem formar um ciclo fechado com ligações recíprocas; ligar exige dois nós válidos.

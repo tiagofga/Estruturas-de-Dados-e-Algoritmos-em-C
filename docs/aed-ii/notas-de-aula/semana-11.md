@@ -39,3 +39,7 @@ size_t kahn(int g[V][V],size_t ordem[V]){
 ## Complexidade
 
 O(V²) com matriz; O(V+E) com lista; espaço auxiliar O(V).
+
+## Contrato e validação
+
+O teste verifica todas as arestas u→v pela condição pos[u] < pos[v]. O vetor de saída deve comportar V vértices; uma ordem parcial não é uma ordenação topológica completa.

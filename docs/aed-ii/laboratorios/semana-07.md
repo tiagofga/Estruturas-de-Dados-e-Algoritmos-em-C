@@ -51,6 +51,9 @@ int main(void){
     assert(extrair(&h,&x)&&x==10);
     int v[]={4,1,4,-2};ordenar(v,4);
     assert(v[0]==-2&&v[1]==1&&v[2]==4&&v[3]==4);
+    for(int k=0;k<CAP;++k){assert(inserir(&h,k));for(size_t j=1;j<h.n;++j)assert(h.v[(j-1)/2]>=h.v[j]);}
+    assert(!inserir(&h,99));
+    for(int k=CAP-1;k>=0;--k)assert(extrair(&h,&x)&&x==k);
     return 0;
 }
 ```
@@ -69,3 +72,7 @@ Testar capacidade máxima, duplicatas e negativos; comparar heap_construir com i
 ## Entrega
 
 Código, testes e análise de complexidade.
+
+## Contrato adicional
+
+O heap deve estar inicializado; extrair exige ponteiro de saída válido.

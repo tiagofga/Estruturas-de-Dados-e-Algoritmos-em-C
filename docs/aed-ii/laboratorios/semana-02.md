@@ -35,6 +35,7 @@ int main(void) {
         assert(n==3);
         for(size_t i=0;i<n;++i) assert(v[i]==e[m][i]);
     }
+    size_t vazio=0;percurso(NULL,0,v,&vazio);assert(vazio==0);
     return 0;
 }
 ```
@@ -53,3 +54,7 @@ Implementar BFS com fila; testar árvore vazia e degenerada; comparar altura e l
 ## Entrega
 
 Código, testes e análise de complexidade; preserve os módulos originais.
+
+## Contrato adicional
+
+A árvore deve ser acíclica; o vetor de saída deve comportar todos os nós e modo deve estar entre 0 e 2.

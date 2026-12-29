@@ -32,6 +32,8 @@ int main(void) {
     assert(dividir(f,&e,&m,&d));
     assert(e.n==1&&e.k[0]==10&&m==20&&d.n==1&&d.k[0]==30);
     f.n=2; assert(!dividir(f,&e,&m,&d));
+    f=(Folha){{10,10,30},3};assert(!dividir(f,&e,&m,&d));
+    f=(Folha){{30,20,10},3};assert(!dividir(f,&e,&m,&d));
     return 0;
 }
 ```
@@ -50,3 +52,7 @@ Simular divisão de raiz e propagação ao pai; desenhar B+ com folhas ligadas; 
 ## Entrega
 
 Código, testes e análise de complexidade; preserve os módulos originais.
+
+## Contrato adicional
+
+As saídas devem ser válidas e não sobrepostas; as três chaves devem ser estritamente crescentes.

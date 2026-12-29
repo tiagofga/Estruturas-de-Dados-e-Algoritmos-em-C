@@ -18,7 +18,7 @@ Altura nula zero, folha um; fator = altura esquerda − direita. LL exige rotaç
 y ← x.esquerda
 x.esquerda ← y.direita
 y.direita ← x
-atualizar altura de x e y
+se alturas forem armazenadas: atualizar altura de x e y
 retornar y
 ```
 
@@ -47,4 +47,4 @@ No *direita(No *x) {
 
 ## Complexidade
 
-Rotação Θ(1); AVL com alturas armazenadas tem operações O(log n). Verificador didático recalcula alturas e pode custar O(n²).
+Rotação Θ(1); AVL com alturas armazenadas tem operações O(log n). O verificador didático recalcula alturas e tem limite superior O(n²); não armazena alturas nos nós. A rotação exige filho esquerdo válido.

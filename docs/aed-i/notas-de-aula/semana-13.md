@@ -47,7 +47,7 @@ void *falhar(size_t n) { (void)n; return NULL; }
 
 ## Rastreamento
 
-[4,1,3,2] divide em [4,1] e [3,2], ordena [1,4] e [2,3], intercala [1,2,3,4]. Alocador deve retornar memória liberável por free.
+[4,1,3,2] divide em [4,1] e [3,2], ordena [1,4] e [2,3], intercala [1,2,3,4]. O alocador deve retornar NULL ou memória suficiente, corretamente alinhada e compatível com `free()`. A falha antes da intercalação preserva o vetor.
 
 ## Complexidade
 

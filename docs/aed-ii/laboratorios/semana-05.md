@@ -26,7 +26,12 @@ int negra(const No *p) {
     if(a<0||b<0||a!=b) return -1;
     return a+!p->vermelho;
 }
-int valida(const No *p) { return (!p||!p->vermelho)&&negra(p)>0; }
+int ordem(const No *p,const No *lo,const No *hi) {
+    if(!p) return 1;
+    if((lo&&p->x<=lo->x)||(hi&&p->x>=hi->x)) return 0;
+    return ordem(p->e,lo,p)&&ordem(p->d,p,hi);
+}
+int valida(const No *p) { return (!p||!p->vermelho)&&negra(p)>0&&ordem(p,NULL,NULL); }
 
 int main(void) {
     No a={10,1,NULL,NULL}, b={30,1,NULL,NULL}, r={20,0,&a,&b};
@@ -34,6 +39,7 @@ int main(void) {
     a.vermelho=0; assert(!valida(&r));
     a.vermelho=1; r.vermelho=1; assert(!valida(&r));
     assert(valida(NULL));
+    r.vermelho=0;a.x=40;assert(!valida(&r));a.x=10;assert(valida(&r));
     return 0;
 }
 ```
@@ -52,3 +58,7 @@ Adicionar verificação BST com limites; simular inserção com tio vermelho e t
 ## Entrega
 
 Código, testes e análise de complexidade; preserve os módulos originais.
+
+## Contrato adicional
+
+A validação exige árvore finita e acíclica; verifica ordem estrita, cores e altura negra.

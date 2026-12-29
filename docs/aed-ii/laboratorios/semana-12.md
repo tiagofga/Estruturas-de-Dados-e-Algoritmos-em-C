@@ -44,6 +44,8 @@ int main(void){
     assert(d[2]==3&&d[3]==INF);
     A b[]={{0,1,1},{1,2,-2},{2,1,0}};
     assert(!dijkstra(b,3,d)&&!bellman(b,3,d));
+    A neg[]={{0,1,4},{1,2,-2},{0,2,5}};
+    assert(bellman(neg,3,d)&&d[2]==2&&!dijkstra(neg,3,e));
     return 0;
 }
 ```
@@ -58,3 +60,7 @@ Resultado esperado: saída vazia e código zero.
 ## Extensões
 
 Testar aresta negativa sem ciclo, vértice inalcançável e ciclo negativo desconexo. Comparar retornos com a API real, que usa -1 para ciclo negativo.
+
+## Contrato adicional
+
+Vértices devem estar em [0,V); somas intermediárias devem caber em int e distâncias finitas ser menores que INF. Dijkstra rejeita pesos negativos.

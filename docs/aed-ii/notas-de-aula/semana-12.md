@@ -51,3 +51,7 @@ int dijkstra(const A *a,size_t n,int d[V]){
 ## Complexidade
 
 Bellman-Ford O(VE); Dijkstra deste exemplo O(V²+VE), pois varre todas as arestas a cada seleção. Com lista e seleção linear O(V²+E).
+
+## Contrato e validação
+
+Os vértices devem estar em [0,V), as somas intermediárias devem caber em int e distâncias finitas devem ser menores que INF. O laboratório inclui pesos negativos sem ciclo e verifica a rejeição por Dijkstra.
