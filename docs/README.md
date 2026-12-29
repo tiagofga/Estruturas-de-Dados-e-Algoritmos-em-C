@@ -169,9 +169,6 @@ O repositório possui infraestrutura para:
 - integração contínua com GitHub Actions;
 - build estrito do MkDocs, com validação de links e âncoras.
 
-## Próximas etapas
-
-A próxima etapa é organizar os materiais públicos por semana de aula, com estudos guiados, laboratórios e atividades. Visualizações interativas estão previstas no roadmap.
 
 ---
 
