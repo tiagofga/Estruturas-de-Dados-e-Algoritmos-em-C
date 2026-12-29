@@ -20,7 +20,7 @@ From concepts to implementation: study data structures, solve problems, and anal
 
 **30** weeks of study
 
-**30** laboratories
+**150** class periods
 
 **2** semesters
 

@@ -20,7 +20,7 @@ Do conceito à implementação: estude estruturas de dados, resolva problemas e 
 
 **30** semanas de estudo
 
-**30** laboratórios
+**150** horas-aula
 
 **2** semestres
 
