@@ -28,7 +28,7 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 ## Percursos didáticos
 
 - [AED I](./docs/aed-i/README.md): materiais introdutórios das 15 semanas, projeto integrador e simulado público.
-- [AED II](./docs/aed-ii/README.md): materiais das semanas 1–10; semanas 11–15 a desenvolver.
+- [AED II](./docs/aed-ii/README.md): materiais introdutórios das 15 semanas, projeto integrador e simulado público.
 
 ## Segurança e governança
 

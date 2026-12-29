@@ -202,6 +202,38 @@ nav:
           - Estudo guiado: aed-ii/estudos-guiados/semana-10.md
           - Laboratório: aed-ii/laboratorios/semana-10.md
           - Atividades: aed-ii/atividades/semana-10.md
+      - "11 — Ordenação topológica":
+          - Aula: aed-ii/aulas/semana-11.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-11.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-11.md
+          - Laboratório: aed-ii/laboratorios/semana-11.md
+          - Atividades: aed-ii/atividades/semana-11.md
+      - "12 — Dijkstra e Bellman-Ford":
+          - Aula: aed-ii/aulas/semana-12.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-12.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-12.md
+          - Laboratório: aed-ii/laboratorios/semana-12.md
+          - Atividades: aed-ii/atividades/semana-12.md
+      - "13 — Floyd-Warshall":
+          - Aula: aed-ii/aulas/semana-13.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-13.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-13.md
+          - Laboratório: aed-ii/laboratorios/semana-13.md
+          - Atividades: aed-ii/atividades/semana-13.md
+      - "14 — Union-Find, Kruskal e Prim":
+          - Aula: aed-ii/aulas/semana-14.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-14.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-14.md
+          - Laboratório: aed-ii/laboratorios/semana-14.md
+          - Atividades: aed-ii/atividades/semana-14.md
+      - "15 — Integração e revisão":
+          - Aula: aed-ii/aulas/semana-15.md
+          - Notas de aula: aed-ii/notas-de-aula/semana-15.md
+          - Estudo guiado: aed-ii/estudos-guiados/semana-15.md
+          - Laboratório: aed-ii/laboratorios/semana-15.md
+          - Atividades: aed-ii/atividades/semana-15.md
+      - Projeto integrador: aed-ii/projeto-integrador.md
+      - Simulado público: aed-ii/simulados/revisao.md
   - Fundamentos:
       - Tipos Abstratos de Dados: TAD.md
       - Algoritmos e complexidade: Algoritmos.md
