@@ -1,0 +1,23 @@
+# Estudo guiado 03 — Recursividade
+
+[Percurso AED I](../README.md) · [Aula](../aulas/semana-03.md) · [Notas de aula](../notas-de-aula/semana-03.md) · [Estudo guiado](../estudos-guiados/semana-03.md) · [Laboratório](../laboratorios/semana-03.md) · [Atividades](../atividades/semana-03.md)
+
+Referência: [Algoritmos](../../Algoritmos.md).
+
+## Preparação
+
+Leia a referência e as notas de aula. Definir caso base, redução do problema e custo da pilha.
+
+## Questões orientadoras
+
+1. Qual o caso base?
+2. Por que m+1 é necessário no ramo direito?
+3. Qual a recorrência do pior caso?
+
+## Verificação
+
+Registre suas respostas antes de consultar esta síntese: Intervalo vazio. Exclui o elemento já comparado e garante progresso. T(n)=T(n/2)+Θ(1).
+
+## Aplicação
+
+Reproduza manualmente: Buscar 2 em [1,3,5,7]: intervalos [0,4), [0,2), [0,1), [1,1). Justifique Pior caso Θ(log n) para n≥2, espaço auxiliar O(log n) sem otimização de cauda.
