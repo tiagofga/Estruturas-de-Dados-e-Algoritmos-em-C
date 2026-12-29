@@ -35,6 +35,15 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 | 05 — Árvores rubro-negras | [Aula](aulas/semana-05.md) | [Notas de aula](notas-de-aula/semana-05.md) | [Estudo guiado](estudos-guiados/semana-05.md) | [Laboratório](laboratorios/semana-05.md) | [Atividades](atividades/semana-05.md) |
 | 06 — Árvores B e B+ | [Aula](aulas/semana-06.md) | [Notas de aula](notas-de-aula/semana-06.md) | [Estudo guiado](estudos-guiados/semana-06.md) | [Laboratório](laboratorios/semana-06.md) | [Atividades](atividades/semana-06.md) |
 
+## Materiais — Unidade 2
+
+| Semana | Aula | Notas de aula | Estudo guiado | Laboratório | Atividades |
+|---|---|---|---|---|---|
+| 07 — Heap e fila de prioridade | [Aula](aulas/semana-07.md) | [Notas de aula](notas-de-aula/semana-07.md) | [Estudo guiado](estudos-guiados/semana-07.md) | [Laboratório](laboratorios/semana-07.md) | [Atividades](atividades/semana-07.md) |
+| 08 — Tabelas hash | [Aula](aulas/semana-08.md) | [Notas de aula](notas-de-aula/semana-08.md) | [Estudo guiado](estudos-guiados/semana-08.md) | [Laboratório](laboratorios/semana-08.md) | [Atividades](atividades/semana-08.md) |
+| 09 — Representações de grafos | [Aula](aulas/semana-09.md) | [Notas de aula](notas-de-aula/semana-09.md) | [Estudo guiado](estudos-guiados/semana-09.md) | [Laboratório](laboratorios/semana-09.md) | [Atividades](atividades/semana-09.md) |
+| 10 — BFS e DFS | [Aula](aulas/semana-10.md) | [Notas de aula](notas-de-aula/semana-10.md) | [Estudo guiado](estudos-guiados/semana-10.md) | [Laboratório](laboratorios/semana-10.md) | [Atividades](atividades/semana-10.md) |
+
 ## Exercícios disponíveis
 
 - [Hash e heap](../exercicios/03-hash-heap.md)
@@ -43,4 +52,4 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 
 ## Avaliação
 
-Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Materiais introdutórios das semanas 1–6 disponíveis; semanas 7–15 a desenvolver.
+Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Materiais introdutórios das semanas 1–10 disponíveis; semanas 11–15 a desenvolver.
