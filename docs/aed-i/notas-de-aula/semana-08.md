@@ -8,6 +8,10 @@ Referência: [ListasEncadeadas](../../ListasEncadeadas.md) · [Lista temática](
 
 Em lista dupla, se a.prox=b então b.ant=a. Em lista circular não vazia, o último aponta para o primeiro; percorrer até NULL não termina. O laboratório usa três nós automáticos para estudar ligações sem alocação. É um exemplo didático, não um novo módulo de lista circular.
 
+## Ilustração
+
+![Ligações duplas circulares](../../assets/images/listas/circular.svg)
+
 ## Pseudocódigo
 
 ```text

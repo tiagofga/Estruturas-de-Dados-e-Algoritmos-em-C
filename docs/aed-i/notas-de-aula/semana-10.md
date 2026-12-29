@@ -8,6 +8,10 @@ Referência: [Fila](../../Fila.md) · [Lista temática](../../exercicios/02-pilh
 
 FIFO preserva a ordem de chegada. O módulo usa array circular de capacidade fixa. inicio indica a próxima remoção; fim a próxima inserção; tamanho distingue cheio e vazio mesmo quando os índices coincidem. O exemplo usa capacidade três e armazenamento embutido.
 
+## Ilustração
+
+![Ordem física e lógica do buffer circular](../../assets/images/filas/fifo.svg)
+
 ## Pseudocódigo
 
 ```text

@@ -8,6 +8,10 @@ Referência: [Lista](../../Lista.md) · [Lista temática](../../exercicios/01-li
 
 Uma lista sequencial ocupa memória contígua. O módulo Lista dobra a capacidade quando necessário; inserir no fim tem custo amortizado constante, mas uma expansão isolada pode copiar todos os elementos. Inserir ou remover no meio exige deslocamentos. O exemplo usa capacidade fixa para isolar esse custo.
 
+## Ilustração
+
+![Deslocamento após remoção](../../assets/images/listas/sequencial.svg)
+
 ## Pseudocódigo
 
 ```text

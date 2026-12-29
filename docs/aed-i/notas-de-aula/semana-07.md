@@ -8,6 +8,10 @@ Referência: [ListasEncadeadas](../../ListasEncadeadas.md) · [Lista temática](
 
 Cada nó guarda valor e sucessor. O último aponta para NULL. O módulo existente é opaco e não guarda ponteiro de fim; inserir no fim exige percurso. O exemplo usa ponteiro para ponteiro para tratar início e meio uniformemente. Todos os nós removidos devem ter sido alocados dinamicamente.
 
+## Ilustração
+
+![Religação após remoção intermediária](../../assets/images/listas/encadeada.svg)
+
 ## Pseudocódigo
 
 ```text

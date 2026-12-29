@@ -24,3 +24,7 @@ flowchart LR
  B --> C[2]
  C --> A
 ```
+
+## Ilustração
+
+![Ordem física e lógica do buffer circular](../../assets/images/filas/fifo.svg)

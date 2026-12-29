@@ -24,3 +24,7 @@ flowchart LR
  B <--> C[30]
  C <--> A
 ```
+
+## Ilustração
+
+![Ligações duplas circulares](../../assets/images/listas/circular.svg)

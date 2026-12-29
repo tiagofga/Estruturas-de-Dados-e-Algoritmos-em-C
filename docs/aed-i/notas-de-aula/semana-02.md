@@ -8,6 +8,10 @@ Referência: [SegurancaMemoria](../../SegurancaMemoria.md).
 
 Um ponteiro armazena um endereço. Objetos alocados por malloc permanecem vivos até free. Copiar um ponteiro não duplica o objeto. A multiplicação do tamanho deve ser validada antes de alocar; falha de realloc não libera o bloco original.
 
+## Ilustração
+
+![Ponteiro e memória alocada](../../assets/images/fundamentos/ponteiros.svg)
+
 ## Pseudocódigo
 
 ```text

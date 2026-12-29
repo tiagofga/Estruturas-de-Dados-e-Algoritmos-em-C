@@ -25,3 +25,7 @@ flowchart LR
  C --> D[Desempilhar]
  D --> E[Verificar pilha vazia]
 ```
+
+## Ilustração
+
+![Pilha de delimitadores](../../assets/images/pilhas/lifo.svg)

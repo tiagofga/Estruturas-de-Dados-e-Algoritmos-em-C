@@ -25,3 +25,7 @@ flowchart TD
  C --> D[Testes]
  D --> E[Análise]
 ```
+
+## Ilustração
+
+![Fluxo de compilação e ligação](../../assets/images/fundamentos/compilacao.svg)

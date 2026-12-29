@@ -8,6 +8,10 @@ Referência: [Makefiles](../../Makefiles.md).
 
 Um arquivo fonte é traduzido em código objeto; o linker resolve símbolos entre objetos. O compilador pode detectar incompatibilidades de tipos, mas não garante correção funcional. Um vetor de n elementos possui índices de 0 a n-1.
 
+## Ilustração
+
+![Fluxo de compilação e ligação](../../assets/images/fundamentos/compilacao.svg)
+
 ## Pseudocódigo
 
 ```text

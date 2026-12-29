@@ -25,3 +25,7 @@ flowchart TD
  C --> D[Testes]
  D --> E[Análise]
 ```
+
+## Ilustração
+
+![Ponteiro e memória alocada](../../assets/images/fundamentos/ponteiros.svg)

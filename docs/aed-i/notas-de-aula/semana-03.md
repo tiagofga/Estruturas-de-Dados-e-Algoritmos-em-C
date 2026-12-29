@@ -8,6 +8,10 @@ Referência: [Algoritmos](../../Algoritmos.md).
 
 Uma função recursiva deve progredir para um caso base. Cada chamada pode consumir um frame de pilha. A busca binária reduz o intervalo pela metade e exige vetor ordenado. Usar intervalo semiaberto evita subtração abaixo de zero.
 
+## Ilustração
+
+![Redução do intervalo recursivo](../../assets/images/fundamentos/recursao.svg)
+
 ## Pseudocódigo
 
 ```text

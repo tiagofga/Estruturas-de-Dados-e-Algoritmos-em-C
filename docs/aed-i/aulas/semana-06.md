@@ -26,3 +26,7 @@ flowchart LR
  C -. deslocar .-> B
  D -. deslocar .-> C
 ```
+
+## Ilustração
+
+![Deslocamento após remoção](../../assets/images/listas/sequencial.svg)

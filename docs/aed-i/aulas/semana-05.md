@@ -25,3 +25,7 @@ flowchart TD
  C --> D[Testes]
  D --> E[Análise]
 ```
+
+## Ilustração
+
+![Contagem de pares](../../assets/images/fundamentos/complexidade.svg)

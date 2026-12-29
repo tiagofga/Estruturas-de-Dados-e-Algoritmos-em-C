@@ -8,6 +8,10 @@ Referência: [Pilha](../../Pilha.md) · [Lista temática](../../exercicios/02-pi
 
 A pilha remove o último item inserido. O módulo usa array alocado dinamicamente com capacidade fixa. O exemplo usa pilha local de 64 caracteres e aceita apenas delimitadores (), [] e {}; demais caracteres são ignorados. Exceder a capacidade retorna falha, mesmo que a expressão seja balanceada.
 
+## Ilustração
+
+![Pilha de delimitadores](../../assets/images/pilhas/lifo.svg)
+
 ## Pseudocódigo
 
 ```text

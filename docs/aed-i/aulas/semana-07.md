@@ -26,3 +26,7 @@ flowchart LR
  C --> N[NULL]
  A -. nova ligação .-> C
 ```
+
+## Ilustração
+
+![Religação após remoção intermediária](../../assets/images/listas/encadeada.svg)
