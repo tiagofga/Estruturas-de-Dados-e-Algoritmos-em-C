@@ -15,7 +15,7 @@ Raiz e folhas nulas pretas; vermelho não tem filho vermelho; caminhos de cada n
 ## Pseudocódigo
 
 ```text
-validar raiz preta
+validar raiz preta e ordem estrita de BST por limites ancestrais
 recursivamente verificar filhos e altura negra
 rejeitar vermelho com filho vermelho ou alturas diferentes
 ```
@@ -32,7 +32,12 @@ int negra(const No *p) {
     if(a<0||b<0||a!=b) return -1;
     return a+!p->vermelho;
 }
-int valida(const No *p) { return (!p||!p->vermelho)&&negra(p)>0; }
+int ordem(const No *p,const No *lo,const No *hi) {
+    if(!p) return 1;
+    if((lo&&p->x<=lo->x)||(hi&&p->x>=hi->x)) return 0;
+    return ordem(p->e,lo,p)&&ordem(p->d,p,hi);
+}
+int valida(const No *p) { return (!p||!p->vermelho)&&negra(p)>0&&ordem(p,NULL,NULL); }
 ```
 
 ## Rastreamento
@@ -41,4 +46,4 @@ Raiz 20 preta com filhos 10 e 30 vermelhos é válida; tornar apenas 10 preto qu
 
 ## Complexidade
 
-Verificação de cores Θ(n) no pior caso, pilha O(h). Operações de uma rubro-negra completa O(log n). O verificador não testa ordenação BST.
+Verificação de cores Θ(n) no pior caso, pilha O(h). Operações de uma rubro-negra completa O(log n). O verificador também testa a ordenação estrita de BST em O(n), usando limites ancestrais. Pressupõe uma árvore finita e acíclica.

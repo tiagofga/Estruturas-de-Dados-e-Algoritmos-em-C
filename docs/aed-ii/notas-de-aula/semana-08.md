@@ -27,6 +27,7 @@ enum { MAX=16 };
 typedef struct { unsigned chave; int valor,prox; } No;
 typedef struct { No nos[MAX]; int balde[MAX]; size_t n,m; } Hash;
 void rehash(Hash *h,size_t m){
+    if(m!=4&&m!=8&&m!=16)return;
     h->m=m;
     for(size_t i=0;i<m;++i)h->balde[i]=-1;
     for(size_t i=0;i<h->n;++i){size_t b=h->nos[i].chave%m;
@@ -57,4 +58,4 @@ Com módulo 4, chaves 1,5,9 colidem; com módulo 8, 1 e 9 continuam juntas e 5 m
 
 ## Complexidade
 
-Busca esperada O(1+α), pior O(n); rehash O(n+m). Inserção esperada amortizada O(1) com distribuição adequada. O exemplo limita capacidade a 16.
+Busca esperada O(1+α), pior O(n); rehash O(n+m). Inserção esperada amortizada O(1) com distribuição adequada. O exemplo admite 4, 8 e 16 baldes e exige inicialização com `rehash(&h,4)`. Capacidade inválida não altera a tabela. Com carga máxima de 0,75, admite até 12 chaves; a atualização de chave existente continua permitida.

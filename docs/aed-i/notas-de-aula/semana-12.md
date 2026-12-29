@@ -62,3 +62,7 @@ Insertion em [3,1,2]: [1,3,2] → [1,2,3]. Selection em [2a,2b,1] troca 1 com 2a
 ## Complexidade
 
 Pior Θ(n²) nos três; melhor Θ(n) para Bubble otimizado e Insertion, Θ(n²) para Selection; espaço Θ(1).
+
+## Validação
+
+O laboratório compara os três métodos com `qsort()` em todos os 81 vetores de quatro elementos do domínio {-1, 0, 1}. A igualdade com a referência verifica ordem e multiplicidade, mas não estabilidade de registros com chaves iguais.
