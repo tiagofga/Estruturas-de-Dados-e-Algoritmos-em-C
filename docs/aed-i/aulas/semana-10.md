@@ -1,4 +1,4 @@
-# Aula 10 — Filas
+# Aula 10 - Filas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-10.md) · [Notas de aula](../notas-de-aula/semana-10.md) · [Estudo guiado](../estudos-guiados/semana-10.md) · [Laboratório](../laboratorios/semana-10.md) · [Atividades](../atividades/semana-10.md)
 
@@ -28,3 +28,19 @@ flowchart LR
 ## Ilustração
 
 ![Ordem física e lógica do buffer circular](../../assets/images/filas/fifo.svg)
+
+## Organização dos encontros teóricos
+
+| Tempo | Encontro 1: Semântica FIFO e representações | Encontro 2: Buffer circular e escalonamento |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Representações e operações | Invariantes e corretude |
+| 25 min | Rastreamento | Demonstração em C |
+| 25 min | Exercícios | Simulação e casos-limite |
+| 10 min | Síntese | Avaliação formativa |
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="queue"></div>
+
+Capacidade didática de quatro elementos. Observe a ordem lógica e os estados de falha.
