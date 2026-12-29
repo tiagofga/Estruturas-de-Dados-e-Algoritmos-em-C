@@ -41,6 +41,8 @@ int main(void){
     dfs(g,0,visto,ordem,&n);
     assert(n==4&&ordem[0]==0&&ordem[1]==1&&ordem[2]==3&&ordem[3]==2);
     assert(!visto[4]);
+    bfs(g,V,d);for(size_t i=0;i<V;++i)assert(d[i]==-1);
+    size_t antes=n;dfs(g,V,visto,ordem,&n);assert(n==antes);
     return 0;
 }
 ```
@@ -59,3 +61,7 @@ Registrar predecessores na BFS; reconstruir caminho mínimo; comparar percursos 
 ## Entrega
 
 Código, testes e análise de complexidade.
+
+## Contrato adicional
+
+Os vetores de saída devem ter V posições; DFS exige estado inicial consistente.

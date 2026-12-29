@@ -44,6 +44,9 @@ int main(void){
     for(size_t u=0;u<V;++u)for(size_t v=0;v<V;++v)
         assert(g.matriz[u][v]==lista_tem(&g,u,v));
     assert(!lista_tem(&g,2,0));
+    for(size_t u=0;u<V;++u)for(size_t v=0;v<V;++v)if(g.n<E)assert(adicionar(&g,u,v));
+    assert(g.n==E);
+    for(size_t u=0;u<V;++u)for(size_t v=0;v<V;++v)assert(g.matriz[u][v]==lista_tem(&g,u,v));
     return 0;
 }
 ```
@@ -62,3 +65,7 @@ Calcular memória teórica para V=1000 e E=2000; adaptar para pesos e arestas n�
 ## Entrega
 
 Código, testes e análise de complexidade.
+
+## Contrato adicional
+
+O grafo deve estar inicializado; a capacidade de arestas é fixa.
