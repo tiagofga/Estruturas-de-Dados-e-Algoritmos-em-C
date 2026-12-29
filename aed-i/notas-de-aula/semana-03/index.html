@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://aeds.tiagofga.com.br/aed-i/notas-de-aula/semana-03/" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>Notas de aula - Estruturas de Dados e Algoritmos em C</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../mermaid.css" rel="stylesheet" />
+        <link href="../../../site.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Notas de aula";
+        var mkdocs_page_input_path = "aed-i/notas-de-aula/semana-03.md";
+        var mkdocs_page_url = "/aed-i/notas-de-aula/semana-03/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Estruturas de Dados e Algoritmos em C
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">Início</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Roteiro de aulas</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../RoteiroAulas/">Visão geral</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../">AED I</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../aed-ii/">AED II</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AED I — Materiais</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" >01 — C e ambiente de desenvolvimento</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-01/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-01/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-01/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-01/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-01/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >02 — Ponteiros e alocação dinâmica</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-02/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-02/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-02/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-02/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-02/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" >03 — Recursividade</a>
+    <ul class="current">
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-03/">Aula</a>
+                </li>
+                <li class="toctree-l2 current"><a class="reference internal current" href="#">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-03/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-03/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-03/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >04 — TAD e encapsulamento</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-04/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-04/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-04/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-04/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-04/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >05 — Análise de algoritmos e complexidade</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-05/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-05/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-05/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-05/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-05/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >06 — Listas sequenciais</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-06/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-06/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-06/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-06/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-06/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >07 — Listas simplesmente encadeadas</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-07/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-07/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-07/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-07/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-07/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >08 — Listas duplas e circulares</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-08/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-08/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-08/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-08/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-08/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >09 — Pilhas</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-09/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-09/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-09/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-09/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-09/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >10 — Filas</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-10/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-10/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-10/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-10/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-10/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >11 — Métodos de busca</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-11/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-11/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-11/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-11/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-11/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >12 — Ordenação quadrática</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-12/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-12/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-12/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-12/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-12/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >13 — Merge Sort</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-13/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-13/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-13/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-13/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-13/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >14 — Quick Sort</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-14/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-14/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-14/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-14/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-14/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >15 — Integração e revisão</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../aulas/semana-15/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../semana-15/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../estudos-guiados/semana-15/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../laboratorios/semana-15/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../atividades/semana-15/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../projeto-integrador/">Projeto integrador</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../simulados/revisao/">Simulado público</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AED II — Materiais</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >01 — Revisão de complexidade e recursão</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-01/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-01/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-01/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-01/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-01/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >02 — Árvores binárias e percursos</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-02/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-02/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-02/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-02/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-02/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >03 — Árvore binária de busca (BST)</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-03/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-03/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-03/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-03/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-03/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >04 — Árvores AVL</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-04/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-04/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-04/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-04/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-04/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >05 — Árvores rubro-negras</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-05/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-05/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-05/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-05/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-05/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >06 — Árvores B e B+</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-06/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-06/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-06/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-06/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-06/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >07 — Heap e fila de prioridade</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-07/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-07/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-07/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-07/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-07/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >08 — Tabelas hash</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-08/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-08/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-08/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-08/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-08/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >09 — Representações de grafos</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-09/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-09/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-09/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-09/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-09/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >10 — BFS e DFS</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-10/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-10/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-10/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-10/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-10/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >11 — Ordenação topológica</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-11/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-11/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-11/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-11/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-11/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >12 — Dijkstra e Bellman-Ford</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-12/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-12/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-12/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-12/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-12/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >13 — Floyd-Warshall</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-13/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-13/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-13/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-13/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-13/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >14 — Union-Find, Kruskal e Prim</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-14/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-14/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-14/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-14/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-14/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >15 — Integração e revisão</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/aulas/semana-15/">Aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/notas-de-aula/semana-15/">Notas de aula</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/estudos-guiados/semana-15/">Estudo guiado</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/laboratorios/semana-15/">Laboratório</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../aed-ii/atividades/semana-15/">Atividades</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../aed-ii/projeto-integrador/">Projeto integrador</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../aed-ii/simulados/revisao/">Simulado público</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Fundamentos</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../TAD/">Tipos Abstratos de Dados</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Algoritmos/">Algoritmos e complexidade</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../CustoComputacional/">Custo computacional</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../EstaticoVsDinamico/">Estruturas estáticas e dinâmicas</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../SegurancaMemoria/">Segurança de memória</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Estruturas lineares</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Lista/">Lista</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ListasEncadeadas/">Listas encadeadas</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Pilha/">Pilha</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Fila/">Fila</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Heap e Hash</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Heap/">Heap</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../TabelaHash/">Tabela Hash</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Árvores</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Arvore/">Árvore Binária de Busca</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../AVL/">AVL</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Grafos</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Grafo/">Conceitos e matriz de adjacência</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../GrafoListaAdjacencia/">Lista de adjacência</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../AlgoritmosGrafos/">Algoritmos de grafos</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Busca e ordenação</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../MetodosBusca/">Métodos de busca</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../MetodosOrdenacao/">Métodos de ordenação</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Exercícios</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/">Índice das listas</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/01-listas/">01 — Listas</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/02-pilhas-filas/">02 — Pilhas e filas</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/03-hash-heap/">03 — Hash e heap</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/04-arvores/">04 — Árvores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/05-grafos/">05 — Grafos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../exercicios/06-busca-ordenacao-complexidade/">06 — Busca, ordenação e complexidade</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Projeto</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../OrganizacaoRepositorio/">Organização do repositório</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Makefiles/">Makefiles</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../AliasesASCII/">Aliases ASCII</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../PadraoNomes/">Padrão de nomes</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../Benchmarks/">Benchmarks</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ModeloDocumentacao/">Modelo de documentação</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">English</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../en/">Overview</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Fundamentals</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/TAD/">Abstract data types</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Algorithms/">Algorithms and complexity</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/ComputationalCost/">Computational cost</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/StaticVsDynamic/">Static vs. dynamic</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/MemorySafety/">Memory safety</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Linear structures</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/List/">List</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/LinkedLists/">Linked lists</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Stack/">Stack</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Queue/">Queue</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Heap and hash</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Heap/">Heap</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/HashTable/">Hash table</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Trees</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Tree/">Binary search tree</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/AVL/">AVL</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Graphs</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Graph/">Adjacency matrix</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/AdjacencyListGraph/">Adjacency list</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/AdvancedGraphAlgorithms/">Advanced graph algorithms</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Search and sorting</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/SearchMethods/">Search methods</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/SortingMethods/">Sorting methods</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Project</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/RepositoryOrganization/">Repository organization</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/Makefiles/">Makefiles</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../../../en/DocumentationTemplate/">Documentation template</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C">Repositório no GitHub</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Estruturas de Dados e Algoritmos em C</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">AED I — Materiais</li>
+          <li class="breadcrumb-item">03 — Recursividade</li>
+      <li class="breadcrumb-item active">Notas de aula</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/edit/master/docs/aed-i/notas-de-aula/semana-03.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="notas-de-aula-03-recursividade">Notas de aula 03 - Recursividade</h1>
+<p><a href="../../">Percurso AED I</a> · <a href="../../aulas/semana-03/">Aula</a> · <a href="./">Notas de aula</a> · <a href="../../estudos-guiados/semana-03/">Estudo guiado</a> · <a href="../../laboratorios/semana-03/">Laboratório</a> · <a href="../../atividades/semana-03/">Atividades</a></p>
+<p>Referência: <a href="../../../Algoritmos/">Algoritmos</a>.</p>
+<h2 id="1-definicao-e-terminacao">1. Definição e terminação</h2>
+<p>Recursividade é uma técnica em que uma função resolve uma instância por meio de chamadas a si própria, diretamente ou por outras funções. Uma definição recursiva precisa de casos base e de uma regra de redução. Para demonstrar terminação, escolha uma medida inteira não negativa que diminua estritamente a cada chamada.</p>
+<h3 id="exemplo-resolvido-fatorial">Exemplo resolvido: fatorial</h3>
+<p>Para n natural, 0! = 1 e n! = n × (n-1)!. A medida n diminui até zero.</p>
+<pre><code class="language-c">#include &lt;stdint.h&gt;
+uint64_t fat(unsigned n) {
+    return n == 0 ? 1 : n * fat(n - 1);
+}
+</code></pre>
+<p>Contrato: n &lt;= 20 para uint64_t. 20! cabe nesse tipo; 21! não cabe. O limite deve ser validado pelo chamador ou por uma interface que devolva um indicador de erro.</p>
+<h2 id="2-registros-de-ativacao">2. Registros de ativação</h2>
+<p>Cada chamada possui seus parâmetros, variáveis locais e informação de retorno. Em implementações usuais, chamadas ainda não concluídas ocupam registros de ativação na pilha. O padrão C não exige uma organização física específica nem garante eliminação de chamadas de cauda.</p>
+<p>Para fat(3):</p>
+<table>
+<thead>
+<tr>
+<th>Evento</th>
+<th>Chamadas pendentes</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entrada</td>
+<td>fat(3)</td>
+<td>Aguardando</td>
+</tr>
+<tr>
+<td>Descida</td>
+<td>fat(3), fat(2)</td>
+<td>Aguardando</td>
+</tr>
+<tr>
+<td>Descida</td>
+<td>fat(3), fat(2), fat(1)</td>
+<td>Aguardando</td>
+</tr>
+<tr>
+<td>Base</td>
+<td>fat(3), fat(2), fat(1), fat(0)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Retorno</td>
+<td>fat(3), fat(2), fat(1)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Retorno</td>
+<td>fat(3), fat(2)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Retorno</td>
+<td>fat(3)</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>A profundidade máxima é quatro chamadas, incluindo a base. O número de multiplicações é três. Não confunda profundidade máxima com total de chamadas.</p>
+<h2 id="3-tipos-de-recursividade">3. Tipos de recursividade</h2>
+<p>Recursividade direta ocorre quando uma função chama a si mesma. Na indireta, uma função chama outra que pode voltar à primeira. Uma chamada está em posição de cauda quando seu resultado é devolvido sem trabalho adicional. O fatorial anterior não é de cauda, pois resta uma multiplicação após o retorno.</p>
+<p>Uma versão com acumulador pode ser de cauda, mas o compilador não é obrigado a reutilizar o registro de ativação. Para garantir espaço auxiliar constante no modelo usual, use um laço explícito.</p>
+<h2 id="4-recorrencias-e-arvores-de-chamadas">4. Recorrências e árvores de chamadas</h2>
+<p>O tempo de uma função recursiva pode ser expresso em função do tamanho da entrada. Para fatorial, T(0)=c e T(n)=T(n-1)+d. Expandindo k vezes, T(n)=T(n-k)+kd. Com k=n, obtemos T(n)=c+nd, portanto Θ(n). A profundidade também é Θ(n).</p>
+<h3 id="exemplo-resolvido-fibonacci">Exemplo resolvido: Fibonacci</h3>
+<p>F(0)=0, F(1)=1 e F(n)=F(n-1)+F(n-2). A implementação direta repete subproblemas. Para n=4, são nove chamadas: uma para 4, uma para 3, duas para 2, três para 1 e duas para 0.</p>
+<p>A contagem satisfaz C(0)=C(1)=1 e C(n)=1+C(n-1)+C(n-2). Logo C(n)=2F(n+1)-1, com crescimento Θ(φⁿ), em que φ é a razão áurea. A profundidade é Θ(n), não exponencial, pois os ramos são executados sequencialmente. Uma versão iterativa mantém os dois últimos valores e custa Θ(n) tempo e Θ(1) espaço auxiliar, respeitados os limites numéricos.</p>
+<h2 id="5-busca-binaria-recursiva">5. Busca binária recursiva</h2>
+<p>O contrato exige vetor ordenado, intervalo semiaberto [lo,hi) válido e acesso somente quando lo &lt; hi. O meio é lo+(hi-lo)/2, evitando overflow da soma direta. Se a chave for menor que v[m], apenas [lo,m) pode contê-la; se maior, apenas [m+1,hi). O intervalo vazio é a base.</p>
+<pre><code class="language-c">#include &lt;stddef.h&gt;
+int busca(const int *v, size_t lo, size_t hi, int x) {
+    if (lo == hi) return 0;
+    size_t m = lo + (hi - lo) / 2;
+    if (v[m] == x) return 1;
+    if (x &lt; v[m]) return busca(v, lo, m, x);
+    return busca(v, m + 1, hi, x);
+}
+</code></pre>
+<h3 id="rastreamento-resolvido">Rastreamento resolvido</h3>
+<p>Para buscar 2 em [1,3,5,7]:</p>
+<table>
+<thead>
+<tr>
+<th>Intervalo</th>
+<th>Meio</th>
+<th>Valor</th>
+<th>Decisão</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>[0,4)</td>
+<td>2</td>
+<td>5</td>
+<td>Esquerda</td>
+</tr>
+<tr>
+<td>[0,2)</td>
+<td>1</td>
+<td>3</td>
+<td>Esquerda</td>
+</tr>
+<tr>
+<td>[0,1)</td>
+<td>0</td>
+<td>1</td>
+<td>Direita</td>
+</tr>
+<tr>
+<td>[1,1)</td>
+<td>Não existe</td>
+<td>Não existe</td>
+<td>Ausente</td>
+</tr>
+</tbody>
+</table>
+<p>São três inspeções de elementos e quatro chamadas. Uma inspeção pode envolver dois testes relacionais no código C.</p>
+<h2 id="6-prova-de-corretude">6. Prova de corretude</h2>
+<p>Use indução forte sobre n=hi-lo. Para n=0, não há elementos e retornar falso é correto. Suponha que a função seja correta para todo intervalo menor que n. Se o elemento central coincide com a chave, retornar verdadeiro é correto. Caso contrário, a ordenação exclui o ramo descartado. O ramo escolhido é estritamente menor, logo a hipótese de indução garante o resultado correto. A mesma redução prova terminação.</p>
+<p>No pior caso T(n)=T(floor(n/2))+Θ(1), para n&gt;0. Após k reduções o tamanho é no máximo floor(n/2^k). Assim o número de chamadas é Θ(log n) para n&gt;=2. O espaço auxiliar é O(log n) sem eliminação de chamadas. A versão iterativa usa espaço auxiliar constante.</p>
+<h2 id="7-outro-exemplo-algoritmo-de-euclides">7. Outro exemplo: algoritmo de Euclides</h2>
+<pre><code class="language-c">unsigned mdc(unsigned a, unsigned b) {
+    return b == 0 ? a : mdc(b, a % b);
+}
+</code></pre>
+<p>Para (48,18), as chamadas são (18,12), (12,6), (6,0), retornando 6. A identidade mdc(a,b)=mdc(b,a mod b) decorre da preservação dos divisores comuns. O resto é menor que b quando b&gt;0, garantindo terminação. O custo em operações aritméticas é O(log min(a,b)) para entradas positivas maiores que um, considerando a divisão de inteiros de tamanho fixo como constante.</p>
+<h2 id="8-escolha-de-implementacao">8. Escolha de implementação</h2>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Recursiva</th>
+<th>Alternativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fatorial</td>
+<td>Θ(n) espaço de pilha</td>
+<td>Laço, Θ(1) espaço</td>
+</tr>
+<tr>
+<td>Fibonacci ingênuo</td>
+<td>Tempo exponencial</td>
+<td>Laço, tempo linear</td>
+</tr>
+<tr>
+<td>Busca binária</td>
+<td>Profundidade logarítmica</td>
+<td>Laço, espaço constante</td>
+</tr>
+<tr>
+<td>Percurso de árvore</td>
+<td>Expressa a estrutura naturalmente</td>
+<td>Pilha explícita</td>
+</tr>
+</tbody>
+</table>
+<p>A recursividade é uma ferramenta de decomposição, não uma garantia de eficiência. Considere limites de entrada, profundidade, repetição de subproblemas e clareza do contrato.</p>
+<h2 id="9-referencias">9. Referências</h2>
+<ul>
+<li>CORMEN, T. H. et al. Introduction to Algorithms. 4. ed., 2022.</li>
+<li>KING, K. N. C Programming: A Modern Approach. 2. ed., 2008.</li>
+<li>WEISS, M. A. Data Structures and Algorithm Analysis in C. 2. ed., 1997.</li>
+</ul>
+<h2 id="ilustracao">Ilustração</h2>
+<p><img alt="Redução do intervalo recursivo" src="../../../assets/images/fundamentos/recursao.svg" /></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../../aulas/semana-03/" class="btn btn-neutral float-left" title="Aula"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../../estudos-guiados/semana-03/" class="btn btn-neutral float-right" title="Estudo guiado">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../../aulas/semana-03/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../../estudos-guiados/semana-03/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="../../../aed-simulators.js"></script>
+      <script src="../../../site-theme.js"></script>
+      <script src="../../../mermaid-init.js"></script>
+      <script src="../../../vercel-analytics.js"></script>
+      <script src="https://va.vercel-scripts.com/v1/script.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(false);
+        });
+    </script>
+
+</body>
+</html>
