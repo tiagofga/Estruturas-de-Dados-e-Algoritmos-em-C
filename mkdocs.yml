@@ -79,6 +79,36 @@ nav:
           - Estudo guiado: aed-i/estudos-guiados/semana-05.md
           - Laboratório: aed-i/laboratorios/semana-05.md
           - Atividades: aed-i/atividades/semana-05.md
+      - "06 — Listas sequenciais":
+          - Aula: aed-i/aulas/semana-06.md
+          - Notas de aula: aed-i/notas-de-aula/semana-06.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-06.md
+          - Laboratório: aed-i/laboratorios/semana-06.md
+          - Atividades: aed-i/atividades/semana-06.md
+      - "07 — Listas simplesmente encadeadas":
+          - Aula: aed-i/aulas/semana-07.md
+          - Notas de aula: aed-i/notas-de-aula/semana-07.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-07.md
+          - Laboratório: aed-i/laboratorios/semana-07.md
+          - Atividades: aed-i/atividades/semana-07.md
+      - "08 — Listas duplas e circulares":
+          - Aula: aed-i/aulas/semana-08.md
+          - Notas de aula: aed-i/notas-de-aula/semana-08.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-08.md
+          - Laboratório: aed-i/laboratorios/semana-08.md
+          - Atividades: aed-i/atividades/semana-08.md
+      - "09 — Pilhas":
+          - Aula: aed-i/aulas/semana-09.md
+          - Notas de aula: aed-i/notas-de-aula/semana-09.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-09.md
+          - Laboratório: aed-i/laboratorios/semana-09.md
+          - Atividades: aed-i/atividades/semana-09.md
+      - "10 — Filas":
+          - Aula: aed-i/aulas/semana-10.md
+          - Notas de aula: aed-i/notas-de-aula/semana-10.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-10.md
+          - Laboratório: aed-i/laboratorios/semana-10.md
+          - Atividades: aed-i/atividades/semana-10.md
   - Fundamentos:
       - Tipos Abstratos de Dados: TAD.md
       - Algoritmos e complexidade: Algoritmos.md
