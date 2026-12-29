@@ -24,6 +24,16 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 | 14 | Quick Sort | Analisar partição e casos extremos | [MetodosOrdenacao](../MetodosOrdenacao.md) | Testar duplicatas e vetores ordenados |
 | 15 | Integração | Selecionar estruturas e justificar custos | [Algoritmos](../Algoritmos.md) | Projeto de cadastro e consulta |
 
+## Materiais — Unidade 1
+
+| Semana | Aula | Notas de aula | Estudo guiado | Laboratório | Atividades |
+|---|---|---|---|---|---|
+| 01 — C e ambiente de desenvolvimento | [Aula](aulas/semana-01.md) | [Notas de aula](notas-de-aula/semana-01.md) | [Estudo guiado](estudos-guiados/semana-01.md) | [Laboratório](laboratorios/semana-01.md) | [Atividades](atividades/semana-01.md) |
+| 02 — Ponteiros e alocação dinâmica | [Aula](aulas/semana-02.md) | [Notas de aula](notas-de-aula/semana-02.md) | [Estudo guiado](estudos-guiados/semana-02.md) | [Laboratório](laboratorios/semana-02.md) | [Atividades](atividades/semana-02.md) |
+| 03 — Recursividade | [Aula](aulas/semana-03.md) | [Notas de aula](notas-de-aula/semana-03.md) | [Estudo guiado](estudos-guiados/semana-03.md) | [Laboratório](laboratorios/semana-03.md) | [Atividades](atividades/semana-03.md) |
+| 04 — TAD e encapsulamento | [Aula](aulas/semana-04.md) | [Notas de aula](notas-de-aula/semana-04.md) | [Estudo guiado](estudos-guiados/semana-04.md) | [Laboratório](laboratorios/semana-04.md) | [Atividades](atividades/semana-04.md) |
+| 05 — Análise de algoritmos e complexidade | [Aula](aulas/semana-05.md) | [Notas de aula](notas-de-aula/semana-05.md) | [Estudo guiado](estudos-guiados/semana-05.md) | [Laboratório](laboratorios/semana-05.md) | [Atividades](atividades/semana-05.md) |
+
 ## Exercícios disponíveis
 
 - [Listas](../exercicios/01-listas.md)
@@ -32,4 +42,4 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 
 ## Avaliação
 
-Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Os materiais públicos detalhados por semana estão a desenvolver.
+Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Materiais das semanas 1–5 disponíveis; semanas 6–15 a desenvolver.

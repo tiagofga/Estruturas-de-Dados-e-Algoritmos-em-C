@@ -48,6 +48,37 @@ nav:
       - Visão geral: RoteiroAulas.md
       - AED I: aed-i/README.md
       - AED II: aed-ii/README.md
+  - AED I — Materiais:
+      - "01 — C e ambiente de desenvolvimento":
+          - Aula: aed-i/aulas/semana-01.md
+          - Notas de aula: aed-i/notas-de-aula/semana-01.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-01.md
+          - Laboratório: aed-i/laboratorios/semana-01.md
+          - Atividades: aed-i/atividades/semana-01.md
+      - "02 — Ponteiros e alocação dinâmica":
+          - Aula: aed-i/aulas/semana-02.md
+          - Notas de aula: aed-i/notas-de-aula/semana-02.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-02.md
+          - Laboratório: aed-i/laboratorios/semana-02.md
+          - Atividades: aed-i/atividades/semana-02.md
+      - "03 — Recursividade":
+          - Aula: aed-i/aulas/semana-03.md
+          - Notas de aula: aed-i/notas-de-aula/semana-03.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-03.md
+          - Laboratório: aed-i/laboratorios/semana-03.md
+          - Atividades: aed-i/atividades/semana-03.md
+      - "04 — TAD e encapsulamento":
+          - Aula: aed-i/aulas/semana-04.md
+          - Notas de aula: aed-i/notas-de-aula/semana-04.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-04.md
+          - Laboratório: aed-i/laboratorios/semana-04.md
+          - Atividades: aed-i/atividades/semana-04.md
+      - "05 — Análise de algoritmos e complexidade":
+          - Aula: aed-i/aulas/semana-05.md
+          - Notas de aula: aed-i/notas-de-aula/semana-05.md
+          - Estudo guiado: aed-i/estudos-guiados/semana-05.md
+          - Laboratório: aed-i/laboratorios/semana-05.md
+          - Atividades: aed-i/atividades/semana-05.md
   - Fundamentos:
       - Tipos Abstratos de Dados: TAD.md
       - Algoritmos e complexidade: Algoritmos.md
