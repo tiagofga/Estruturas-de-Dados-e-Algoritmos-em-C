@@ -44,6 +44,18 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 | 09 — Representações de grafos | [Aula](aulas/semana-09.md) | [Notas de aula](notas-de-aula/semana-09.md) | [Estudo guiado](estudos-guiados/semana-09.md) | [Laboratório](laboratorios/semana-09.md) | [Atividades](atividades/semana-09.md) |
 | 10 — BFS e DFS | [Aula](aulas/semana-10.md) | [Notas de aula](notas-de-aula/semana-10.md) | [Estudo guiado](estudos-guiados/semana-10.md) | [Laboratório](laboratorios/semana-10.md) | [Atividades](atividades/semana-10.md) |
 
+## Materiais — Unidade 3
+
+| Semana | Aula | Notas de aula | Estudo guiado | Laboratório | Atividades |
+|---|---|---|---|---|---|
+| 11 — Ordenação topológica | [Aula](aulas/semana-11.md) | [Notas de aula](notas-de-aula/semana-11.md) | [Estudo guiado](estudos-guiados/semana-11.md) | [Laboratório](laboratorios/semana-11.md) | [Atividades](atividades/semana-11.md) |
+| 12 — Dijkstra e Bellman-Ford | [Aula](aulas/semana-12.md) | [Notas de aula](notas-de-aula/semana-12.md) | [Estudo guiado](estudos-guiados/semana-12.md) | [Laboratório](laboratorios/semana-12.md) | [Atividades](atividades/semana-12.md) |
+| 13 — Floyd-Warshall | [Aula](aulas/semana-13.md) | [Notas de aula](notas-de-aula/semana-13.md) | [Estudo guiado](estudos-guiados/semana-13.md) | [Laboratório](laboratorios/semana-13.md) | [Atividades](atividades/semana-13.md) |
+| 14 — Union-Find, Kruskal e Prim | [Aula](aulas/semana-14.md) | [Notas de aula](notas-de-aula/semana-14.md) | [Estudo guiado](estudos-guiados/semana-14.md) | [Laboratório](laboratorios/semana-14.md) | [Atividades](atividades/semana-14.md) |
+| 15 — Integração e revisão | [Aula](aulas/semana-15.md) | [Notas de aula](notas-de-aula/semana-15.md) | [Estudo guiado](estudos-guiados/semana-15.md) | [Laboratório](laboratorios/semana-15.md) | [Atividades](atividades/semana-15.md) |
+
+[Projeto integrador](projeto-integrador.md) · [Simulado público](simulados/revisao.md)
+
 ## Exercícios disponíveis
 
 - [Hash e heap](../exercicios/03-hash-heap.md)
@@ -52,4 +64,4 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 
 ## Avaliação
 
-Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Materiais introdutórios das semanas 1–10 disponíveis; semanas 11–15 a desenvolver.
+Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Materiais introdutórios das 15 semanas disponíveis.

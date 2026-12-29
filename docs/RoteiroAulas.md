@@ -5,7 +5,7 @@ Percurso sugerido de dois semestres, com 15 semanas cada, adaptável à carga ho
 - [AED I — Fundamentos e estruturas lineares](aed-i/README.md)
 - [AED II — Estruturas avançadas e algoritmos](aed-ii/README.md)
 
-Os módulos em C são compartilhados. As atividades dos roteiros são propostas de prática, não materiais completos já publicados. Consulte as referências e as lacunas indicadas em cada semestre.
+Os módulos em C são compartilhados. Os dois percursos oferecem materiais introdutórios semanais, laboratórios, projetos e simulados públicos. Consulte as referências e as lacunas indicadas em cada semestre.
 
 ## Listas de exercícios
 
