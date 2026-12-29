@@ -38,6 +38,7 @@ int main(void) {
     No *r=direita(&c);
     assert(r==&b && r->e==&a && r->d==&c);
     assert(balanceada(r)&&altura(r)==2);
+    assert(balanceada(NULL)&&altura(NULL)==0);
     return 0;
 }
 ```
@@ -56,3 +57,7 @@ Desenhar RR, LR e RL; testar sequências na API avl_inserir e avl_remover; verif
 ## Entrega
 
 Código, testes e análise de complexidade; preserve os módulos originais.
+
+## Contrato adicional
+
+A rotação exige filho esquerdo válido e custa O(1); a verificação recalcula alturas, com limite superior O(n²).

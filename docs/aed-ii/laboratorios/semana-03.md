@@ -56,6 +56,7 @@ int main(void) {
     assert(r->x==25 && !buscar(r,20) && buscar(r,10)&&buscar(r,30));
     r=remover(r,10); r=remover(r,25);
     assert(r->x==30); destruir(r);
+    No *vazio=NULL;assert(remover(vazio,1)==NULL&&!buscar(vazio,1));destruir(vazio);
     return 0;
 }
 ```
@@ -74,3 +75,7 @@ Testar folha, um filho, dois filhos e chave ausente; comparar inserções cresce
 ## Entrega
 
 Código, testes e análise de complexidade; preserve os módulos originais.
+
+## Contrato adicional
+
+A árvore deve satisfazer a ordem estrita de BST; inserir exige endereço válido da raiz.

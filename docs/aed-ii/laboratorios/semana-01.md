@@ -26,6 +26,8 @@ int main(void) {
     assert(contar(1)==1);
     assert(contar(4)==7);
     assert(contar(8)==15);
+    assert(contar(0)==1);
+    for(size_t k=1;k<32;++k)assert(contar(k)==2*k-1);
     return 0;
 }
 ```
@@ -44,3 +46,7 @@ Instrumentar profundidade máxima; comparar recorrências T(n)=T(n/2)+1 e T(n)=2
 ## Entrega
 
 Código, testes e análise de complexidade; preserve os módulos originais.
+
+## Contrato adicional
+
+Para n >= 1, a contagem é 2n−1, desde que representável em size_t; n=0 retorna 1.
