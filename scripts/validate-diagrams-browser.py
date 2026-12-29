@@ -6,6 +6,18 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 site = Path(__file__).resolve().parents[1] / "site"
+missing = [
+    f"{semester}/aulas/semana-{week:02}/index.html"
+    for semester in ("aed-i", "aed-ii")
+    for week in range(1, 16)
+    if not (site / semester / "aulas" / f"semana-{week:02}" / "index.html").is_file()
+]
+if missing:
+    raise SystemExit(
+        f"Site incompleto: {len(missing)} páginas ausentes. "
+        "Execute bash scripts/build-site.sh antes dos testes."
+    )
+
 server = ThreadingHTTPServer(("127.0.0.1", 0),
     partial(SimpleHTTPRequestHandler, directory=str(site)))
 Thread(target=server.serve_forever, daemon=True).start()
