@@ -23,3 +23,11 @@ Explique o custo do exemplo e indique as hipóteses necessárias. Compare com um
 ## Critérios de autoavaliação
 
 Verifique correção, casos-limite, testes, clareza e justificativa de complexidade. Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Questões complementares
+
+1. Conte pares para n=0,1,4 e 8.
+2. Demonstre que 5n+7 pertence a Θ(n).
+3. Compare busca linear com chave presente e ausente.
+4. Analise um laço que dobra o índice a cada iteração.
+5. Justifique o custo amortizado do crescimento geométrico.

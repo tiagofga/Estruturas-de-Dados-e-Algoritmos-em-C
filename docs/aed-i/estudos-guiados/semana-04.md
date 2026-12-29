@@ -21,3 +21,11 @@ Registre suas respostas antes de consultar esta síntese: Não. Contrato define 
 ## Aplicação
 
 Reproduza manualmente: Criar → valor 0; incrementar → valor 1; consultar → 1; destruir → fim da vida útil. Justifique Operações Θ(1), armazenamento Θ(1) por contador.
+
+## Questões complementares
+
+1. Especifique pré e pós-condições para incrementar.
+2. Demonstre preservação do invariante no limite.
+3. Compare duas representações de uma pilha.
+4. Explique por que um tipo incompleto impede acesso a campos.
+5. Projete testes de caixa-preta para criação, operação e destruição.

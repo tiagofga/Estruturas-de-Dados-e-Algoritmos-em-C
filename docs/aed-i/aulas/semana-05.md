@@ -16,6 +16,16 @@ Contar operações, distinguir O, Ω e Θ e comparar crescimento.
 4. Prática: Instrumentar laço linear e busca binária.
 5. Síntese: Tempo Θ(n²), espaço auxiliar Θ(1).
 
+## Organização dos encontros teóricos
+
+| Tempo | Encontro 1: Modelo RAM, contagem de operações e casos | Encontro 2: Limites assintóticos e análise de algoritmos |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Exposição conceitual | Formalização |
+| 25 min | Exemplo resolvido | Demonstração em C |
+| 25 min | Exercícios em pares | Análise de casos-limite |
+| 10 min | Síntese | Avaliação formativa |
+
 ## Fluxo de aprendizagem
 
 ```mermaid

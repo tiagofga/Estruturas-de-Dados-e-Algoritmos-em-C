@@ -16,6 +16,16 @@ Especificar contratos e invariantes; separar representação de interface.
 4. Prática: Mover typedef e protótipos para contador.h.
 5. Síntese: Operações Θ(1), armazenamento Θ(1) por contador.
 
+## Organização dos encontros teóricos
+
+| Tempo | Encontro 1: Abstração, operações e contratos | Encontro 2: Representação opaca, invariantes e testes |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Exposição conceitual | Formalização |
+| 25 min | Exemplo resolvido | Demonstração em C |
+| 25 min | Exercícios em pares | Análise de casos-limite |
+| 10 min | Síntese | Avaliação formativa |
+
 ## Fluxo de aprendizagem
 
 ```mermaid

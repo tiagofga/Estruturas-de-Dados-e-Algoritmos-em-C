@@ -69,3 +69,11 @@ Resultado esperado: saída vazia e código de retorno zero.
 ## Entrega
 
 Código, testes, comandos executados e breve análise de complexidade. Não altere os módulos de referência.
+
+## Roteiro supervisionado
+
+- 15 min: especificar contratos e prever resultados.
+- 25 min: executar o exemplo original.
+- 30 min: separar interface e implementação e testar limites.
+- 20 min: testar e comparar previsões.
+- 10 min: registrar conclusões.

@@ -23,3 +23,11 @@ Explique o custo do exemplo e indique as hipóteses necessárias. Compare com um
 ## Critérios de autoavaliação
 
 Verifique correção, casos-limite, testes, clareza e justificativa de complexidade. Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Questões complementares
+
+1. Especifique pré e pós-condições para incrementar.
+2. Demonstre preservação do invariante no limite.
+3. Compare duas representações de uma pilha.
+4. Explique por que um tipo incompleto impede acesso a campos.
+5. Projete testes de caixa-preta para criação, operação e destruição.
