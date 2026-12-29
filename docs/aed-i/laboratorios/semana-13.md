@@ -46,6 +46,9 @@ int main(void) {
     int esperado[]={1,2,2,4,5};
     for(size_t i=0;i<5;++i) assert(v[i]==esperado[i]);
     assert(merge(NULL,0,malloc));
+    assert(!merge(NULL,1,malloc));
+    assert(!merge(v,5,NULL));
+    assert(merge(v,1,falhar));
     return 0;
 }
 ```
@@ -66,3 +69,7 @@ Resultado esperado: saída vazia e código zero.
 ## Entrega
 
 Código, testes e análise de complexidade; preserve módulos originais.
+
+## Contrato adicional
+
+O alocador deve retornar NULL ou memória suficiente, alinhada e compatível com free().

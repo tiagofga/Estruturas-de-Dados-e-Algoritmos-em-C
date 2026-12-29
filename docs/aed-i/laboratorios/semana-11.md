@@ -42,6 +42,8 @@ int main(void) {
     assert(a == 8 && b == 3);
     assert(!linear(v,8,4,&a) && !binaria(v,8,4,&b));
     assert(!binaria(NULL,0,4,&b));
+    int dup[]={-2,0,0,4};
+    for(int k=-3;k<=5;++k) assert(linear(dup,4,k,&a)==binaria(dup,4,k,&b));
     return 0;
 }
 ```
@@ -62,3 +64,7 @@ Resultado esperado: saída vazia e código zero.
 ## Entrega
 
 Código, testes e análise de complexidade; preserve módulos originais.
+
+## Contrato adicional
+
+O contador de visitas deve ser válido; busca binária exige vetor ordenado.

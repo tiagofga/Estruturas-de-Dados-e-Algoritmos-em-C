@@ -46,6 +46,9 @@ int main(void) {
     assert(!inserir(&c,3));
     assert(c.id[0]==1&&c.id[1]==3&&c.id[2]==5);
     assert(consultar(&c,3)&&!consultar(&c,4));
+    for(int k=6;k<=10;++k)assert(inserir(&c,k));
+    assert(c.n==CAP&&!inserir(&c,11));
+    for(size_t j=1;j<c.n;++j)assert(c.id[j-1]<c.id[j]);
     return 0;
 }
 ```
@@ -66,3 +69,7 @@ Resultado esperado: saída vazia e código zero.
 ## Entrega
 
 Código, testes e análise de complexidade; preserve módulos originais.
+
+## Contrato adicional
+
+O cadastro deve estar inicializado e manter IDs únicos em ordem crescente.
