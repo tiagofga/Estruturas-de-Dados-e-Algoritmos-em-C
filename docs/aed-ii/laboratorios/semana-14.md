@@ -48,6 +48,9 @@ int main(void){
     assert(kruskal(a,4)==6&&prim(g)==6);
     assert(kruskal(a,1)==-1);
     int vazio[V][V]={{0}};assert(prim(vazio)==-1);
+    A empate[]={{0,1,1},{1,2,1},{2,3,1},{3,0,1}};int ge[V][V]={{0}};
+    for(size_t i=0;i<4;++i)ge[empate[i].u][empate[i].v]=ge[empate[i].v][empate[i].u]=1;
+    assert(kruskal(empate,4)==3&&prim(ge)==3);
     return 0;
 }
 ```
@@ -62,3 +65,7 @@ Resultado esperado: saída vazia e código zero.
 ## Extensões
 
 Substituir ordenação por algoritmo O(E log E); testar empates e grafos desconexos.
+
+## Contrato adicional
+
+Grafo não dirigido, pesos estritamente positivos menores que INF e soma representável em int; -1 indica desconexão.

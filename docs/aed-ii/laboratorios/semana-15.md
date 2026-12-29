@@ -30,6 +30,7 @@ int main(void){
     assert(menor_rota(g)==3);
     g[0][1]=g[1][0]=g[0][2]=g[2][0]=0;
     assert(menor_rota(g)==INF);
+    g[0][2]=g[2][0]=7;assert(menor_rota(g)==7);
     return 0;
 }
 ```
@@ -46,3 +47,7 @@ Resultado esperado: saída vazia e código zero.
 Implementar projeto integrador com módulos existentes, testes e relatório.
 
 [Projeto integrador](../projeto-integrador.md) · [Simulado público](../simulados/revisao.md).
+
+## Contrato adicional
+
+Pesos positivos; zero indica ausência de aresta. Somas devem caber em int e distâncias finitas ser menores que INF. Não trata ciclos negativos.

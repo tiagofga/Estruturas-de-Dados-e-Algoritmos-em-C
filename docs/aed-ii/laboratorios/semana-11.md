@@ -31,6 +31,9 @@ int main(void){
     g[0][1]=g[0][2]=g[1][3]=g[2][3]=1;
     assert(kahn(g,o)==V&&o[0]==0&&o[3]==3);
     g[3][0]=1;assert(kahn(g,o)<V);
+    g[3][0]=0;assert(kahn(g,o)==V);
+    size_t pos[V];for(size_t i=0;i<V;++i)pos[o[i]]=i;
+    for(size_t u=0;u<V;++u)for(size_t v=0;v<V;++v)if(g[u][v])assert(pos[u]<pos[v]);
     return 0;
 }
 ```
@@ -45,3 +48,7 @@ Resultado esperado: saída vazia e código zero.
 ## Extensões
 
 Testar DAG desconexo, ciclo e ordens alternativas.
+
+## Contrato adicional
+
+A matriz representa grafo dirigido; ordem deve ter V posições. Retorno inferior a V indica ciclo.
