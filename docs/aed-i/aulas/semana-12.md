@@ -1,4 +1,4 @@
-# Aula 12 — Ordenação quadrática
+# Aula 12 - Ordenação quadrática
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-12.md) · [Notas de aula](../notas-de-aula/semana-12.md) · [Estudo guiado](../estudos-guiados/semana-12.md) · [Laboratório](../laboratorios/semana-12.md) · [Atividades](../atividades/semana-12.md)
 
@@ -29,3 +29,19 @@ flowchart TD
 ## Ilustração
 
 ![Ordenação quadrática: sequência de estados](../../assets/images/ordenacao/quadratica.svg)
+
+## Organização dos encontros teóricos
+
+| Tempo | Encontro 1: Bubble Sort e Selection Sort | Encontro 2: Insertion Sort, estabilidade e adaptatividade |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Contratos e algoritmos | Invariantes e análise |
+| 25 min | Rastreamento manual | Demonstração em C |
+| 25 min | Exercícios | Simulação e comparação |
+| 10 min | Síntese | Avaliação formativa |
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="sort"></div>
+
+Altere a entrada e o algoritmo. Preveja a próxima operação antes de avançar. As contagens representam operações sobre chaves, não instruções de máquina.

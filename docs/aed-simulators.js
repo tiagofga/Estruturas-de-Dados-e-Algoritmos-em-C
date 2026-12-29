@@ -67,5 +67,46 @@
     reset.addEventListener("click",()=>{values=Array(cap).fill(null);start=0;count=0;render("Reiniciado.");});
     render("Estrutura vazia.");
   }
-  document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".aed-simulator").forEach(root => ["stack", "queue"].includes(root.dataset.simulator) ? mountLinear(root) : mount(root)));
+  function mountAlgorithms(root) {
+    const search = root.dataset.simulator === "search";
+    const make = (tag, text) => { const e=document.createElement(tag); if(text!==undefined)e.textContent=text; return e; };
+    const label=make("label","Vetor (até 12 inteiros separados por vírgula): ");
+    const input=make("input"); input.type="text"; input.value=search?"1,3,5,7,9,11,13,15":"5,2,4,1"; input.style.width="100%"; label.append(input);
+    const choice=make("select"); choice.setAttribute("aria-label","Algoritmo");
+    for(const name of search?["Linear","Binária"]:["Bubble","Selection","Insertion"]){const o=make("option",name);o.value=name;choice.append(o);}
+    const keyLabel=make("label","Chave: "), key=make("input");key.type="number";key.value="15";keyLabel.append(key);
+    const visual=make("div");visual.className="aed-sim-cells";
+    const status=make("p");status.setAttribute("aria-live","polite");
+    const controls=make("div");controls.className="aed-sim-controls";
+    const prev=make("button","Anterior"),next=make("button","Avançar"),reset=make("button","Reiniciar");
+    for(const b of [prev,next,reset]){b.type="button";controls.append(b);}
+    root.append(label,choice);if(search)root.append(keyLabel);root.append(visual,status,controls);
+    let frames=[],index=0;
+    function build(){
+      index=0;frames=[];
+      const parts=input.value.split(",").map(x=>x.trim()),a=parts.map(Number);
+      if(a.length>12||parts.some((x,i)=>!/^[-+]?\d+$/.test(x)||!Number.isSafeInteger(a[i])||Math.abs(a[i])>999)){status.textContent="Informe de 1 a 12 inteiros entre -999 e 999.";render();return;}
+      let comparisons=0,writes=0;
+      const snap=(msg,active=[],held=null)=>frames.push({a:[...a],msg,active,held,comparisons,writes});
+      snap("Estado inicial.");
+      if(search){
+        const x=Number(key.value);
+        if(key.value.trim()===""||!Number.isSafeInteger(x)){frames=[];status.textContent="Informe uma chave inteira.";render();return;}
+        if(choice.value==="Binária"&&a.some((v,i)=>i>0&&a[i-1]>v)){frames=[];status.textContent="Busca binária exige vetor ordenado.";render();return;}
+        let lo=0,hi=a.length,found=-1;
+        while(lo<hi){const m=choice.value==="Linear"?lo:lo+Math.floor((hi-lo)/2);comparisons++;snap("Inspecionar índice "+m+"; intervalo ["+lo+","+hi+").",[m]);if(a[m]===x){found=m;break;}if(choice.value==="Linear"||a[m]<x)lo=m+1;else hi=m;}
+        snap(found<0?"Chave ausente.":"Encontrado no índice "+found+".",found<0?[]:[found]);
+      }else if(choice.value==="Bubble"){
+        for(let end=a.length;end>1;end--){let changed=false;for(let j=1;j<end;j++){comparisons++;snap("Comparar vizinhos.",[j-1,j]);if(a[j-1]>a[j]){[a[j-1],a[j]]=[a[j],a[j-1]];writes+=2;changed=true;snap("Trocar vizinhos.",[j-1,j]);}}if(!changed)break;}
+      }else if(choice.value==="Selection"){
+        for(let i=0;i<a.length;i++){let m=i;for(let j=i+1;j<a.length;j++){comparisons++;snap("Comparar candidato ao mínimo.",[m,j]);if(a[j]<a[m])m=j;}if(m!==i){[a[i],a[m]]=[a[m],a[i]];writes+=2;snap("Posicionar mínimo.",[i,m]);}}
+      }else{
+        for(let i=1;i<a.length;i++){const x=a[i];let j=i;snap("Guardar chave "+x+".",[i],x);while(j>0){comparisons++;snap("Comparar com chave "+x+".",[j-1],x);if(a[j-1]<=x)break;a[j]=a[j-1];writes++;j--;snap("Deslocar elemento; chave preservada.",[j,j+1],x);}a[j]=x;writes++;snap("Inserir chave.",[j]);}
+      }
+      if(!search)snap("Ordenação concluída.");render();
+    }
+    function render(){visual.replaceChildren();prev.disabled=index===0;next.disabled=index>=frames.length-1;if(!frames.length)return;const f=frames[index];f.a.forEach((v,i)=>{const e=make("span","["+i+"] "+v);if(f.active.includes(i)){e.style.fontWeight="bold";e.style.outline="2px solid currentColor";}visual.append(e);});status.textContent="Etapa "+(index+1)+"/"+frames.length+": "+f.msg+" | "+(search?"Inspeções: ":"Comparações: ")+f.comparisons+(search?"":" | Escritas no vetor: "+f.writes)+(f.held===null?"":" | Chave temporária: "+f.held);}
+    prev.addEventListener("click",()=>{if(index>0)index--;render();});next.addEventListener("click",()=>{if(index<frames.length-1)index++;render();});reset.addEventListener("click",build);input.addEventListener("input",build);choice.addEventListener("change",build);key.addEventListener("input",build);build();
+  }
+  document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".aed-simulator").forEach(root => ["search", "sort"].includes(root.dataset.simulator) ? mountAlgorithms(root) : ["stack", "queue"].includes(root.dataset.simulator) ? mountLinear(root) : mount(root)));
 })();
