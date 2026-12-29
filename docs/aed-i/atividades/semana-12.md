@@ -1,4 +1,4 @@
-# Atividades 12 — Ordenação quadrática
+# Atividades 12 - Ordenação quadrática
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-12.md) · [Notas de aula](../notas-de-aula/semana-12.md) · [Estudo guiado](../estudos-guiados/semana-12.md) · [Laboratório](../laboratorios/semana-12.md) · [Atividades](../atividades/semana-12.md)
 
@@ -19,3 +19,13 @@ Referência: [MetodosOrdenacao](../../MetodosOrdenacao.md) · [Exercícios](../.
 ## Autoavaliação
 
 Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Questões complementares
+
+1. Rastreie os três algoritmos em [5,2,4,1].
+2. Demonstre o invariante do prefixo do Selection Sort.
+3. Mostre um contraexemplo de estabilidade do Selection Sort.
+4. Conte inversões e deslocamentos do Insertion Sort.
+5. Instrumente comparações e escritas separadamente.
+6. Teste estabilidade com registros de chave e identificador.
+7. Compare resultados em entradas ordenadas, inversas e quase ordenadas.

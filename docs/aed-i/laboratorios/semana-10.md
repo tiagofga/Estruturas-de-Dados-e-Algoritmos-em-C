@@ -1,4 +1,4 @@
-# Laboratório 10 — Filas
+# Laboratório 10 - Filas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-10.md) · [Notas de aula](../notas-de-aula/semana-10.md) · [Estudo guiado](../estudos-guiados/semana-10.md) · [Laboratório](../laboratorios/semana-10.md) · [Atividades](../atividades/semana-10.md)
 
@@ -71,3 +71,11 @@ Código, testes, comandos e análise de complexidade. Não altere os módulos or
 ## Contrato adicional
 
 A fila deve estar inicializada, com n <= CAP e índices válidos.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever estados e contratos.
+- 25 min: executar o exemplo original.
+- 30 min: implementar front e testar retorno circular.
+- 20 min: testar cheio, vazio e operações alternadas com sanitizers.
+- 10 min: documentar resultados e custos.

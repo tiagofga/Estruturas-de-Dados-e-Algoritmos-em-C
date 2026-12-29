@@ -1,4 +1,4 @@
-# Atividades 07 — Listas simplesmente encadeadas
+# Atividades 07 - Listas simplesmente encadeadas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-07.md) · [Notas de aula](../notas-de-aula/semana-07.md) · [Estudo guiado](../estudos-guiados/semana-07.md) · [Laboratório](../laboratorios/semana-07.md) · [Atividades](../atividades/semana-07.md)
 
@@ -23,3 +23,11 @@ Compare a representação com uma alternativa, justificando invariantes, tempo e
 ## Autoavaliação
 
 Verifique casos-limite, correção, testes e documentação. Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Questões complementares
+
+1. Rastreie a remoção de 20 em 10,20,30.
+2. Explique o tipo No **.
+3. Implemente inserção com tratamento de falha.
+4. Implemente destruição sem uso após free.
+5. Demonstre o invariante do laço de busca.

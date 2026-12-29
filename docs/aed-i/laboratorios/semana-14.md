@@ -1,4 +1,4 @@
-# Laboratório 14 — Quick Sort
+# Laboratório 14 - Quick Sort
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-14.md) · [Notas de aula](../notas-de-aula/semana-14.md) · [Estudo guiado](../estudos-guiados/semana-14.md) · [Laboratório](../laboratorios/semana-14.md) · [Atividades](../atividades/semana-14.md)
 
@@ -83,3 +83,11 @@ Código, testes e análise de complexidade; preserve módulos originais.
 ## Contrato adicional
 
 O intervalo [lo, hi) deve estar dentro do vetor, com lo <= hi.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever divisões, operações e invariantes.
+- 25 min: executar o exemplo original com sanitizers.
+- 30 min: instrumentar partições e profundidade da pilha.
+- 20 min: comparar entradas ordenadas, inversas e duplicadas.
+- 10 min: registrar resultados e justificar complexidade.

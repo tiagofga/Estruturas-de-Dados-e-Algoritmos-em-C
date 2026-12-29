@@ -1,4 +1,4 @@
-# Laboratório 07 — Listas simplesmente encadeadas
+# Laboratório 07 - Listas simplesmente encadeadas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-07.md) · [Notas de aula](../notas-de-aula/semana-07.md) · [Estudo guiado](../estudos-guiados/semana-07.md) · [Laboratório](../laboratorios/semana-07.md) · [Atividades](../atividades/semana-07.md)
 
@@ -67,3 +67,11 @@ Código, testes, comandos e análise de complexidade. Não altere os módulos or
 ## Contrato adicional
 
 O endereço da cabeça deve ser válido e a lista acíclica.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever estados e invariantes.
+- 25 min: executar o exemplo original.
+- 30 min: implementar inserção e remoção de duplicatas.
+- 20 min: testar casos-limite com sanitizers.
+- 10 min: registrar resultados e justificar custos.

@@ -1,4 +1,4 @@
-# Aula 07 — Listas simplesmente encadeadas
+# Aula 07 - Listas simplesmente encadeadas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-07.md) · [Notas de aula](../notas-de-aula/semana-07.md) · [Estudo guiado](../estudos-guiados/semana-07.md) · [Laboratório](../laboratorios/semana-07.md) · [Atividades](../atividades/semana-07.md)
 
@@ -16,6 +16,16 @@ Atualizar ligações sem perder nós; remover primeira ocorrência com seguranç
 4. Prática: Testar duplicatas e confirmar remoção da primeira ocorrência.
 5. Síntese: Busca e remoção por valor O(n); inserção no início Θ(1); espaço Θ(n).
 
+## Encontros teóricos
+
+| Tempo | Encontro 1: Nós, ponteiros e representação | Encontro 2: Inserção, remoção e invariantes |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Representação | Contratos e invariantes |
+| 25 min | Rastreamento | Demonstração em C |
+| 25 min | Exercícios | Análise de custo |
+| 10 min | Síntese | Avaliação formativa |
+
 ## Diagrama
 
 ```mermaid
@@ -30,3 +40,9 @@ flowchart LR
 ## Ilustração
 
 ![Religação após remoção intermediária](../../assets/images/listas/encadeada.svg)
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="linked"></div>
+
+Explore os controles e registre a previsão do próximo estado antes de executar a operação. O modelo é didático e não representa endereços físicos nem tempos reais de execução.

@@ -1,4 +1,4 @@
-# Laboratório 09 — Pilhas
+# Laboratório 09 - Pilhas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-09.md) · [Notas de aula](../notas-de-aula/semana-09.md) · [Estudo guiado](../estudos-guiados/semana-09.md) · [Laboratório](../laboratorios/semana-09.md) · [Atividades](../atividades/semana-09.md)
 
@@ -72,3 +72,11 @@ Código, testes, comandos e análise de complexidade. Não altere os módulos or
 ## Contrato adicional
 
 A entrada deve ser uma string terminada em NUL; profundidade superior a 64 é rejeitada.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever estados e contratos.
+- 25 min: executar o exemplo original.
+- 30 min: implementar top e testar delimitadores.
+- 20 min: testar cheio, vazio e operações alternadas com sanitizers.
+- 10 min: documentar resultados e custos.

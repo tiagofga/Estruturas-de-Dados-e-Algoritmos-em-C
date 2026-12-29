@@ -1,4 +1,4 @@
-# Atividades 10 — Filas
+# Atividades 10 - Filas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-10.md) · [Notas de aula](../notas-de-aula/semana-10.md) · [Estudo guiado](../estudos-guiados/semana-10.md) · [Laboratório](../laboratorios/semana-10.md) · [Atividades](../atividades/semana-10.md)
 
@@ -23,3 +23,12 @@ Compare a representação com uma alternativa, justificando invariantes, tempo e
 ## Autoavaliação
 
 Verifique casos-limite, correção, testes e documentação. Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Questões complementares
+
+1. Rastreie o exemplo circular indicando posições físicas.
+2. Explique por que ini=fim não distingue cheio de vazio.
+3. Implemente front sem remover.
+4. Teste retorno ao índice zero e fila cheia.
+5. Projete crescimento preservando a ordem lógica.
+6. Compare fila encadeada e circular em escalonamento.

@@ -1,4 +1,4 @@
-# Laboratório 06 — Listas sequenciais
+# Laboratório 06 - Listas sequenciais
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-06.md) · [Notas de aula](../notas-de-aula/semana-06.md) · [Estudo guiado](../estudos-guiados/semana-06.md) · [Laboratório](../laboratorios/semana-06.md) · [Atividades](../atividades/semana-06.md)
 
@@ -61,3 +61,11 @@ Código, testes, comandos e análise de complexidade. Não altere os módulos or
 ## Contrato adicional
 
 O comprimento lógico deve ser menor ou igual à capacidade física.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever estados e invariantes.
+- 25 min: executar o exemplo original.
+- 30 min: implementar inserção e remoção posicional.
+- 20 min: testar casos-limite com sanitizers.
+- 10 min: registrar resultados e justificar custos.

@@ -1,4 +1,4 @@
-# Aula 13 — Merge Sort
+# Aula 13 - Merge Sort
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-13.md) · [Notas de aula](../notas-de-aula/semana-13.md) · [Estudo guiado](../estudos-guiados/semana-13.md) · [Laboratório](../laboratorios/semana-13.md) · [Atividades](../atividades/semana-13.md)
 
@@ -31,3 +31,19 @@ flowchart TD
 ## Ilustração
 
 ![Merge Sort: sequência de estados](../../assets/images/ordenacao/merge.svg)
+
+## Organização dos encontros teóricos
+
+| Tempo | Encontro 1: Divisão e conquista, intercalação | Encontro 2: Recorrências, estabilidade e memória |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Decomposição e operações | Provas e análise |
+| 25 min | Rastreamento manual | Demonstração em C |
+| 25 min | Exercícios | Simulação e casos-limite |
+| 10 min | Síntese | Avaliação formativa |
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="merge"></div>
+
+Observe os intervalos ativos, as comparações e as escritas no vetor. A representação usa pivô central no Quick Sort e buffer auxiliar no Merge Sort.

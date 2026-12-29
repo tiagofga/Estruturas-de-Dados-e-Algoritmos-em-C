@@ -1,4 +1,4 @@
-# Laboratório 11 — Métodos de busca
+# Laboratório 11 - Métodos de busca
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-11.md) · [Notas de aula](../notas-de-aula/semana-11.md) · [Estudo guiado](../estudos-guiados/semana-11.md) · [Laboratório](../laboratorios/semana-11.md) · [Atividades](../atividades/semana-11.md)
 
@@ -68,3 +68,11 @@ Código, testes e análise de complexidade; preserve módulos originais.
 ## Contrato adicional
 
 O contador de visitas deve ser válido; busca binária exige vetor ordenado.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever resultados e contagens.
+- 25 min: executar o exemplo original com sanitizers.
+- 30 min: implementar lower bound e instrumentar inspeções.
+- 20 min: testar casos-limite e comparar previsões.
+- 10 min: registrar evidências e justificar complexidade.

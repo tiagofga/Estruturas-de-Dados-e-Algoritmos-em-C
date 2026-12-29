@@ -1,4 +1,4 @@
-# Laboratório 12 — Ordenação quadrática
+# Laboratório 12 - Ordenação quadrática
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-12.md) · [Notas de aula](../notas-de-aula/semana-12.md) · [Estudo guiado](../estudos-guiados/semana-12.md) · [Laboratório](../laboratorios/semana-12.md) · [Atividades](../atividades/semana-12.md)
 
@@ -91,3 +91,11 @@ Código, testes e análise de complexidade; preserve módulos originais.
 ## Contrato adicional
 
 Vetores devem conter n elementos válidos e contagens caber em size_t.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever resultados e contagens.
+- 25 min: executar o exemplo original com sanitizers.
+- 30 min: instrumentar comparações, trocas e deslocamentos dos três algoritmos.
+- 20 min: testar casos-limite e comparar previsões.
+- 10 min: registrar evidências e justificar complexidade.

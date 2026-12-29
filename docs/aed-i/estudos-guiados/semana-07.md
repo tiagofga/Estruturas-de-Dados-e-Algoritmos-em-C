@@ -1,4 +1,4 @@
-# Estudo guiado 07 — Listas simplesmente encadeadas
+# Estudo guiado 07 - Listas simplesmente encadeadas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-07.md) · [Notas de aula](../notas-de-aula/semana-07.md) · [Estudo guiado](../estudos-guiados/semana-07.md) · [Laboratório](../laboratorios/semana-07.md) · [Atividades](../atividades/semana-07.md)
 
@@ -21,3 +21,11 @@ Responda antes de consultar a síntese: Após free o nó não pode ser acessado.
 ## Aplicação
 
 Rastreie manualmente: 10 → 20 → 30 → NULL. Remover 20 faz 10 apontar para 30 antes de liberar 20. Justifique os custos: Busca e remoção por valor O(n); inserção no início Θ(1); espaço Θ(n).
+
+## Questões complementares
+
+1. Rastreie a remoção de 20 em 10,20,30.
+2. Explique o tipo No **.
+3. Implemente inserção com tratamento de falha.
+4. Implemente destruição sem uso após free.
+5. Demonstre o invariante do laço de busca.

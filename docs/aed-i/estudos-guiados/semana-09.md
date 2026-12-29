@@ -1,4 +1,4 @@
-# Estudo guiado 09 — Pilhas
+# Estudo guiado 09 - Pilhas
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-09.md) · [Notas de aula](../notas-de-aula/semana-09.md) · [Estudo guiado](../estudos-guiados/semana-09.md) · [Laboratório](../laboratorios/semana-09.md) · [Atividades](../atividades/semana-09.md)
 
@@ -21,3 +21,12 @@ Responda antes de consultar a síntese: É preciso fechar a abertura mais recent
 ## Aplicação
 
 Rastreie manualmente: ([ ]) sem espaços relevantes: empilha (, empilha [, desempilha [, desempilha (. Justifique os custos: Tempo O(n), espaço auxiliar Θ(1) para limite fixo; versão sem limite fixo usa O(n).
+
+## Questões complementares
+
+1. Rastreie push(4), push(9), pop, push(2), pop.
+2. Explique por que top não deve alterar n.
+3. Implemente top com indicador de sucesso.
+4. Demonstre o invariante do validador de delimitadores.
+5. Avalie 8 3 - 2 * em notação pós-fixa.
+6. Diferencie erro sintático de pilha cheia.

@@ -55,3 +55,11 @@ Resultado esperado: saída vazia e código de retorno zero.
 ## Entrega
 
 Código, testes, comandos executados e breve análise de complexidade. Não altere os módulos de referência.
+
+## Roteiro supervisionado
+
+- 15 min: especificar contratos e prever resultados.
+- 25 min: executar o exemplo original.
+- 30 min: instrumentar contagens para n=0, 1, 4, 8 e 16.
+- 20 min: testar e comparar previsões.
+- 10 min: registrar conclusões.

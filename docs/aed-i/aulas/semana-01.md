@@ -56,3 +56,9 @@ flowchart TD
 ## Avaliação formativa
 
 Peça que o estudante explique por que a ausência de soma.o não impede necessariamente a compilação de main.c, e que justifique o limite i < n. Na saída, solicite o invariante do acumulador e a distinção entre espaço de entrada e auxiliar.
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="compile"></div>
+
+Explore os controles e registre a previsão do próximo estado antes de executar a operação. O modelo é didático e não representa endereços físicos nem tempos reais de execução.

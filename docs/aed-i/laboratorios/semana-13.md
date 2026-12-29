@@ -1,4 +1,4 @@
-# Laboratório 13 — Merge Sort
+# Laboratório 13 - Merge Sort
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-13.md) · [Notas de aula](../notas-de-aula/semana-13.md) · [Estudo guiado](../estudos-guiados/semana-13.md) · [Laboratório](../laboratorios/semana-13.md) · [Atividades](../atividades/semana-13.md)
 
@@ -73,3 +73,11 @@ Código, testes e análise de complexidade; preserve módulos originais.
 ## Contrato adicional
 
 O alocador deve retornar NULL ou memória suficiente, alinhada e compatível com free().
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever divisões, operações e invariantes.
+- 25 min: executar o exemplo original com sanitizers.
+- 30 min: instrumentar comparações e testar falha de alocação.
+- 20 min: comparar entradas ordenadas, inversas e duplicadas.
+- 10 min: registrar resultados e justificar complexidade.
