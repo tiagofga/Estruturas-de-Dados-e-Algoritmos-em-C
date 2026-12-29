@@ -10,7 +10,7 @@ Heap máximo mantém cada pai maior ou igual aos filhos. Inserção sobe; extra�
 
 ## Ilustração
 
-![Heap e fila de prioridade: Inserir 70 em [40,10] gera [70,10,40]; extrair 70 restaura [40,10].](../../assets/images/heap/subida.svg)
+![Heap máximo antes e depois da subida do elemento 70](../../assets/images/heap/subida.svg)
 
 ## Pseudocódigo
 
