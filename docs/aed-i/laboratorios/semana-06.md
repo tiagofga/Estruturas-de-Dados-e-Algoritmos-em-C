@@ -35,6 +35,8 @@ int main(void) {
     assert(remover(v, &n, 0));
     assert(remover(v, &n, 0));
     assert(!remover(v, &n, 0));
+    assert(!remover(NULL, &n, 0));
+    assert(!remover(v, NULL, 0));
     return 0;
 }
 ```
@@ -55,3 +57,7 @@ Resultado esperado: saída vazia e código zero, com memória suficiente.
 ## Entrega
 
 Código, testes, comandos e análise de complexidade. Não altere os módulos originais.
+
+## Contrato adicional
+
+O comprimento lógico deve ser menor ou igual à capacidade física.

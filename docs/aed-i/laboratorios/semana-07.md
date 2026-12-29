@@ -42,6 +42,7 @@ int main(void) {
     assert(remover(&h, 10));
     assert(remover(&h, 30));
     assert(h == NULL);
+    assert(!remover(&h, 10));
     return 0;
 }
 ```
@@ -62,3 +63,7 @@ Resultado esperado: saída vazia e código zero, com memória suficiente.
 ## Entrega
 
 Código, testes, comandos e análise de complexidade. Não altere os módulos originais.
+
+## Contrato adicional
+
+O endereço da cabeça deve ser válido e a lista acíclica.
