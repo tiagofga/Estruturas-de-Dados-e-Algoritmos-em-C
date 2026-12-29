@@ -38,6 +38,7 @@ extra_css:
   - site.css
 
 extra_javascript:
+  - aed-simulators.js
   - site-theme.js
   - mermaid-init.js
   - vercel-analytics.js

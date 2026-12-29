@@ -366,3 +366,10 @@ html[data-theme="dark"] .rst-content img[src*="assets/images/"][src$=".svg"] { b
 html[data-theme="dark"] .rst-content .aed-actions a:first-child { color:#062219; }
 html[data-theme="dark"] .rst-content .aed-actions a + a { color:#fff; }
 @media print { .aed-controls { display:none; } :root[data-theme="dark"] { color-scheme:light; --aed-ink:#000; --aed-muted:#333; --aed-surface:#fff; --aed-bg:#fff; --aed-border:#aaa; --aed-accent:#000; } }
+
+.aed-simulator { border: 1px solid var(--line, #8795a1); border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+.aed-simulator input { width: 6rem; color: inherit; background: transparent; border: 1px solid currentColor; }
+.aed-sim-cells, .aed-sim-controls { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0; }
+.aed-sim-cells span { border: 1px solid currentColor; border-radius: 5px; padding: .5rem; font-family: monospace; }
+.aed-sim-controls button { color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 5px; padding: .4rem .7rem; cursor: pointer; }
+.aed-sim-controls button:disabled { opacity: .45; cursor: default; }

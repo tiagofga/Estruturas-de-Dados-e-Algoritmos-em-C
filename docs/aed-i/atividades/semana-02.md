@@ -1,4 +1,4 @@
-# Atividades 02 — Ponteiros e alocação dinâmica
+# Atividades 02 - Ponteiros e alocação dinâmica
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-02.md) · [Notas de aula](../notas-de-aula/semana-02.md) · [Estudo guiado](../estudos-guiados/semana-02.md) · [Laboratório](../laboratorios/semana-02.md) · [Atividades](../atividades/semana-02.md)
 
@@ -23,3 +23,14 @@ Explique o custo do exemplo e indique as hipóteses necessárias. Compare com um
 ## Critérios de autoavaliação
 
 Verifique correção, casos-limite, testes, clareza e justificativa de complexidade. Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Exercícios adicionais de rastreamento e análise
+
+1. Rastreie x=10, p=&x, q=p, *q=25.
+2. Determine os índices válidos de um vetor de cinco elementos e explique o ponteiro final.
+3. Escreva uma função de troca por endereço e teste aliases.
+4. Implemente uma função que receba vetor e comprimento e inicialize todos os elementos.
+5. Implemente crescimento com int ** e teste preservação.
+6. Demonstre a soma de custos do crescimento unitário.
+7. Proponha um contrato de propriedade para um vetor compartilhado.
+8. Explique como injetar falha de alocação sem esgotar a memória real.

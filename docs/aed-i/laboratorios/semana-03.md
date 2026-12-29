@@ -1,4 +1,4 @@
-# Laboratório 03 — Recursividade
+# Laboratório 03 - Recursividade
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-03.md) · [Notas de aula](../notas-de-aula/semana-03.md) · [Estudo guiado](../estudos-guiados/semana-03.md) · [Laboratório](../laboratorios/semana-03.md) · [Atividades](../atividades/semana-03.md)
 
@@ -56,3 +56,21 @@ Resultado esperado: saída vazia e código de retorno zero.
 ## Entrega
 
 Código, testes, comandos executados e breve análise de complexidade. Não altere os módulos de referência.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever resultados e contratos.
+- 25 min: compilar e executar o exemplo.
+- 30 min: implementar fatorial limitado e busca iterativa .
+- 20 min: testar casos-limite com sanitizers e registrar contagens.
+- 10 min: discutir resultados e entregar evidências.
+
+## Matriz de testes
+
+| Caso | Resultado esperado |
+| --- | --- |
+| Intervalo vazio | Ausente |
+| Primeiro e último elemento | Encontrado |
+| Chave intermediária ausente | Ausente |
+| Fatorial 0 e 20 | Resultado representável |
+| Fatorial 21 | Rejeição pela interface |

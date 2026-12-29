@@ -1,4 +1,4 @@
-# Laboratório 02 — Ponteiros e alocação dinâmica
+# Laboratório 02 - Ponteiros e alocação dinâmica
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-02.md) · [Notas de aula](../notas-de-aula/semana-02.md) · [Estudo guiado](../estudos-guiados/semana-02.md) · [Laboratório](../laboratorios/semana-02.md) · [Atividades](../atividades/semana-02.md)
 
@@ -59,3 +59,20 @@ Resultado esperado: saída vazia e código de retorno zero.
 ## Entrega
 
 Código, testes, comandos executados e breve análise de complexidade. Não altere os módulos de referência.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever resultados e contratos.
+- 25 min: compilar e executar o exemplo.
+- 30 min: implementar crescimento seguro com realloc e inicialização da área nova .
+- 20 min: testar casos-limite com sanitizers e registrar contagens.
+- 10 min: discutir resultados e entregar evidências.
+
+## Matriz de testes
+
+| Caso | Resultado esperado |
+| --- | --- |
+| Tamanho zero | Rejeição |
+| SIZE_MAX | Rejeição antes de alocar |
+| Crescimento de 3 para 5 | Preservação dos três elementos |
+| Falha de alocação simulada por função substituta | Proprietário preservado |
