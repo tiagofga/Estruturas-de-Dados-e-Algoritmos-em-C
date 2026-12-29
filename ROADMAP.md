@@ -1,6 +1,6 @@
 # Roadmap — Estruturas de Dados e Algoritmos em C
 
-O objetivo é evoluir o repositório como material de ensino de AED, preservando as implementações executáveis em C, a estrutura modular e o roteiro de 15 semanas. As versões abaixo organizam os ciclos de trabalho, sem compromissos de data. Consulte o [changelog](./CHANGELOG.md) e as [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases) para o histórico.
+O objetivo é evoluir o repositório como material de ensino de AED, preservando as implementações executáveis em C, a estrutura modular e a organização curricular em AED I e AED II, com 15 semanas por semestre. As versões abaixo organizam os ciclos de trabalho, sem compromissos de data. Consulte o [changelog](./CHANGELOG.md) e as [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases) para o histórico.
 
 ## Estado de partida
 
@@ -29,7 +29,7 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 ### v0.8.0 — Organização pedagógica
 
-- [ ] [#20 — Estruturar materiais didáticos nas 15 semanas](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/20)
+- [ ] [#20 — Estruturar materiais didáticos de AED I e AED II](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/20)
 
 ### v0.9.0 — Visualizações interativas
 
@@ -43,9 +43,17 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 - **v0.6.0:** regressões e contratos técnicos resolvidos, testes e benchmarks pertinentes, documentação consistente.
 - **v0.7.0:** navegação de exercícios, build estrito sem warnings, material de referência com diagramas e links válidos.
-- **v0.8.0:** materiais públicos mapeados ao roteiro de 15 semanas, objetivos, laboratórios e exercícios alinhados.
-- **v0.9.0:** visualizações integradas e validadas por módulo, preservando acessibilidade e execução em C.
-- **v1.0.0:** revisão técnica e pedagógica, CI estável, documentação consistente, changelog e release revisados.
+- **v0.8.0:** roteiros de AED I e AED II (30 semanas), materiais públicos mapeados, objetivos, laboratórios e exercícios alinhados; lacunas curriculares identificadas sem apresentar conteúdo pendente como disponível.
+- **v0.9.0:** visualizações integradas e validadas por módulo de ambos os semestres, preservando acessibilidade e execução em C.
+- **v1.0.0:** revisão técnica e pedagógica dos dois semestres, CI estável, documentação consistente, changelog e release revisados.
+
+## Organização curricular planejada
+
+- **AED I:** fundamentos de C, memória, recursividade, TAD, complexidade, listas, pilhas, filas, busca e ordenação.
+- **AED II:** árvores, heaps, hash, grafos e algoritmos avançados.
+- Cada semestre terá 15 semanas, com objetivos, referências, práticas em C e exercícios. Os módulos existentes serão compartilhados, sem duplicação de código.
+- Lacunas a desenvolver: listas circulares, árvores rubro-negras e árvores B/B+. A implementação desses módulos será acompanhada em issues específicas, após revisão de escopo.
+- A issue #20 contempla a organização pedagógica; visualizações interativas permanecem na #17 e a consolidação na #14.
 
 ## Fluxo de entrega
 
