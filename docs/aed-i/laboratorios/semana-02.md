@@ -34,6 +34,9 @@ int main(void) {
     v = NULL;
     assert(criar(0) == NULL);
     assert(criar(SIZE_MAX) == NULL);
+    int *unit = criar(1);
+    assert(unit && *unit == 0);
+    free(unit);
     return 0;
 }
 ```

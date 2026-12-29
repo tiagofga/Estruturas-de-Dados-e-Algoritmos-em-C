@@ -29,6 +29,9 @@ int main(void) {
     int v[] = {2, 3, 4};
     assert(soma(v, 3) == 9);
     assert(soma(NULL, 0) == 0);
+    int negativos[] = {-4, 0, 2};
+    assert(soma(negativos, 3) == -2);
+    assert(soma(negativos, 1) == -4);
     return 0;
 }
 ```

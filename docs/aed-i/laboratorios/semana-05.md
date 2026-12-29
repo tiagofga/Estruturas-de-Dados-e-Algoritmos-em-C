@@ -31,6 +31,8 @@ int main(void) {
     assert(pares(1) == 0);
     assert(pares(4) == 6);
     assert(pares(8) == 28);
+    for (size_t k = 0; k < 32; ++k)
+        assert(pares(k) == (k ? k*(k-1)/2 : 0));
     return 0;
 }
 ```

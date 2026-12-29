@@ -32,6 +32,8 @@ int main(void) {
     assert(busca(v, 0, 4, 5));
     assert(!busca(v, 0, 4, 2));
     assert(!busca(NULL, 0, 0, 2));
+    assert(busca(v, 0, 4, 1) && busca(v, 0, 4, 7));
+    assert(!busca(v, 0, 4, 8));
     return 0;
 }
 ```

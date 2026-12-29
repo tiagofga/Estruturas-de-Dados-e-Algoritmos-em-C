@@ -42,6 +42,11 @@ int main(void) {
     assert(consultar(c) == 1);
     assert(!incrementar(NULL));
     destruir(c);
+    Contador *lim = criar();
+    assert(lim);
+    lim->valor = UINT_MAX;
+    assert(!incrementar(lim) && consultar(lim) == UINT_MAX);
+    destruir(lim);
     return 0;
 }
 ```
