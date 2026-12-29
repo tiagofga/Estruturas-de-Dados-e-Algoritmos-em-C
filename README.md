@@ -25,6 +25,15 @@ Repositório educacional com implementações de estruturas de dados e algoritmo
 - [Modelo de documentação](./docs/ModeloDocumentacao.md) para novas páginas.
 - [Roadmap](./ROADMAP.md), [changelog](./CHANGELOG.md) e [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
+## Percursos didáticos
+
+- [AED I](./docs/aed-i/README.md): materiais introdutórios das 15 semanas, projeto integrador e simulado público.
+- [AED II](./docs/aed-ii/README.md): materiais das semanas 1–6; semanas 7–15 a desenvolver.
+
+## Segurança e governança
+
+A CI existente executa testes e sanitizers conforme o módulo. O [roadmap v0.10.0](./ROADMAP.md) prevê Dependabot, CodeQL, pip-audit, validação de SVGs, zizmor, revisão de permissões e rulesets, política de reporte e proteção contra exposição de segredos conforme disponibilidade. Esses controles adicionais estão planejados, não certificados como ativos.
+
 ## Novidades das versões
 
 - **v0.6.0 — Estabilização técnica:** Quick Sort em três vias com mediana de três e recursão no lado menor; rehash automático; tratamento de falhas de alocação do Merge Sort; testes de remoção intermediária; revisão dos contratos dos TADs.

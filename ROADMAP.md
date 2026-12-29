@@ -35,6 +35,18 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 
 - [ ] [#17 — Adicionar visualizações interativas de estruturas e algoritmos](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/17)
 
+### v0.10.0 — Segurança e governança (planejado)
+
+- [ ] Dependabot para Python e GitHub Actions; revisar dependências e atualizações.
+- [ ] CodeQL para C/C++ com cobertura dos módulos compilados.
+- [ ] Auditoria de dependências Python com `pip-audit`.
+- [ ] Validador de SVG estático: rejeitar scripts, eventos, referências externas e foreignObject; testar casos negativos.
+- [ ] Auditoria de workflows com `zizmor`; revisar permissões mínimas e fixação de ações por SHA.
+- [ ] Revisar Secret Scanning e Push Protection conforme disponibilidade.
+- [ ] Criar SECURITY.md com canal de reporte responsável.
+- [ ] Revisar rulesets e checks obrigatórios após estabilização dos workflows.
+- [ ] Atualizar indicadores de segurança nos READMEs somente após validação.
+
 ### v1.0.0 — Consolidação e release
 
 - [ ] [#14 — Consolidar qualidade, CI e release educacional v1.0.0](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/issues/14)
@@ -45,13 +57,14 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 - **v0.7.0:** navegação de exercícios, build estrito sem warnings, material de referência com diagramas e links válidos.
 - **v0.8.0:** roteiros de AED I e AED II (30 semanas), materiais públicos mapeados, objetivos, laboratórios e exercícios alinhados; lacunas curriculares identificadas sem apresentar conteúdo pendente como disponível.
 - **v0.9.0:** visualizações integradas e validadas por módulo de ambos os semestres, preservando acessibilidade e execução em C.
+- **v0.10.0:** checks de segurança executados e revisados, achados tratados ou documentados, política de reporte publicada e proteção de branch validada; recursos indisponíveis registrados explicitamente.
 - **v1.0.0:** revisão técnica e pedagógica dos dois semestres, CI estável, documentação consistente, changelog e release revisados.
 
-## Organização curricular planejada
+## Organização curricular
 
 - **AED I:** fundamentos de C, memória, recursividade, TAD, complexidade, listas, pilhas, filas, busca e ordenação.
 - **AED II:** árvores, heaps, hash, grafos e algoritmos avançados.
-- Cada semestre terá 15 semanas, com objetivos, referências, práticas em C e exercícios. Os módulos existentes serão compartilhados, sem duplicação de código.
+- Cada semestre tem 15 semanas, com objetivos, referências, práticas em C e exercícios. Os módulos existentes serão compartilhados, sem duplicação de código.
 - Lacunas a desenvolver: listas circulares, árvores rubro-negras e árvores B/B+. A implementação desses módulos será acompanhada em issues específicas, após revisão de escopo.
 - A issue #20 contempla a organização pedagógica; visualizações interativas permanecem na #17 e a consolidação na #14.
 

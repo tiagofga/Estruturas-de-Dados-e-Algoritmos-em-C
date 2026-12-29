@@ -25,6 +25,15 @@ Educational repository with implementations of data structures and algorithms in
 - [Documentation template](./docs/en/DocumentationTemplate.md) for new pages.
 - [Roadmap](./ROADMAP.md), [changelog](./CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
+## Learning paths
+
+- [AED I](./docs/aed-i/README.md): introductory materials for all 15 weeks, integrative project and public practice exam (Portuguese).
+- [AED II](./docs/aed-ii/README.md): materials for weeks 1–6; weeks 7–15 to be developed (Portuguese).
+
+## Security and governance
+
+Existing CI runs tests and sanitizers where applicable. The [v0.10.0 roadmap](./ROADMAP.md) plans Dependabot, CodeQL, pip-audit, SVG validation, zizmor, permission and ruleset reviews, a reporting policy, and secret exposure protection where available. These additional controls are planned, not verified as active.
+
 ## Version highlights
 
 - **v0.6.0 — Technical stabilization:** three-way Quick Sort with median-of-three and smaller-side recursion; automatic rehash; Merge Sort allocation failure handling; middle-node removal tests; ADT contract review.
