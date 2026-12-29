@@ -224,7 +224,7 @@ Os testes do projeto estão organizados nas pastas `tests/` de cada módulo impl
 4. Use nomes ASCII, sem acentos e sem espaços, para novos módulos.
 5. Adicione testes em `tests/`.
 6. Garanta que `make`, `make test`, `make sanitize`, `make coverage` e `make benchmark` passam sem erros, quando aplicável.
-7. Abra um pull request descrevendo as mudanças; aguarde a CI e a revisão antes do merge na branch protegida `master`.
+7. Abra um pull request descrevendo as mudanças; aguarde a CI e a revisão antes do merge na branch protegida `main`.
 
 Encontrou um bug ou tem uma sugestão? [Abra uma issue!](../../issues/new/choose)
 

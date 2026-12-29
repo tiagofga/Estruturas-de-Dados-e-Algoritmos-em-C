@@ -226,7 +226,7 @@ Automated tests are organized in each module's `tests/` directory. The CI builds
 4. Use ASCII names, without accents and without spaces, for new modules.
 5. Add tests in `tests/`.
 6. Ensure `make`, `make test`, `make sanitize`, `make coverage`, and `make benchmark` pass when applicable.
-7. Open a pull request describing the changes; wait for CI and review before merging into protected `master`.
+7. Open a pull request describing the changes; wait for CI and review before merging into protected `main`.
 
 Found a bug or have a suggestion? [Open an issue.](../../issues/new/choose)
 
