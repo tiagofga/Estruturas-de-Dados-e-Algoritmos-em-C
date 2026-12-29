@@ -55,3 +55,7 @@ Arestas de pesos 1,2,3 conectam quatro vértices com custo 6; peso 9 é descarta
 ## Complexidade
 
 DSU O(α(V)) amortizado; Kruskal usual O(E log E), exemplo O(E²) por Insertion Sort; Prim matriz O(V²).
+
+## Contrato e validação
+
+O exemplo exige pesos estritamente positivos menores que INF, vértices válidos e soma representável em int. O retorno -1 indica desconexão. O laboratório compara os custos de Prim e Kruskal também em caso de empate; as árvores não precisam ser idênticas.

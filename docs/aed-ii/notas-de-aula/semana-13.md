@@ -38,3 +38,7 @@ d[0][2] passa de 5 para 3 usando intermediário 1.
 ## Complexidade
 
 O(V³), matriz O(V²), espaço auxiliar O(1) na versão in-place. Exemplo limitado a pesos de módulo até 100.
+
+## Contrato e validação
+
+A diagonal deve representar distância inicial zero, salvo laços negativos. As somas intermediárias devem caber em int e distâncias finitas ser menores que INF. O laboratório inclui aresta negativa sem ciclo.

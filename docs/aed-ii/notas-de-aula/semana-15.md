@@ -40,3 +40,7 @@ Rede de três pontos: rota indireta de custo 3 supera ligação direta de custo 
 Exemplo Floyd O(V³), memória O(V²); projeto deve comparar alternativas e medir custos.
 
 [Projeto integrador](../projeto-integrador.md) · [Simulado público](../simulados/revisao.md).
+
+## Contrato e validação
+
+O exemplo usa zero para ausência de aresta e admite apenas pesos positivos, com somas representáveis em int e distâncias finitas menores que INF. Não detecta ciclos negativos. O laboratório verifica rota indireta, desconexão e ligação direta.
