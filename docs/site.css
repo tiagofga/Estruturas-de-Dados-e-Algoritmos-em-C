@@ -1,17 +1,17 @@
-/* AED — visual layer over MkDocs/Read the Docs. No extra runtime or fonts. */
+/* AED — visual layer over MkDocs/Read the Docs. Shared portal palette; local system font fallback. */
 :root {
     color-scheme: light;
-    --aed-ink: #182940;
-    --aed-muted: #526176;
-    --aed-accent: #075e77;
-    --aed-accent-bright: #8de5dc;
-    --aed-border: #dce4ed;
+    --aed-ink: #0b1727;
+    --aed-muted: #5d6b7c;
+    --aed-accent: #0f5686;
+    --aed-accent-bright: #88e0bd;
+    --aed-border: #dce6ee;
     --aed-surface: #fff;
-    --aed-bg: #f3f6fa;
-    --aed-sidebar: #142337;
+    --aed-bg: #f4f8fb;
+    --aed-sidebar: #071a2d;
     --aed-sidebar-width: 292px;
     --aed-content-width: 1340px;
-    --aed-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --aed-font: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --aed-mono: ui-monospace, "Cascadia Code", "Liberation Mono", Consolas, monospace;
 }
 
@@ -91,7 +91,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
     background: transparent;
     border: 0;
     border-radius: 7px;
-    font-size: .84rem;
+    font-size: .875rem;
     line-height: 1.4;
     padding: 7px 10px;
     overflow-wrap: anywhere;
@@ -237,7 +237,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
     border-radius: 0;
     background: #f6f8fa;
     font-family: var(--aed-mono);
-    font-size: .875rem;
+    font-size: .9375rem;
     line-height: 1.65;
     padding: 18px;
     white-space: pre;
@@ -265,23 +265,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
     padding: clamp(26px, 4vw, 54px);
     border: 1px solid #2d4d64;
     border-radius: 18px;
-    background: radial-gradient(ellipse at 100% 0%, #24536a 0%, transparent 62%), linear-gradient(125deg,#14273d,#193e53);
+    background: radial-gradient(ellipse at 100% 0%, #24536a 0%, transparent 62%), linear-gradient(135deg,#071a2d,#0a3151 62%,#0c4b55);
     color: #e0edf6;
     box-shadow: 0 12px 26px rgb(17 37 54 / .12);
     margin: 0 0 18px;
 }
-.aed-hero .aed-kicker { font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: #a4e4df; font-weight: 750; margin-bottom: 13px; }
+.aed-hero .aed-kicker { font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: #88e0bd; font-weight: 750; margin-bottom: 13px; }
 .rst-content .aed-hero h1 { color: #fff; font-size: clamp(2rem, 3.5vw, 3.35rem); line-height: 1.12; letter-spacing: -.04em; margin-bottom: 18px; max-width: 19ch; }
 .rst-content .aed-hero-main p { max-width: 57ch; color: #e0edf6; font-size: clamp(.96rem, 1.19vw, 1.13rem); line-height: 1.65; margin-bottom: 22px; }
 .aed-hero-aside { padding-left: 26px; border-left: 1px solid #6a8c9e; min-width: 0; }
 .rst-content .aed-hero-aside p { color: #dcebf5; margin: 0 0 19px; font-size: .9rem; line-height: 1.3; }
 .rst-content .aed-hero-aside p:last-child { margin-bottom: 0; }
-.aed-hero-aside strong { display: block; font-size: 2rem; color: #a4e4df; font-weight: 760; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.aed-hero-aside strong { display: block; font-size: 2rem; color: #88e0bd; font-weight: 760; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
 .rst-content .aed-actions p { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0; }
 .rst-content .aed-actions a {
     display: inline-flex; justify-content: center; padding: 11px 16px; border-radius: 8px;
     font-size: .88rem; font-weight: 700; line-height: 1.4; text-decoration: none;
-    background: #9ce5df; color: #142e3c; border: 1px solid #9ce5df;
+    background: #49bd91; color: #142e3c; border: 1px solid #49bd91;
 }
 .rst-content .aed-actions a + a { color: #fff; background: transparent; border-color: #8daec0; }
 .rst-content .aed-actions a:hover { background: #c3f4ef; color: #142e3c; border-color: #c3f4ef; }
@@ -317,7 +317,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
     .aed-card { padding: 18px; }
     .rst-content table.docutils { min-width: 360px; }
     .rst-content table.docutils td, .rst-content table.docutils th { font-size: .84rem; padding: 10px 12px; }
-    .rst-content pre code, .rst-content pre code.hljs { font-size: .8rem; padding: 13px; }
+    .rst-content pre code, .rst-content pre code.hljs { font-size: .9375rem; padding: 13px; }
     .rst-versions { display: none; }
 }
 @media screen and (max-width: 380px) {
@@ -336,3 +336,33 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
     .rst-content .aed-hero h1, .rst-content .aed-hero p, .aed-hero-aside strong, .aed-hero .aed-kicker { color: #000; }
     .aed-actions { display: none; }
 }
+
+/* Shared portal theme and accessible global controls. */
+.aed-controls { display:flex; align-items:center; justify-content:flex-end; gap:8px; margin:0 0 16px; flex-wrap:wrap; }
+.aed-controls a, .aed-controls button { display:inline-flex; align-items:center; justify-content:center; min-width:36px; min-height:36px; padding:5px 10px; border:1px solid var(--aed-border); border-radius:999px; background:var(--aed-surface); color:var(--aed-ink); font:600 .875rem var(--aed-font); cursor:pointer; }
+.aed-controls a[aria-current="page"] { border-color:var(--aed-accent); color:var(--aed-accent); }
+:root[data-theme="dark"] { color-scheme:dark; --aed-ink:#e7eef5; --aed-muted:#9fb0bf; --aed-surface:#0c1724; --aed-bg:#07111c; --aed-border:#213142; --aed-accent:#67b7e6; --aed-accent-bright:#72d7ad; --aed-sidebar:#071a2d; }
+html[data-theme="dark"] .wy-nav-content { box-shadow:0 0 0 1px var(--aed-border); }
+html[data-theme="dark"] .rst-content a:visited { color:#b7a8e8; }
+html[data-theme="dark"] .rst-content a:hover { color:#72d7ad; }
+html[data-theme="dark"] .rst-content blockquote { background:#0f2b22; color:#c9efe0; }
+html[data-theme="dark"] .rst-content table.docutils thead th { background:#17364d; color:var(--aed-ink); }
+html[data-theme="dark"] .rst-content table.docutils td { color:var(--aed-ink); background:var(--aed-surface); }
+html[data-theme="dark"] .rst-content table.docutils:not(.field-list) tr:nth-child(2n-1) td { background:#111f2d; }
+html[data-theme="dark"] .rst-content code { color:#c5e5fa; background:#112d43; border-color:var(--aed-border); }
+html[data-theme="dark"] .rst-content pre, html[data-theme="dark"] .rst-content pre code, html[data-theme="dark"] .rst-content pre code.hljs { background:#09131f; color:#e7eef5; }
+html[data-theme="dark"] .hljs-comment, html[data-theme="dark"] .hljs-quote { color:#9fb0bf; }
+html[data-theme="dark"] .hljs-keyword, html[data-theme="dark"] .hljs-selector-tag, html[data-theme="dark"] .hljs-literal { color:#ff9baf; }
+html[data-theme="dark"] .hljs-string, html[data-theme="dark"] .hljs-regexp { color:#a5d6ff; }
+html[data-theme="dark"] .hljs-number, html[data-theme="dark"] .hljs-built_in, html[data-theme="dark"] .hljs-type { color:#79c0ff; }
+html[data-theme="dark"] .hljs-title, html[data-theme="dark"] .hljs-function, html[data-theme="dark"] .hljs-section { color:#d2a8ff; }
+html[data-theme="dark"] .hljs-meta, html[data-theme="dark"] .hljs-attr, html[data-theme="dark"] .hljs-variable { color:#ffa657; }
+html[data-theme="dark"] .aed-card { background:var(--aed-surface); }
+html[data-theme="dark"] .rst-content .aed-card p { color:var(--aed-muted); }
+html[data-theme="dark"] .rst-content .aed-card h3 a { color:var(--aed-accent); }
+html[data-theme="dark"] .rst-content .btn.btn-neutral:hover { background:#17364d !important; }
+html[data-theme="dark"] .mermaid-diagram { background:#0c1724; }
+html[data-theme="dark"] .rst-content img[src*="assets/images/"][src$=".svg"] { background:#f8fafc; border-radius:8px; }
+html[data-theme="dark"] .rst-content .aed-actions a:first-child { color:#062219; }
+html[data-theme="dark"] .rst-content .aed-actions a + a { color:#fff; }
+@media print { .aed-controls { display:none; } :root[data-theme="dark"] { color-scheme:light; --aed-ink:#000; --aed-muted:#333; --aed-surface:#fff; --aed-bg:#fff; --aed-border:#aaa; --aed-accent:#000; } }

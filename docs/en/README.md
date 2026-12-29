@@ -20,9 +20,9 @@ From concepts to implementation: study data structures, solve problems, and anal
 
 **30** weeks of study
 
-**6** exercise lists
+**30** laboratories
 
-**28** learning diagrams
+**2** semesters
 
 </div>
 
@@ -74,7 +74,7 @@ Study [search](./SearchMethods.md), sorting, and compare [benchmarks](../Benchma
 
 - [Practice exercises](../exercicios/README.md) and [two-semester course plan (30 weeks)](../RoteiroAulas.md) (in Portuguese).
 - [Documentation template](./DocumentationTemplate.md) with objectives, representation, operations, invariants, complexity, C examples, and exercises.
-- [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [changelog](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
+- [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/ROADMAP.md), [changelog](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/CHANGELOG.md), and [releases](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
 Technical stabilization includes three-way Quick Sort, automatic hash table resizing, Merge Sort allocation failure handling, middle-node removal tests, and ADT contract review. The website uses strict MkDocs validation.
 
@@ -108,4 +108,4 @@ Technical stabilization includes three-way Quick Sort, automatic hash table resi
 
 ---
 
-Back to the [main README](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/README.en.md).
+Back to the [main README](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/README.en.md).

@@ -20,9 +20,9 @@ Do conceito à implementação: estude estruturas de dados, resolva problemas e 
 
 **30** semanas de estudo
 
-**6** listas de exercícios
+**30** laboratórios
 
-**28** diagramas didáticos
+**2** semestres
 
 </div>
 
@@ -73,7 +73,7 @@ Estude algoritmos de [busca](./MetodosBusca.md), ordenação e compare [benchmar
 </div>
 
 - [Modelo de documentação](./ModeloDocumentacao.md): objetivos, invariantes, complexidade, operações e exercícios.
-- [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/ROADMAP.md), [histórico de mudanças](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/CHANGELOG.md) e [versões](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
+- [Roadmap](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/ROADMAP.md), [histórico de mudanças](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/CHANGELOG.md) e [versões](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/releases).
 
 ## Como usar este material
 
@@ -174,4 +174,4 @@ O repositório possui infraestrutura para:
 
 ---
 
-Consulte também o [README principal do repositório](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/master/README.md).
+Consulte também o [README principal do repositório](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C/blob/main/README.md).
