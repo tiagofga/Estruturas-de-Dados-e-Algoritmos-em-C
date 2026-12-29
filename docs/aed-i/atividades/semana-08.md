@@ -1,4 +1,4 @@
-# Atividades 08 — Listas duplas e circulares
+# Atividades 08 - Listas duplas e circulares
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-08.md) · [Notas de aula](../notas-de-aula/semana-08.md) · [Estudo guiado](../estudos-guiados/semana-08.md) · [Laboratório](../laboratorios/semana-08.md) · [Atividades](../atividades/semana-08.md)
 
@@ -23,3 +23,11 @@ Compare a representação com uma alternativa, justificando invariantes, tempo e
 ## Autoavaliação
 
 Verifique casos-limite, correção, testes e documentação. Consulte os [critérios gerais](../../RoteiroAulas.md#criterios-de-avaliacao).
+
+## Questões complementares
+
+1. Desenhe remoção central em lista dupla.
+2. Mostre estados circulares com zero, um e dois nós.
+3. Implemente inserção antes de nó conhecido.
+4. Valide percurso circular com limite de visitas.
+5. Projete lista dupla circular com sentinela.

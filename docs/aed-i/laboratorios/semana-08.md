@@ -1,4 +1,4 @@
-# Laboratório 08 — Listas duplas e circulares
+# Laboratório 08 - Listas duplas e circulares
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-08.md) · [Notas de aula](../notas-de-aula/semana-08.md) · [Estudo guiado](../estudos-guiados/semana-08.md) · [Laboratório](../laboratorios/semana-08.md) · [Atividades](../atividades/semana-08.md)
 
@@ -64,3 +64,11 @@ Código, testes, comandos e análise de complexidade. Não altere os módulos or
 ## Contrato adicional
 
 Os nós devem formar um ciclo fechado com ligações recíprocas; ligar exige dois nós válidos.
+
+## Roteiro supervisionado (100 minutos)
+
+- 15 min: prever estados e invariantes.
+- 25 min: executar o exemplo original.
+- 30 min: implementar religação e verificar reciprocidade.
+- 20 min: testar casos-limite com sanitizers.
+- 10 min: registrar resultados e justificar custos.

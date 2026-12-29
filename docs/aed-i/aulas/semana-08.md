@@ -1,4 +1,4 @@
-# Aula 08 — Listas duplas e circulares
+# Aula 08 - Listas duplas e circulares
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-08.md) · [Notas de aula](../notas-de-aula/semana-08.md) · [Estudo guiado](../estudos-guiados/semana-08.md) · [Laboratório](../laboratorios/semana-08.md) · [Atividades](../atividades/semana-08.md)
 
@@ -15,6 +15,16 @@ Verificar reciprocidade de ligações e condição de término circular.
 3. Demonstração: 10 ↔ 20 ↔ 30 ↔ 10; retirar 20 exige atualizar os dois sentidos entre 10 e 30.
 4. Prática: Testar ciclo unitário com ambos os ponteiros para o próprio nó.
 5. Síntese: Religar nós conhecidos Θ(1); localizar nó ou percorrer ciclo Θ(n). contar_ciclo pressupõe ciclo válido contendo h.
+
+## Encontros teóricos
+
+| Tempo | Encontro 1: Listas duplamente encadeadas | Encontro 2: Circularidade e sentinelas |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Representação | Contratos e invariantes |
+| 25 min | Rastreamento | Demonstração em C |
+| 25 min | Exercícios | Análise de custo |
+| 10 min | Síntese | Avaliação formativa |
 
 ## Diagrama
 

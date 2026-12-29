@@ -1,4 +1,4 @@
-# Aula 06 — Listas sequenciais
+# Aula 06 - Listas sequenciais
 
 [Percurso AED I](../README.md) · [Aula](../aulas/semana-06.md) · [Notas de aula](../notas-de-aula/semana-06.md) · [Estudo guiado](../estudos-guiados/semana-06.md) · [Laboratório](../laboratorios/semana-06.md) · [Atividades](../atividades/semana-06.md)
 
@@ -15,6 +15,16 @@ Manter tamanho e capacidade; distinguir deslocamento de realocação.
 3. Demonstração: [10,20,30,40] → remover índice 1 → [10,30,40]; dois deslocamentos.
 4. Prática: Implementar inserção posicional com capacidade fixa e testar lista cheia.
 5. Síntese: Remoção na posição p: Θ(n−p), espaço auxiliar Θ(1). Acesso por índice Θ(1).
+
+## Encontros teóricos
+
+| Tempo | Encontro 1: Representação contígua e operações | Encontro 2: Redimensionamento e análise amortizada |
+| --- | --- | --- |
+| 10 min | Diagnóstico | Retomada |
+| 30 min | Representação | Contratos e invariantes |
+| 25 min | Rastreamento | Demonstração em C |
+| 25 min | Exercícios | Análise de custo |
+| 10 min | Síntese | Avaliação formativa |
 
 ## Diagrama
 
