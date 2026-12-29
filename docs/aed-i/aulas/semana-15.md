@@ -43,3 +43,9 @@ flowchart TD
 ## Critérios de escolha
 
 Compare o custo de consultas, atualizações, memória e requisitos de estabilidade antes de escolher uma estrutura. Justifique as decisões com contratos e evidências experimentais.
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="integration"></div>
+
+Explore os controles e registre a previsão do próximo estado antes de executar a operação. O modelo é didático e não representa endereços físicos nem tempos reais de execução.

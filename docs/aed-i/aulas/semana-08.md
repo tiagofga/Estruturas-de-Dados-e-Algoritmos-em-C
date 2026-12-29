@@ -38,3 +38,9 @@ flowchart LR
 ## Ilustração
 
 ![Ligações duplas circulares](../../assets/images/listas/circular.svg)
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="circular"></div>
+
+Explore os controles e registre a previsão do próximo estado antes de executar a operação. O modelo é didático e não representa endereços físicos nem tempos reais de execução.

@@ -43,3 +43,9 @@ flowchart TD
 ## Ilustração
 
 ![Contagem de pares](../../assets/images/fundamentos/complexidade.svg)
+
+## Simulação interativa
+
+<div class="aed-simulator" data-simulator="growth"></div>
+
+Explore os controles e registre a previsão do próximo estado antes de executar a operação. O modelo é didático e não representa endereços físicos nem tempos reais de execução.
