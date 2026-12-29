@@ -13,7 +13,7 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 | 3 | BST | Manter propriedade de busca | [Arvore](../Arvore.md) | Testar remoção e degeneração |
 | 4 | AVL | Manter balanceamento | [AVL](../AVL.md) | Testar rotações |
 | 5 | Rubro-negras | Explicar invariantes de cores | [Arvore](../Arvore.md) | Traçar inserções; implementação a desenvolver |
-| 6 | Árvores B e B+ | Explicar organização em blocos | A desenvolver | Simular divisões; material a desenvolver |
+| 6 | Árvores B e B+ | Explicar organização em blocos | [Notas de aula](notas-de-aula/semana-06.md) | Simular divisões; módulo completo a desenvolver |
 | 7 | Heap e fila de prioridade | Manter propriedade de heap | [Heap](../Heap.md) | Testar prioridades e Heap Sort |
 | 8 | Hash | Analisar colisões e fator de carga | [TabelaHash](../TabelaHash.md) | Medir colisões e rehash |
 | 9 | Representações de grafos | Comparar matriz e lista | [GrafoListaAdjacencia](../GrafoListaAdjacencia.md) | Comparar memória em grafos esparsos e densos |
@@ -24,6 +24,17 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 | 14 | Union-Find, Kruskal e Prim | Construir árvore geradora mínima | [AlgoritmosGrafos](../AlgoritmosGrafos.md) | Comparar custos das árvores |
 | 15 | Integração | Justificar representação e algoritmos | [AlgoritmosGrafos](../AlgoritmosGrafos.md) | Projeto de rotas |
 
+## Materiais — Unidade 1
+
+| Semana | Aula | Notas de aula | Estudo guiado | Laboratório | Atividades |
+|---|---|---|---|---|---|
+| 01 — Revisão de complexidade e recursão | [Aula](aulas/semana-01.md) | [Notas de aula](notas-de-aula/semana-01.md) | [Estudo guiado](estudos-guiados/semana-01.md) | [Laboratório](laboratorios/semana-01.md) | [Atividades](atividades/semana-01.md) |
+| 02 — Árvores binárias e percursos | [Aula](aulas/semana-02.md) | [Notas de aula](notas-de-aula/semana-02.md) | [Estudo guiado](estudos-guiados/semana-02.md) | [Laboratório](laboratorios/semana-02.md) | [Atividades](atividades/semana-02.md) |
+| 03 — Árvore binária de busca (BST) | [Aula](aulas/semana-03.md) | [Notas de aula](notas-de-aula/semana-03.md) | [Estudo guiado](estudos-guiados/semana-03.md) | [Laboratório](laboratorios/semana-03.md) | [Atividades](atividades/semana-03.md) |
+| 04 — Árvores AVL | [Aula](aulas/semana-04.md) | [Notas de aula](notas-de-aula/semana-04.md) | [Estudo guiado](estudos-guiados/semana-04.md) | [Laboratório](laboratorios/semana-04.md) | [Atividades](atividades/semana-04.md) |
+| 05 — Árvores rubro-negras | [Aula](aulas/semana-05.md) | [Notas de aula](notas-de-aula/semana-05.md) | [Estudo guiado](estudos-guiados/semana-05.md) | [Laboratório](laboratorios/semana-05.md) | [Atividades](atividades/semana-05.md) |
+| 06 — Árvores B e B+ | [Aula](aulas/semana-06.md) | [Notas de aula](notas-de-aula/semana-06.md) | [Estudo guiado](estudos-guiados/semana-06.md) | [Laboratório](laboratorios/semana-06.md) | [Atividades](atividades/semana-06.md) |
+
 ## Exercícios disponíveis
 
 - [Hash e heap](../exercicios/03-hash-heap.md)
@@ -32,4 +43,4 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 
 ## Avaliação
 
-Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Os materiais públicos detalhados por semana estão a desenvolver.
+Consultar os [critérios sugeridos](../RoteiroAulas.md#criterios-de-avaliacao). Materiais introdutórios das semanas 1–6 disponíveis; semanas 7–15 a desenvolver.
