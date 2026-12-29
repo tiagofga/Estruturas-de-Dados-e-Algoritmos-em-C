@@ -14,17 +14,27 @@ Referência: [Makefiles](../../Makefiles.md).
 5. Comparar custo temporal e espaço auxiliar.
 6. Executar testes e interpretar diagnósticos.
 
-## Sequência sugerida
+## Encontro teórico 1 — Ambiente C e tradução
 
-| Bloco | Tempo sugerido | Estratégia |
+| Bloco | Minutos sugeridos | Estratégia |
 |---|---:|---|
-| Diagnóstico | 10 min | Classificar erros de tradução, ligação e lógica |
-| Exposição | 25 min | Cadeia de ferramentas, interfaces e contratos |
-| Demonstração | 25 min | Compilar objetos, ligar e rastrear soma |
-| Prática | 30 min | Laboratório em duplas, casos-limite |
-| Síntese | 10 min | Invariante, custo e questão de saída |
+| Diagnóstico | 10 | Classificar erros |
+| Exposição | 30 | Pré-processamento, compilação, montagem e ligação |
+| Demonstração | 30 | Gerar objetos e diagnosticar referência indefinida |
+| Exercícios | 20 | Classificar diagnósticos e interpretar comandos |
+| Síntese | 10 | Explicar produtos de cada etapa |
 
-Os tempos são ajustáveis à carga horária real. Use as notas como fundamentação e não como roteiro de leitura integral em sala.
+## Encontro teórico 2 — Interfaces, contratos e análise
+
+| Bloco | Minutos sugeridos | Estratégia |
+|---|---:|---|
+| Revisão | 10 | Declaração e definição |
+| Exposição | 25 | Vetores, limites, contratos e overflow |
+| Demonstração | 25 | Rastrear soma e provar invariante |
+| Exercícios | 30 | Contar operações e elaborar casos de teste |
+| Síntese | 10 | Corretude e complexidade |
+
+Cada encontro tem dois horários; os 100 minutos são uma sugestão para horários de 50 minutos. O [laboratório supervisionado](../laboratorios/semana-01.md) é um terceiro encontro, separado da teoria.
 
 ## Fluxo de aprendizagem
 

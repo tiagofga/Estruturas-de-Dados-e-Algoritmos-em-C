@@ -5,6 +5,8 @@
 Referência: [Makefiles](../../Makefiles.md).
 
 
+Questões 1–2 acompanham o primeiro encontro; questões 3–7 preparam ou consolidam o segundo. A reflexão é retomada após o laboratório.
+
 ## Preparação
 
 Leia as notas, identifique as cinco etapas da cadeia de ferramentas e anote dúvidas sobre ponteiros e limites.

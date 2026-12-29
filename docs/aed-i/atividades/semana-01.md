@@ -5,6 +5,8 @@
 Referência: [Makefiles](../../Makefiles.md).
 
 
+Questões 1–3: primeiro encontro. Questões 4–11 e 16–17: segundo encontro. Questões 12–15 e 18: laboratório ou complementação extraclasse, conforme o tempo disponível.
+
 ## Questões conceituais
 
 1. Diferencie pré-processamento, compilação, montagem e ligação.

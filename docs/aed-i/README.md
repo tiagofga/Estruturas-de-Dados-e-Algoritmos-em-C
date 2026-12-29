@@ -24,6 +24,28 @@ As práticas abaixo são propostas de laboratório. As referências apontam para
 | 14 | Quick Sort | Analisar partição e casos extremos | [MetodosOrdenacao](../MetodosOrdenacao.md) | Testar duplicatas e vetores ordenados |
 | 15 | Integração | Selecionar estruturas e justificar custos | [Algoritmos](../Algoritmos.md) | Projeto de cadastro e consulta |
 
+## Distribuição dos encontros teóricos
+
+60 horas-aula teóricas e 30 de laboratório supervisionado. Cada encontro corresponde a dois horários.
+
+| Semana | Encontro 1 | Encontro 2 |
+|---:|---|---|
+| 1 | Ambiente C e tradução | Interfaces, vetores, contratos e testes |
+| 2 | Ponteiros e endereços | Alocação dinâmica e segurança |
+| 3 | Caso base e pilha | Recorrências e busca recursiva |
+| 4 | Abstração e contratos | Encapsulamento e implementação |
+| 5 | Modelo de custo | Notações assintóticas e provas |
+| 6 | Representação sequencial | Redimensionamento e custo amortizado |
+| 7 | Nós e percursos | Inserção, remoção e invariantes |
+| 8 | Listas duplas | Listas circulares e comparação |
+| 9 | LIFO e operações | Aplicações e delimitadores |
+| 10 | FIFO e operações | Filas circulares e aplicações |
+| 11 | Busca linear | Busca binária e corretude |
+| 12 | Bubble e Selection | Insertion e comparação |
+| 13 | Divisão e conquista | Merge Sort e recorrência |
+| 14 | Particionamento | Quick Sort e casos extremos |
+| 15 | Integração de estruturas | Revisão e resolução de problemas |
+
 ## Materiais — Unidade 1
 
 | Semana | Aula | Notas de aula | Estudo guiado | Laboratório | Atividades |

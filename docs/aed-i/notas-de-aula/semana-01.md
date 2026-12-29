@@ -5,6 +5,8 @@
 Referência: [Makefiles](../../Makefiles.md).
 
 
+**Encontro 1:** seções 1–2 (motivação e cadeia de tradução). **Encontro 2:** seções 3–9 (interfaces, contratos, corretude, complexidade e testes). O laboratório é realizado separadamente.
+
 ## 1. Motivação e pré-requisitos
 
 Uma estrutura de dados não é apenas uma representação de valores: é um conjunto de operações cujo comportamento depende da representação, dos contratos e do custo computacional. Antes de implementar listas ou árvores, precisamos dominar a transformação de código C em um executável e distinguir a correção sintática da correção algorítmica. Nesta semana, a soma de um vetor funciona como problema mínimo para estudar essas dimensões sem introduzir alocação dinâmica prematuramente.

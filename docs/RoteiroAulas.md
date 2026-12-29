@@ -5,7 +5,21 @@ Percurso sugerido de dois semestres, com 15 semanas cada, adaptável à carga ho
 - [AED I — Fundamentos e estruturas lineares](aed-i/README.md)
 - [AED II — Estruturas avançadas e algoritmos](aed-ii/README.md)
 
-Os módulos em C são compartilhados. Os dois percursos oferecem materiais introdutórios semanais, laboratórios, projetos e simulados públicos. Consulte as referências e as lacunas indicadas em cada semestre.
+Os módulos em C são compartilhados. Os dois percursos oferecem materiais semanais, práticas em C, projetos e simulados públicos. Consulte as referências e as lacunas indicadas em cada semestre.
+
+## Carga horária planejada
+
+| Componente | AED I | AED II |
+|---|---:|---:|
+| Semanas | 15 | 15 |
+| Encontros teóricos semanais (2 horários cada) | 2 | 2 |
+| Horas-aula teóricas | 60 | 60 |
+| Horas-aula de laboratório | 30 | 0 |
+| Total de horas-aula | 90 | 60 |
+
+Planejamento de 150 horas-aula no conjunto, considerando um encontro semanal de laboratório de dois horários em AED I. AED II não possui laboratório formal; suas práticas computacionais são demonstrações em aula ou atividades extraclasse.
+
+Cada semana reúne dois encontros teóricos; AED I inclui um terceiro encontro supervisionado. Os planos são adaptáveis ao calendário e às avaliações.
 
 ## Listas de exercícios
 

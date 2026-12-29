@@ -65,12 +65,22 @@ O objetivo é evoluir o repositório como material de ensino de AED, preservando
 - **v0.6.0:** regressões e contratos técnicos resolvidos, testes e benchmarks pertinentes, documentação consistente.
 - **v0.7.0:** navegação de exercícios, build estrito sem warnings, material de referência com diagramas e links válidos.
 - **v0.8.0:** roteiros de AED I e AED II (30 semanas), materiais públicos mapeados, objetivos, laboratórios e exercícios alinhados; lacunas curriculares identificadas sem apresentar conteúdo pendente como disponível.
-- **v0.9.0 e v0.10.0:** revisão individual das 15 semanas de cada semestre, alinhamento entre teoria, laboratório e avaliação, exemplos verificados e referências bibliográficas.
+- **v0.9.0 e v0.10.0:** revisão individual das 15 semanas de cada semestre, alinhamento entre dois encontros teóricos semanais, laboratório de AED I ou prática complementar de AED II e avaliação, exemplos verificados e referências bibliográficas.
 - **v0.11.0:** visualizações integradas e validadas por módulo de ambos os semestres, preservando acessibilidade e execução em C.
 - **v0.12.0:** checks de segurança executados e revisados, achados tratados ou documentados, política de reporte publicada e proteção de branch validada; recursos indisponíveis registrados explicitamente.
 - **v1.0.0:** revisão técnica e pedagógica dos dois semestres, CI estável, documentação consistente, changelog e release revisados; edição digital consolidada e PDF revisado.
 
 ## Organização curricular
+
+| Componente | AED I | AED II |
+|---|---:|---:|
+| Semanas | 15 | 15 |
+| Encontros teóricos semanais (2 horários cada) | 2 | 2 |
+| Horas-aula teóricas | 60 | 60 |
+| Horas-aula de laboratório | 30 | 0 |
+| Total de horas-aula | 90 | 60 |
+
+Planejamento de 150 horas-aula no conjunto, considerando um encontro semanal de laboratório de dois horários em AED I. AED II não possui laboratório formal; suas práticas computacionais são demonstrações em aula ou atividades extraclasse.
 
 - **AED I:** fundamentos de C, memória, recursividade, TAD, complexidade, listas, pilhas, filas, busca e ordenação.
 - **AED II:** árvores, heaps, hash, grafos e algoritmos avançados.

@@ -4,6 +4,8 @@
 
 Referência: [Makefiles](../../Makefiles.md).
 
+Encontro supervisionado adicional aos dois encontros teóricos (dois horários). Sugestão: 20 minutos para o exemplo original, 30 para tradução separada, 25 para testes, 15 para contagem e 10 para síntese, ajustáveis à duração real.
+
 ## Objetivo
 
 Distinguir compilação, ligação e execução; utilizar funções, vetores e testes.
